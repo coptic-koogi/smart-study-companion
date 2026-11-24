@@ -1,0 +1,2704 @@
+{
+ "languages": [
+  "ar",
+  "en",
+  "fr",
+  "es",
+  "de",
+  "tr",
+  "id",
+  "ja"
+ ],
+ "content": {
+  "persona.name": {
+   "ar": "يوسف أحمد",
+   "en": "Adam",
+   "fr": "Lucas",
+   "es": "Diego",
+   "de": "Lukas",
+   "tr": "Emre",
+   "id": "Rizky",
+   "ja": "悠人"
+  },
+  "subject.math.name": {
+   "ar": "الرياضيات",
+   "en": "Mathematics",
+   "fr": "Maths",
+   "es": "Matemáticas",
+   "de": "Mathematik",
+   "tr": "Matematik",
+   "id": "Matematika",
+   "ja": "数学"
+  },
+  "subject.math.desc": {
+   "ar": "التفاضل والتكامل — الفصول 1-4 (منتصف الفصل)",
+   "en": "Calculus — chapters 1-4 (midterm)",
+   "fr": "Calcul différentiel et intégral — chapitres 1-4 (partiel)",
+   "es": "Cálculo — capítulos 1-4 (parcial)",
+   "de": "Analysis — Kapitel 1–4 (Zwischenprüfung)",
+   "tr": "Kalkülüs — 1-4. üniteler (ara sınav)",
+   "id": "Kalkulus — bab 1-4 (UTS)",
+   "ja": "微積分 — 第1〜4章（中間試験）"
+  },
+  "subject.physics.name": {
+   "ar": "الفيزياء",
+   "en": "Physics",
+   "fr": "Physique",
+   "es": "Física",
+   "de": "Physik",
+   "tr": "Fizik",
+   "id": "Fisika",
+   "ja": "物理"
+  },
+  "subject.physics.desc": {
+   "ar": "الكهرباء الساكنة والمجال المغناطيسي",
+   "en": "Electrostatics and the magnetic field",
+   "fr": "Électrostatique et champ magnétique",
+   "es": "Electrostática y campo magnético",
+   "de": "Elektrostatik und Magnetfeld",
+   "tr": "Elektrostatik ve manyetik alan",
+   "id": "Elektrostatika dan medan magnet",
+   "ja": "静電気と磁場"
+  },
+  "subject.chemistry.name": {
+   "ar": "الكيمياء",
+   "en": "Chemistry",
+   "fr": "Chimie",
+   "es": "Química",
+   "de": "Chemie",
+   "tr": "Kimya",
+   "id": "Kimia",
+   "ja": "化学"
+  },
+  "subject.chemistry.desc": {
+   "ar": "الاتزان الكيميائي والحركية التفاعلية",
+   "en": "Chemical equilibrium and reaction kinetics",
+   "fr": "Équilibre chimique et cinétique réactionnelle",
+   "es": "Equilibrio químico y cinética de reacción",
+   "de": "Chemisches Gleichgewicht und Reaktionskinetik",
+   "tr": "Kimyasal denge ve tepkime kinetiği",
+   "id": "Kesetimbangan kimia dan kinetika reaksi",
+   "ja": "化学平衡と反応速度"
+  },
+  "subject.biology.name": {
+   "ar": "الأحياء",
+   "en": "Biology",
+   "fr": "Biologie",
+   "es": "Biología",
+   "de": "Biologie",
+   "tr": "Biyoloji",
+   "id": "Biologi",
+   "ja": "生物"
+  },
+  "subject.biology.desc": {
+   "ar": "الخلية والانقسام الخلوي والوراثة",
+   "en": "The cell, cell division, and genetics",
+   "fr": "La cellule, la division cellulaire et la génétique",
+   "es": "La célula, la división celular y la genética",
+   "de": "Die Zelle, Zellteilung und Genetik",
+   "tr": "Hücre, hücre bölünmesi ve genetik",
+   "id": "Sel, pembelahan sel, dan genetika",
+   "ja": "細胞・細胞分裂・遺伝"
+  },
+  "subject.native.name": {
+   "ar": "اللغة العربية",
+   "en": "Writing",
+   "fr": "Français",
+   "es": "Lengua",
+   "de": "Deutsch",
+   "tr": "Türkçe",
+   "id": "Bahasa Indonesia",
+   "ja": "現代文"
+  },
+  "subject.native.desc": {
+   "ar": "النحو والصرف والتعبير الكتابي",
+   "en": "Grammar, style, and academic writing",
+   "fr": "Grammaire, style et expression écrite",
+   "es": "Gramática, estilo y expresión escrita",
+   "de": "Grammatik, Stil und Aufsatzschreiben",
+   "tr": "Dil bilgisi, üslûp ve yazılı anlatım",
+   "id": "Tata bahasa, gaya, dan penulisan akademik",
+   "ja": "文法・表現・小論文"
+  },
+  "subject.english.name": {
+   "ar": "اللغة الإنجليزية",
+   "en": "English Literature",
+   "fr": "Anglais",
+   "es": "Inglés",
+   "de": "Englisch",
+   "tr": "İngilizce",
+   "id": "Bahasa Inggris",
+   "ja": "英語"
+  },
+  "subject.english.desc": {
+   "ar": "مفردات وقواعد الوحدات 4-6",
+   "en": "Vocabulary and grammar — units 4-6",
+   "fr": "Vocabulaire et grammaire — unités 4-6",
+   "es": "Vocabulario y gramática — unidades 4-6",
+   "de": "Wortschatz und Grammatik — Einheiten 4-6",
+   "tr": "Kelime bilgisi ve dil bilgisi — 4-6. üniteler",
+   "id": "Kosakata dan tata bahasa — unit 4-6",
+   "ja": "語彙と文法 — 第4〜6ユニット"
+  },
+  "subject.history.name": {
+   "ar": "التاريخ",
+   "en": "History",
+   "fr": "Histoire",
+   "es": "Historia",
+   "de": "Geschichte",
+   "tr": "Tarih",
+   "id": "Sejarah",
+   "ja": "歴史"
+  },
+  "subject.history.desc": {
+   "ar": "تاريخ العالم المعاصر — الحربان العالميتان",
+   "en": "Modern world history — the two world wars",
+   "fr": "Histoire du monde contemporain — les deux guerres mondiales",
+   "es": "Historia del mundo moderno — las dos guerras mundiales",
+   "de": "Zeitgeschichte — die beiden Weltkriege",
+   "tr": "Çağdaş dünya tarihi — iki dünya savaşı",
+   "id": "Sejarah dunia modern — dua perang dunia",
+   "ja": "現代世界史 — 二度の世界大戦"
+  },
+  "subject.cs.name": {
+   "ar": "علوم الحاسب",
+   "en": "Computer Science",
+   "fr": "Informatique",
+   "es": "Informática",
+   "de": "Informatik",
+   "tr": "Bilgisayar Bilimi",
+   "id": "Ilmu Komputer",
+   "ja": "情報科学"
+  },
+  "subject.cs.desc": {
+   "ar": "أساسيات البرمجة والمشروع الفصلي بلغة Dart",
+   "en": "Programming fundamentals and the term project in Dart",
+   "fr": "Bases de la programmation et projet semestriel en Dart",
+   "es": "Fundamentos de programación y proyecto trimestral en Dart",
+   "de": "Grundlagen der Programmierung und Semesterprojekt in Dart",
+   "tr": "Programlama temelleri ve Dart ile dönem projesi",
+   "id": "Dasar pemrograman dan proyek semester dengan Dart",
+   "ja": "プログラミング基礎とDartによる学期プロジェクト"
+  },
+  "teacher.math": {
+   "ar": "د. سامي",
+   "en": "Dr. Whitfield",
+   "fr": "M. Vidal",
+   "es": "Dr. Morales",
+   "de": "Dr. Brandt",
+   "tr": "Doç. Dr. Kaya",
+   "id": "Dr. Santoso",
+   "ja": "田中教授"
+  },
+  "teacher.physics_lab": {
+   "ar": "د. هالة",
+   "en": "Dr. Marsh",
+   "fr": "Mme Roussel",
+   "es": "Dra. Herrera",
+   "de": "Dr. Winkler",
+   "tr": "Dr. Aksoy",
+   "id": "Dr. Dewi",
+   "ja": "佐藤博士"
+  },
+  "teacher.physics": {
+   "ar": "د. محمد",
+   "en": "Dr. Rowan",
+   "fr": "M. Lambert",
+   "es": "Dr. Rivas",
+   "de": "Dr. Roth",
+   "tr": "Dr. Demir",
+   "id": "Dr. Wijaya",
+   "ja": "山本博士"
+  },
+  "teacher.native": {
+   "ar": "أ. فاطمة",
+   "en": "Ms. Bennett",
+   "fr": "Mme Belkacem",
+   "es": "Sra. Navarro",
+   "de": "Fr. Sommer",
+   "tr": "Öğr. Gör. Yıldız",
+   "id": "Bu Rahayu",
+   "ja": "林講師"
+  },
+  "teacher.english": {
+   "ar": "د. منى",
+   "en": "Dr. Adams",
+   "fr": "Mme Fontaine",
+   "es": "Sr. Ortiz",
+   "de": "Fr. Berger",
+   "tr": "Öğr. Gör. Arslan",
+   "id": "Pak Fauzi",
+   "ja": "川口講師"
+  },
+  "teacher.history": {
+   "ar": "أ. كريم",
+   "en": "Mr. Cole",
+   "fr": "M. Girard",
+   "es": "Sr. Castillo",
+   "de": "Hr. Brand",
+   "tr": "Öğr. Gör. Aydın",
+   "id": "Pak Wijaya",
+   "ja": "松井講師"
+  },
+  "teacher.cs": {
+   "ar": "م. طارق",
+   "en": "Mr. Foster",
+   "fr": "M. Marchand",
+   "es": "Ing. Navas",
+   "de": "Hr. Frank",
+   "tr": "Müh. Öztürk",
+   "id": "Ir. Hidayat",
+   "ja": "中村技官"
+  },
+  "teacher.chemistry": {
+   "ar": "د. عادل",
+   "en": "Dr. Bell",
+   "fr": "M. Fabre",
+   "es": "Dr. Ríos",
+   "de": "Dr. Baumann",
+   "tr": "Dr. Yavuz",
+   "id": "Dr. Nugroho",
+   "ja": "橋本博士"
+  },
+  "room.main_hall": {
+   "ar": "القاعة الكبرى B",
+   "en": "Main Hall B",
+   "fr": "Grand amphithéâtre B",
+   "es": "Aula magna B",
+   "de": "Großer Hörsaal B",
+   "tr": "Büyük Amfi B",
+   "id": "Aula Besar B",
+   "ja": "大講義室B"
+  },
+  "room.c201": {
+   "ar": "قاعة C-201",
+   "en": "Room C-201",
+   "fr": "Salle C-201",
+   "es": "Aula C-201",
+   "de": "Raum C-201",
+   "tr": "Derslik C-201",
+   "id": "Ruang C-201",
+   "ja": "C-201講義室"
+  },
+  "room.chem_lab": {
+   "ar": "معمل الكيمياء 1",
+   "en": "Chemistry Lab 1",
+   "fr": "Laboratoire de chimie 1",
+   "es": "Laboratorio de química 1",
+   "de": "Chemielabor 1",
+   "tr": "Kimya Laboratuvarı 1",
+   "id": "Lab Kimia 1",
+   "ja": "化学実験室1"
+  },
+  "room.physics_lab": {
+   "ar": "معمل الفيزياء 2",
+   "en": "Physics Lab 2",
+   "fr": "Laboratoire de physique 2",
+   "es": "Laboratorio de física 2",
+   "de": "Physiklabor 2",
+   "tr": "Fizik Laboratuvarı 2",
+   "id": "Lab Fisika 2",
+   "ja": "物理実験室2"
+  },
+  "room.a08": {
+   "ar": "قاعة A-08",
+   "en": "Room A-08",
+   "fr": "Salle A-08",
+   "es": "Aula A-08",
+   "de": "Raum A-08",
+   "tr": "Derslik A-08",
+   "id": "Ruang A-08",
+   "ja": "A-08講義室"
+  },
+  "room.cs_lab": {
+   "ar": "معمل الحاسب 1",
+   "en": "Computer Lab 1",
+   "fr": "Laboratoire d'informatique 1",
+   "es": "Laboratorio de informática 1",
+   "de": "Computerraum 1",
+   "tr": "Bilgisayar Laboratuvarı 1",
+   "id": "Lab Komputer 1",
+   "ja": "計算機実習室1"
+  },
+  "exam.math.name": {
+   "ar": "امتحان الرياضيات",
+   "en": "Math Midterm",
+   "fr": "Maths — Partiel",
+   "es": "Examen de Mate",
+   "de": "Mathe-Klausur",
+   "tr": "Matematik Arasınavı",
+   "id": "Ujian Matematika",
+   "ja": "数学中間試験"
+  },
+  "exam.math.note": {
+   "ar": "يشمل الفصول 1-4. يُسمح بالآلة الحاسبة العلمية غير القابلة للبرمجة.",
+   "en": "Covers chapters 1-4. Non-programmable scientific calculators are allowed.",
+   "fr": "Porte sur les chapitres 1-4. Les calculatrices scientifiques non programmables sont autorisées.",
+   "es": "Abarca los capítulos 1-4. Se permiten calculadoras científicas no programables.",
+   "de": "Umfasst Kapitel 1–4. Nicht programmierbare wissenschaftliche Taschenrechner sind erlaubt.",
+   "tr": "1-4. üniteleri kapsar. Programlanamayan bilimsel hesap makineleri kullanılabilir.",
+   "id": "Mencakup bab 1-4. Kalkulator ilmiah non-program boleh digunakan.",
+   "ja": "第1〜4章から出題。プログラム不可の関数電卓持ち込み可。"
+  },
+  "exam.physics.name": {
+   "ar": "امتحان الفيزياء",
+   "en": "Physics Midterm",
+   "fr": "Physique — Partiel",
+   "es": "Examen de Física",
+   "de": "Physik-Klausur",
+   "tr": "Fizik Arasınavı",
+   "id": "Ujian Fisika",
+   "ja": "物理中間試験"
+  },
+  "exam.chemistry.name": {
+   "ar": "امتحان الكيمياء",
+   "en": "Chemistry Midterm",
+   "fr": "Chimie — Partiel",
+   "es": "Examen de Química",
+   "de": "Chemie-Klausur",
+   "tr": "Kimya Arasınavı",
+   "id": "Ujian Kimia",
+   "ja": "化学中間試験"
+  },
+  "exam.english.name": {
+   "ar": "اختبار الإنجليزية",
+   "en": "English Test 4-6",
+   "fr": "Anglais — Test 4-6",
+   "es": "Test de Inglés 4-6",
+   "de": "Englisch-Test 4-6",
+   "tr": "İngilizce Testi 4-6",
+   "id": "Tes Inggris 4-6",
+   "ja": "英語テスト4-6"
+  },
+  "topic.limits": {
+   "ar": "النهايات والاتصال",
+   "en": "Limits and continuity",
+   "fr": "Limites et continuité",
+   "es": "Límites y continuidad",
+   "de": "Grenzwerte und Stetigkeit",
+   "tr": "Limitler ve süreklilik",
+   "id": "Limit dan kekontinuan",
+   "ja": "極限と連続性"
+  },
+  "topic.deriv_rules": {
+   "ar": "قواعد الاشتقاق",
+   "en": "Differentiation rules",
+   "fr": "Règles de dérivation",
+   "es": "Reglas de derivación",
+   "de": "Ableitungsregeln",
+   "tr": "Türev kuralları",
+   "id": "Aturan turunan",
+   "ja": "微分法則"
+  },
+  "topic.extrema": {
+   "ar": "التطبيقات القصوى للدوال",
+   "en": "Applications of extrema",
+   "fr": "Applications des extrema",
+   "es": "Aplicaciones de los extremos",
+   "de": "Extremwertaufgaben",
+   "tr": "Ekstremum uygulamaları",
+   "id": "Aplikasi nilai ekstrem",
+   "ja": "極値の応用"
+  },
+  "topic.definite_integral": {
+   "ar": "التكامل المحدود",
+   "en": "The definite integral",
+   "fr": "L'intégrale définie",
+   "es": "La integral definida",
+   "de": "Das bestimmte Integral",
+   "tr": "Belirli integral",
+   "id": "Integral tentu",
+   "ja": "定積分"
+  },
+  "topic.coulomb": {
+   "ar": "قانون كولوم",
+   "en": "Coulomb's law",
+   "fr": "Loi de Coulomb",
+   "es": "Ley de Coulomb",
+   "de": "Coulomb-Gesetz",
+   "tr": "Coulomb yasası",
+   "id": "Hukum Coulomb",
+   "ja": "クーロンの法則"
+  },
+  "topic.efield": {
+   "ar": "المجال الكهربائي",
+   "en": "The electric field",
+   "fr": "Le champ électrique",
+   "es": "El campo eléctrico",
+   "de": "Das elektrische Feld",
+   "tr": "Elektrik alanı",
+   "id": "Medan listrik",
+   "ja": "電場"
+  },
+  "topic.potential": {
+   "ar": "فرق الجهد",
+   "en": "Potential difference",
+   "fr": "La différence de potentiel",
+   "es": "La diferencia de potencial",
+   "de": "Die Potentialdifferenz",
+   "tr": "Potansiyel farkı",
+   "id": "Beda potensial",
+   "ja": "電位差"
+  },
+  "topic.capacitance": {
+   "ar": "السعة الكهربائية",
+   "en": "Capacitance",
+   "fr": "La capacité électrique",
+   "es": "La capacitancia",
+   "de": "Die Kapazität",
+   "tr": "Kapasitans",
+   "id": "Kapasitansi",
+   "ja": "静電容量"
+  },
+  "topic.le_chatelier": {
+   "ar": "مبدأ لو شاتلييه",
+   "en": "Le Chatelier's principle",
+   "fr": "Principe de Le Chatelier",
+   "es": "Principio de Le Chatelier",
+   "de": "Prinzip von Le Chatelier",
+   "tr": "Le Chatelier ilkesi",
+   "id": "Asas Le Chatelier",
+   "ja": "ル・シャトリエの原理"
+  },
+  "topic.eq_constant": {
+   "ar": "ثابت الاتزان",
+   "en": "The equilibrium constant",
+   "fr": "La constante d'équilibre",
+   "es": "La constante de equilibrio",
+   "de": "Die Gleichgewichtskonstante",
+   "tr": "Denge sabiti",
+   "id": "Tetapan kesetimbangan",
+   "ja": "平衡定数"
+  },
+  "topic.reaction_rate": {
+   "ar": "سرعة التفاعل",
+   "en": "Rate of reaction",
+   "fr": "La vitesse de réaction",
+   "es": "La velocidad de reacción",
+   "de": "Die Reaktionsgeschwindigkeit",
+   "tr": "Tepkime hızı",
+   "id": "Laju reaksi",
+   "ja": "反応速度"
+  },
+  "topic.titration": {
+   "ar": "التحليل الحجمي",
+   "en": "Titration",
+   "fr": "Le titrage",
+   "es": "La valoración (titulación)",
+   "de": "Die Titration",
+   "tr": "Titrimetri",
+   "id": "Titrasi",
+   "ja": "滴定"
+  },
+  "tag.homework": {
+   "ar": "واجب",
+   "en": "homework",
+   "fr": "devoirs",
+   "es": "tarea",
+   "de": "Hausaufgabe",
+   "tr": "ödev",
+   "id": "tugas",
+   "ja": "課題"
+  },
+  "tag.math": {
+   "ar": "رياضيات",
+   "en": "math",
+   "fr": "maths",
+   "es": "matemáticas",
+   "de": "Mathe",
+   "tr": "matematik",
+   "id": "matematika",
+   "ja": "数学"
+  },
+  "tag.summarize": {
+   "ar": "تلخيص",
+   "en": "summarize",
+   "fr": "résumé",
+   "es": "resumen",
+   "de": "Zusammenfassung",
+   "tr": "özet",
+   "id": "ringkasan",
+   "ja": "要約"
+  },
+  "tag.review": {
+   "ar": "مراجعة",
+   "en": "review",
+   "fr": "révision",
+   "es": "repaso",
+   "de": "Wiederholung",
+   "tr": "tekrar",
+   "id": "review",
+   "ja": "復習"
+  },
+  "tag.exam": {
+   "ar": "امتحان",
+   "en": "exam",
+   "fr": "examen",
+   "es": "examen",
+   "de": "Prüfung",
+   "tr": "sınav",
+   "id": "ujian",
+   "ja": "試験"
+  },
+  "tag.past_paper": {
+   "ar": "نموذج",
+   "en": "past paper",
+   "fr": "annale",
+   "es": "examen de práctica",
+   "de": "Altklausur",
+   "tr": "çıkmış soru",
+   "id": "soal tahun lalu",
+   "ja": "過去問"
+  },
+  "tag.cards": {
+   "ar": "بطاقات",
+   "en": "flashcards",
+   "fr": "cartes",
+   "es": "tarjetas",
+   "de": "Karten",
+   "tr": "kartlar",
+   "id": "kartu",
+   "ja": "カード"
+  },
+  "tag.reading": {
+   "ar": "قراءة",
+   "en": "reading",
+   "fr": "lecture",
+   "es": "lectura",
+   "de": "Lektüre",
+   "tr": "okuma",
+   "id": "membaca",
+   "ja": "読書"
+  },
+  "tag.organize": {
+   "ar": "تنظيم",
+   "en": "organize",
+   "fr": "organisation",
+   "es": "organizar",
+   "de": "aufräumen",
+   "tr": "düzenleme",
+   "id": "merapikan",
+   "ja": "整理"
+  },
+  "tag.problems": {
+   "ar": "مسائل",
+   "en": "problems",
+   "fr": "exercices",
+   "es": "problemas",
+   "de": "Aufgaben",
+   "tr": "sorular",
+   "id": "soal",
+   "ja": "問題演習"
+  },
+  "tag.writing": {
+   "ar": "كتابة",
+   "en": "writing",
+   "fr": "rédaction",
+   "es": "escritura",
+   "de": "Schreiben",
+   "tr": "yazma",
+   "id": "menulis",
+   "ja": "作文"
+  },
+  "tag.grammar": {
+   "ar": "نحو",
+   "en": "grammar",
+   "fr": "grammaire",
+   "es": "gramática",
+   "de": "Grammatik",
+   "tr": "dil bilgisi",
+   "id": "tata bahasa",
+   "ja": "文法"
+  },
+  "tag.studying": {
+   "ar": "مذاكرة",
+   "en": "studying",
+   "fr": "étude",
+   "es": "estudio",
+   "de": "Lernen",
+   "tr": "çalışma",
+   "id": "belajar",
+   "ja": "勉強"
+  },
+  "tag.project": {
+   "ar": "مشروع",
+   "en": "project",
+   "fr": "projet",
+   "es": "proyecto",
+   "de": "Projekt",
+   "tr": "proje",
+   "id": "proyek",
+   "ja": "プロジェクト"
+  },
+  "tag.coding": {
+   "ar": "برمجة",
+   "en": "coding",
+   "fr": "programmation",
+   "es": "programación",
+   "de": "Programmierung",
+   "tr": "kodlama",
+   "id": "pemrograman",
+   "ja": "プログラミング"
+  },
+  "tag.daily": {
+   "ar": "يومي",
+   "en": "daily",
+   "fr": "quotidien",
+   "es": "diario",
+   "de": "täglich",
+   "tr": "günlük",
+   "id": "harian",
+   "ja": "毎日"
+  },
+  "tag.memorize": {
+   "ar": "حفظ",
+   "en": "memorize",
+   "fr": "mémorisation",
+   "es": "memorizar",
+   "de": "Auswendiglernen",
+   "tr": "ezber",
+   "id": "hafalan",
+   "ja": "暗記"
+  },
+  "tag.solve": {
+   "ar": "حل مسائل",
+   "en": "solve",
+   "fr": "résoudre",
+   "es": "resolver",
+   "de": "lösen",
+   "tr": "çöz",
+   "id": "kerjakan",
+   "ja": "問題を解く"
+  },
+  "tag.laws": {
+   "ar": "قوانين",
+   "en": "laws",
+   "fr": "lois",
+   "es": "leyes",
+   "de": "Gesetze",
+   "tr": "kanunlar",
+   "id": "hukum",
+   "ja": "法則"
+  },
+  "tag.unit5": {
+   "ar": "وحدة-5",
+   "en": "unit-5",
+   "fr": "unité-5",
+   "es": "unidad-5",
+   "de": "Einheit-5",
+   "tr": "ünite-5",
+   "id": "unit-5",
+   "ja": "ユニット5"
+  },
+  "tag.important": {
+   "ar": "مهم",
+   "en": "important",
+   "fr": "important",
+   "es": "importante",
+   "de": "wichtig",
+   "tr": "önemli",
+   "id": "penting",
+   "ja": "重要"
+  },
+  "task.overdue_integral": {
+   "ar": "حل تدريبات الفصل الثالث — التكامل بالتجزئة",
+   "en": "Solve chapter 3 exercises — integration by parts",
+   "fr": "Résoudre les exercices du chapitre 3 — intégration par parties",
+   "es": "Resolver los ejercicios del capítulo 3 — integración por partes",
+   "de": "Aufgaben zu Kapitel 3 lösen — partielle Integration",
+   "tr": "3. ünite alıştırmalarını çöz — kısmi integrasyon",
+   "id": "Kerjakan latihan bab 3 — integral parsial",
+   "ja": "第3章の演習を解く — 部分積分"
+  },
+  "task.overdue_integral.note": {
+   "ar": "التمارين الزوجية من صفحة 84.",
+   "en": "The even-numbered exercises on page 84.",
+   "fr": "Les exercices pairs de la page 84.",
+   "es": "Los ejercicios pares de la página 84.",
+   "de": "Die geradzahligen Aufgaben auf Seite 84.",
+   "tr": "84. sayfadaki çift numaralı alıştırmalar.",
+   "id": "Soal bernomor genap di halaman 84.",
+   "ja": "84ページの偶数番号の問題。"
+  },
+  "task.overdue_physics_summary": {
+   "ar": "تلخيص محاضرة الفيزياء الثامنة — السعة",
+   "en": "Summarize physics lecture 8 — capacitance",
+   "fr": "Résumer le cours de physique n°8 — la capacité",
+   "es": "Resumir la clase de física 8 — capacitancia",
+   "de": "Physik-Vorlesung 8 zusammenfassen — Kapazität",
+   "tr": "Fizik 8. dersi özetle — kapasitans",
+   "id": "Ringkas kuliah fisika 8 — kapasitansi",
+   "ja": "物理 第8回講義を要約 — 静電容量"
+  },
+  "task.today_derivatives": {
+   "ar": "مراجعة قواعد الاشتقاق والتفاضل الضمني",
+   "en": "Review differentiation rules and implicit differentiation",
+   "fr": "Réviser les règles de dérivation et la dérivation implicite",
+   "es": "Repasar las reglas de derivación y la derivación implícita",
+   "de": "Ableitungsregeln und implizite Differentiation wiederholen",
+   "tr": "Türev kurallarını ve örtük türevi tekrar et",
+   "id": "Review aturan turunan dan turunan implisit",
+   "ja": "微分法則と陰関数微分を復習"
+  },
+  "task.today_past_paper": {
+   "ar": "حل نموذج امتحان الرياضيات 2024 كاملاً",
+   "en": "Solve the full 2024 math past paper",
+   "fr": "Résoudre l'annale de mathématiques 2024 en entier",
+   "es": "Resolver el examen de matemáticas 2024 completo",
+   "de": "Die komplette Mathe-Altklausur 2024 lösen",
+   "tr": "2024 matematik çıkmış sınavını tamamen çöz",
+   "id": "Kerjakan soal matematika tahun 2024 lengkap",
+   "ja": "2024年度数学の過去問を完全に解く"
+  },
+  "task.today_past_paper.note": {
+   "ar": "محاكاة ظروف الامتحان: توقيت متصل دون مقاطعات.",
+   "en": "Simulate exam conditions: one timed sitting, no interruptions.",
+   "fr": "Simuler les conditions de l'examen : une séance chronométrée, sans interruption.",
+   "es": "Simular las condiciones del examen: una sesión cronometrada, sin interrupciones.",
+   "de": "Prüfungsbedingungen simulieren: eine zeitgesteuerte Sitzung ohne Unterbrechungen.",
+   "tr": "Sınav koşullarını taklit et: tek oturum, süre tutarak, kesintisiz.",
+   "id": "Simulasikan kondisi ujian: satu sesi terukur waktu, tanpa gangguan.",
+   "ja": "試験条件を再現：時計を測り中断せず一気に解く。"
+  },
+  "task.today_cards": {
+   "ar": "مراجعة بطاقات مفردات الوحدة الخامسة",
+   "en": "Review the unit 5 vocabulary deck",
+   "fr": "Réviser le paquet de vocabulaire de l’unité 5",
+   "es": "Repasar el mazo de vocabulario de la unidad 5",
+   "de": "Das Vokabeldeck zu Einheit 5 wiederholen",
+   "tr": "5. ünite kelime destesini tekrar et",
+   "id": "Review dek kosakata unit 5",
+   "ja": "ユニット5の単語カードを復習"
+  },
+  "task.today_equilibrium": {
+   "ar": "قراءة فصل الاتزان الكيميائي + تدوين الملاحظات",
+   "en": "Read the chemical equilibrium chapter + take notes",
+   "fr": "Lire le chapitre sur l'équilibre chimique + prendre des notes",
+   "es": "Leer el capítulo de equilibrio químico + tomar notas",
+   "de": "Das Kapitel zum chemischen Gleichgewicht lesen + Notizen machen",
+   "tr": "Kimyasal denge ünitesini oku + not al",
+   "id": "Baca bab kesetimbangan kimia + buat catatan",
+   "ja": "化学平衡の章を読んでノートを取る"
+  },
+  "task.today_organize": {
+   "ar": "ترتيب الملخصات وطباعة ما يلزم للامتحان",
+   "en": "Organize summaries and print what the exam needs",
+   "fr": "Classer les résumés et imprimer le nécessaire pour l'examen",
+   "es": "Ordenar los resúmenes e imprimir lo necesario para el examen",
+   "de": "Zusammenfassungen sortieren und Prüfungsunterlagen ausdrucken",
+   "tr": "Özetleri düzenle ve sınav için gerekenleri yazdır",
+   "id": "Rapikan ringkasan dan cetak keperluan ujian",
+   "ja": "まとめノートを整理し試験に必要なものを印刷"
+  },
+  "task.upcoming_em": {
+   "ar": "حل مسائل الكهرومغناطيسية — الدرس الخامس",
+   "en": "Solve electromagnetism problems — lesson 5",
+   "fr": "Résoudre les exercices d'électromagnétisme — leçon 5",
+   "es": "Resolver problemas de electromagnetismo — lección 5",
+   "de": "Elektromagnetismus-Aufgaben lösen — Lektion 5",
+   "tr": "Elektromanyetizma sorularını çöz — 5. ders",
+   "id": "Kerjakan soal elektromagnetisme — pelajaran 5",
+   "ja": "電磁気学の問題を解く — 第5回"
+  },
+  "task.upcoming_biology": {
+   "ar": "حل واجب الأحياء — انقسام الخلية",
+   "en": "Do the biology homework — cell division",
+   "fr": "Faire le devoir de biologie — la division cellulaire",
+   "es": "Hacer la tarea de biología — la división celular",
+   "de": "Biologie-Hausaufgabe machen — Zellteilung",
+   "tr": "Biyoloji ödevini yap — hücre bölünmesi",
+   "id": "Kerjakan tugas biologi — pembelahan sel",
+   "ja": "生物の課題をやる — 細胞分裂"
+  },
+  "task.upcoming_essay": {
+   "ar": "كتابة مقال قصير بالإنجليزية (150 كلمة)",
+   "en": "Write a short essay (150 words)",
+   "fr": "Rédiger une courte dissertation (150 mots)",
+   "es": "Escribir un ensayo corto (150 palabras)",
+   "de": "Einen kurzen Aufsatz schreiben (150 Wörter)",
+   "tr": "Kısa bir kompozisyon yaz (150 kelime)",
+   "id": "Menulis esai singkat (150 kata)",
+   "ja": "小論文を書く（150語）"
+  },
+  "task.upcoming_native": {
+   "ar": "مراجعة قواعد النحو — الأفعال الناقصة",
+   "en": "Review grammar — modal verbs",
+   "fr": "Réviser la grammaire — les verbes modaux",
+   "es": "Repasar gramática — los verbos modales",
+   "de": "Grammatik wiederholen — Modalverben",
+   "tr": "Dil bilgisini tekrar et — kip çekimleri",
+   "id": "Review tata bahasa — kata kerja modal",
+   "ja": "文法を復習 — 助動詞"
+  },
+  "task.upcoming_history": {
+   "ar": "مذاكرة التاريخ — أسباب الحرب العالمية الثانية",
+   "en": "Study history — causes of World War II",
+   "fr": "Réviser l’histoire — les causes de la Seconde Guerre mondiale",
+   "es": "Estudiar historia — causas de la Segunda Guerra Mundial",
+   "de": "Geschichte lernen — die Ursachen des Zweiten Weltkriegs",
+   "tr": "Tarih çalış — İkinci Dünya Savaşı’nın nedenleri",
+   "id": "Belajar sejarah — penyebab Perang Dunia II",
+   "ja": "歴史を勉強 — 第二次世界大戦の原因"
+  },
+  "task.upcoming_chem_review": {
+   "ar": "مراجعة شاملة للكيمياء قبل الامتحان",
+   "en": "Full chemistry review before the exam",
+   "fr": "Révision générale de chimie avant l’examen",
+   "es": "Repaso completo de química antes del examen",
+   "de": "Vollständige Chemie-Wiederholung vor der Prüfung",
+   "tr": "Sınav öncesi kapsamlı kimya tekrarı",
+   "id": "Review kimia menyeluruh sebelum ujian",
+   "ja": "試験前の化学の総復習"
+  },
+  "task.upcoming_cs_project": {
+   "ar": "مشروع البرمجة — تطبيق آلة حاسبة علمية",
+   "en": "Programming project — a scientific calculator app",
+   "fr": "Projet de programmation — une calculatrice scientifique",
+   "es": "Proyecto de programación — una calculadora científica",
+   "de": "Programmierprojekt — ein wissenschaftlicher Taschenrechner",
+   "tr": "Programlama projesi — bilimsel hesap makinesi uygulaması",
+   "id": "Proyek pemrograman — aplikasi kalkulator ilmiah",
+   "ja": "プログラミングプロジェクト — 関数電卓アプリ"
+  },
+  "task.recurring_cards": {
+   "ar": "مراجعة البطاقات اليومية (دقائق معدودة)",
+   "en": "Daily flashcard review (just a few minutes)",
+   "fr": "Révision quotidienne des cartes (quelques minutes)",
+   "es": "Repaso diario de tarjetas (solo unos minutos)",
+   "de": "Tägliche Kartenwiederholung (nur ein paar Minuten)",
+   "tr": "Günlük kart tekrarı (yalnızca birkaç dakika)",
+   "id": "Review kartu harian (hanya beberapa menit)",
+   "ja": "毎日のカード復習（ほんの数分）"
+  },
+  "task.done.limits": {
+   "ar": "حل تدريبات النهايات — الفصل الأول",
+   "en": "Solve limits exercises — chapter 1",
+   "fr": "Résoudre les exercices sur les limites — chapitre 1",
+   "es": "Resolver ejercicios de límites — capítulo 1",
+   "de": "Grenzwert-Aufgaben lösen — Kapitel 1",
+   "tr": "Limit alıştırmalarını çöz — 1. ünite",
+   "id": "Kerjakan latihan limit — bab 1",
+   "ja": "極限の演習を解く — 第1章"
+  },
+  "task.done.trig": {
+   "ar": "مراجعة الدوال المثلثية والعكسية",
+   "en": "Review trigonometric and inverse functions",
+   "fr": "Réviser les fonctions trigonométriques et réciproques",
+   "es": "Repasar las funciones trigonométricas e inversas",
+   "de": "Trigonometrische und Umkehrfunktionen wiederholen",
+   "tr": "Trigonometrik ve ters fonksiyonları tekrar et",
+   "id": "Review fungsi trigonometri dan inversnya",
+   "ja": "三角関数と逆関数を復習"
+  },
+  "task.done.subst": {
+   "ar": "حل مسائل التكامل بالتعويض",
+   "en": "Solve integration by substitution problems",
+   "fr": "Résoudre des intégrales par substitution",
+   "es": "Resolver integrales por sustitución",
+   "de": "Integrale durch Substitution lösen",
+   "tr": "Yerine koyma yöntemiyle integral sorularını çöz",
+   "id": "Kerjakan integral dengan substitusi",
+   "ja": "置換積分の問題を解く"
+  },
+  "task.done.implicit": {
+   "ar": "إعداد ملخص التفاضل الضمني",
+   "en": "Prepare the implicit differentiation summary",
+   "fr": "Préparer le résumé sur la dérivation implicite",
+   "es": "Preparar el resumen de derivación implícita",
+   "de": "Zusammenfassung zur impliziten Differentiation erstellen",
+   "tr": "Örtük türev özetini hazırla",
+   "id": "Siapkan ringkasan turunan implisit",
+   "ja": "陰関数微分のまとめを作る"
+  },
+  "task.done.mock_quiz": {
+   "ar": "حل نموذج امتحان قصير (تدريب)",
+   "en": "Solve a short mock quiz (practice)",
+   "fr": "Résoudre un mini-test blanc (entraînement)",
+   "es": "Resolver un examen de práctica corto",
+   "de": "Ein kurzes Probeklausur (Übung) lösen",
+   "tr": "Kısa bir deneme sınavı çöz (alıştırma)",
+   "id": "Kerjakan kuis singkat (latihan)",
+   "ja": "模擬小テストを解く（練習）"
+  },
+  "task.done.motion": {
+   "ar": "مراجعة قوانين الحركة والقوى",
+   "en": "Review the laws of motion and forces",
+   "fr": "Réviser les lois du mouvement et des forces",
+   "es": "Repasar las leyes del movimiento y las fuerzas",
+   "de": "Die Bewegungs- und Kraftgesetze wiederholen",
+   "tr": "Hareket ve kuvvet kanunlarını tekrar et",
+   "id": "Review hukum gerak dan gaya",
+   "ja": "運動と力の法則を復習"
+  },
+  "task.done.circuits": {
+   "ar": "حل واجب الفيزياء — الدوائر الكهربائية",
+   "en": "Do the physics homework — electric circuits",
+   "fr": "Faire le devoir de physique — les circuits électriques",
+   "es": "Hacer la tarea de física — circuitos eléctricos",
+   "de": "Physik-Hausaufgabe machen — elektrische Schaltungen",
+   "tr": "Fizik ödevini yap — elektrik devreleri",
+   "id": "Kerjakan tugas fisika — rangkaian listrik",
+   "ja": "物理の課題をやる — 電気回路"
+  },
+  "task.done.physics_cards": {
+   "ar": "إعداد بطاقات قوانين الفيزياء",
+   "en": "Make flashcards for the physics laws",
+   "fr": "Créer des cartes des lois de physique",
+   "es": "Crear tarjetas de las leyes de física",
+   "de": "Karten für die physikalischen Gesetze erstellen",
+   "tr": "Fizik kanunları için kartlar hazırla",
+   "id": "Buat kartu hukum fisika",
+   "ja": "物理法則のカードを作る"
+  },
+  "task.done.electrostatics": {
+   "ar": "مراجعة محاضرة الكهرباء الساكنة",
+   "en": "Review the electrostatics lecture",
+   "fr": "Réviser le cours d'électrostatique",
+   "es": "Repasar la clase de electrostática",
+   "de": "Die Vorlesung zur Elektrostatik wiederholen",
+   "tr": "Elektrostatik dersini tekrar et",
+   "id": "Review kuliah elektrostatika",
+   "ja": "静電気の講義を復習"
+  },
+  "task.done.org_chem": {
+   "ar": "حل واجب الكيمياء العضوية",
+   "en": "Do the organic chemistry homework",
+   "fr": "Faire le devoir de chimie organique",
+   "es": "Hacer la tarea de química orgánica",
+   "de": "Hausaufgabe zur organischen Chemie machen",
+   "tr": "Organik kimya ödevini yap",
+   "id": "Kerjakan tugas kimia organik",
+   "ja": "有機化学の課題をやる"
+  },
+  "task.done.element_cards": {
+   "ar": "مراجعة بطاقات رموز العناصر",
+   "en": "Review the element symbols deck",
+   "fr": "Réviser le paquet des symboles des éléments",
+   "es": "Repasar el mazo de símbolos de elementos",
+   "de": "Das Deck mit den Elementsymbolen wiederholen",
+   "tr": "Element sembolleri destesini tekrar et",
+   "id": "Review dek simbol unsur",
+   "ja": "元素記号のカードを復習"
+  },
+  "task.done.membrane": {
+   "ar": "قراءة فصل الغشاء الخلوي",
+   "en": "Read the cell membrane chapter",
+   "fr": "Lire le chapitre sur la membrane cellulaire",
+   "es": "Leer el capítulo de la membrana celular",
+   "de": "Das Kapitel zur Zellmembran lesen",
+   "tr": "Hücre zarı ünitesini oku",
+   "id": "Baca bab membran sel",
+   "ja": "細胞膜の章を読む"
+  },
+  "task.done.mendel": {
+   "ar": "تلخيص فصل الوراثة — مندل",
+   "en": "Summarize the genetics chapter — Mendel",
+   "fr": "Résumer le chapitre de génétique — Mendel",
+   "es": "Resumir el capítulo de genética — Mendel",
+   "de": "Das Genetik-Kapitel zusammenfassen — Mendel",
+   "tr": "Genetik ünitesini özetle — Mendel",
+   "id": "Ringkas bab genetika — Mendel",
+   "ja": "遺伝の章を要約 — メンデル"
+  },
+  "task.done.bio_quiz": {
+   "ar": "مراجعة سريعة قبل الاختبار القصير في الأحياء",
+   "en": "Quick review before the biology quiz",
+   "fr": "Révision rapide avant le test de biologie",
+   "es": "Repaso rápido antes del examen corto de biología",
+   "de": "Kurze Wiederholung vor dem Bio-Test",
+   "tr": "Biyoloji kısa sınavı öncesi hızlı tekrar",
+   "id": "Review singkat sebelum kuis biologi",
+   "ja": "生物の小テスト前の簡単な復習"
+  },
+  "task.done.kana_lesson": {
+   "ar": "تلخيص درس كان وأخواتها",
+   "en": "Summarize the linking-verbs lesson",
+   "fr": "Résumer la leçon sur les verbes attributifs",
+   "es": "Resumir la lección de los verbos copulativos",
+   "de": "Die Lektion zu Kopulaverben zusammenfassen",
+   "tr": "Ek fiil dersini özetle",
+   "id": "Ringkas pelajaran kata kerja kopula",
+   "ja": "指定動詞の授業を要約"
+  },
+  "task.done.parsing": {
+   "ar": "حل واجب النحو — الإعراب",
+   "en": "Do the grammar homework — syntactic analysis",
+   "fr": "Faire le devoir de grammaire — l'analyse syntaxique",
+   "es": "Hacer la tarea de gramática — análisis sintáctico",
+   "de": "Grammatik-Hausaufgabe — Satzanalyse",
+   "tr": "Dil bilgisi ödevini yap — cümle çözümlemesi",
+   "id": "Kerjakan tugas tata bahasa — analisis sintaksis",
+   "ja": "文法の課題をやる — 構文解析"
+  },
+  "task.done.vocab20": {
+   "ar": "حفظ 20 كلمة إنجليزية جديدة",
+   "en": "Memorize 20 new vocabulary words",
+   "fr": "Mémoriser 20 nouveaux mots de vocabulaire",
+   "es": "Memorizar 20 palabras nuevas de vocabulario",
+   "de": "20 neue Vokabeln auswendig lernen",
+   "tr": "20 yeni İngilizce kelime ezberle",
+   "id": "Hafalkan 20 kosakata baru",
+   "ja": "新しい単語を20個暗記"
+  },
+  "task.done.story": {
+   "ar": "قراءة قصة قصيرة + أسئلة الفهم",
+   "en": "Read a short story + comprehension questions",
+   "fr": "Lire une nouvelle + questions de compréhension",
+   "es": "Leer un cuento corto + preguntas de comprensión",
+   "de": "Eine Kurzgeschichte lesen + Verständnisfragen",
+   "tr": "Kısa öykü oku + anlama soruları",
+   "id": "Baca cerpen + soal pemahaman",
+   "ja": "短編を読む + 読解問題"
+  },
+  "task.done.translation": {
+   "ar": "ترجمة نص أكاديمي قصير",
+   "en": "Translate a short academic text",
+   "fr": "Traduire un court texte académique",
+   "es": "Traducir un texto académico breve",
+   "de": "Einen kurzen Fachtext übersetzen",
+   "tr": "Kısa bir akademik metni çevir",
+   "id": "Terjemahkan teks akademik singkat",
+   "ja": "短い学術文を翻訳"
+  },
+  "task.done.ww1": {
+   "ar": "مراجعة مذكرات التاريخ — الحرب الأولى",
+   "en": "Review history notes — World War I",
+   "fr": "Réviser les notes d’histoire — la Première Guerre mondiale",
+   "es": "Repasar los apuntes de historia — la Primera Guerra Mundial",
+   "de": "Geschichtsaufzeichnungen wiederholen — der Erste Weltkrieg",
+   "tr": "Tarih notlarını tekrar et — Birinci Dünya Savaşı",
+   "id": "Review catatan sejarah — Perang Dunia I",
+   "ja": "歴史ノートを復習 — 第一次世界大戦"
+  },
+  "task.done.loops": {
+   "ar": "حل أسئلة المحاضرة السابقة (الحلقات التكرارية)",
+   "en": "Answer last lecture’s questions (iteration loops)",
+   "fr": "Répondre aux questions du dernier cours (les boucles d'itération)",
+   "es": "Responder las preguntas de la última clase (bucles de iteración)",
+   "de": "Fragen der letzten Vorlesung beantworten (Schleifen)",
+   "tr": "Geçen dersin sorularını çöz (döngüler)",
+   "id": "Jawab soal kuliah lalu (perulangan)",
+   "ja": "前回の講義問題に答える（ループ）"
+  },
+  "task.done.dart_docs": {
+   "ar": "قراءة توثيق مكتبة الرياضيات في Dart",
+   "en": "Read the Dart math library documentation",
+   "fr": "Lire la documentation de la bibliothèque math de Dart",
+   "es": "Leer la documentación de la librería matemática de Dart",
+   "de": "Die Dokumentation der Dart-Mathe-Bibliothek lesen",
+   "tr": "Dart matematik kütüphanesi belgelerini oku",
+   "id": "Baca dokumentasi pustaka matematika Dart",
+   "ja": "Dartの数学ライブラリのドキュメントを読む"
+  },
+  "subtask.paper_part1": {
+   "ar": "الجزء الأول — الاختيار من متعدد (10 أسئلة)",
+   "en": "Part 1 — multiple choice (10 questions)",
+   "fr": "Partie 1 — choix multiple (10 questions)",
+   "es": "Parte 1 — opción múltiple (10 preguntas)",
+   "de": "Teil 1 — Multiple Choice (10 Fragen)",
+   "tr": "1. bölüm — çoktan seçmeli (10 soru)",
+   "id": "Bagian 1 — pilihan ganda (10 soal)",
+   "ja": "第1部 — 選択式（10問）"
+  },
+  "subtask.paper_part2": {
+   "ar": "الجزء الثاني — المسائل المقالية (4 مسائل)",
+   "en": "Part 2 — written problems (4 questions)",
+   "fr": "Partie 2 — exercices rédigés (4 exercices)",
+   "es": "Parte 2 — problemas de desarrollo (4 problemas)",
+   "de": "Teil 2 — Rechenaufgaben (4 Aufgaben)",
+   "tr": "2. bölüm — klasik sorular (4 soru)",
+   "id": "Bagian 2 — soal uraian (4 soal)",
+   "ja": "第2部 — 記述式（4問）"
+  },
+  "subtask.paper_part3": {
+   "ar": "الجزء الثالث — مسائل إضافية للتفوق",
+   "en": "Part 3 — bonus problems for top marks",
+   "fr": "Partie 3 — problèmes bonus pour viser l’excellence",
+   "es": "Parte 3 — problemas extra para sobresalir",
+   "de": "Teil 3 — Zusatzaufgaben für die Bestnote",
+   "tr": "3. bölüm — başarı için ek sorular",
+   "id": "Bagian 3 — soal bonus untuk nilai tertinggi",
+   "ja": "第3部 — 高得点狙いの追加問題"
+  },
+  "subtask.cs_ui": {
+   "ar": "تصميم واجهة الآلة الحاسبة",
+   "en": "Design the calculator UI",
+   "fr": "Concevoir l'interface de la calculatrice",
+   "es": "Diseñar la interfaz de la calculadora",
+   "de": "Die Benutzeroberfläche des Taschenrechners entwerfen",
+   "tr": "Hesap makinesi arayüzünü tasarla",
+   "id": "Rancang antarmuka kalkulator",
+   "ja": "電卓のUIを設計"
+  },
+  "subtask.cs_logic": {
+   "ar": "كتابة منطق العمليات العلمية",
+   "en": "Write the scientific operations logic",
+   "fr": "Écrire la logique des opérations scientifiques",
+   "es": "Escribir la lógica de las operaciones científicas",
+   "de": "Die Logik der wissenschaftlichen Operationen schreiben",
+   "tr": "Bilimsel işlem mantığını yaz",
+   "id": "Tulis logika operasi ilmiah",
+   "ja": "科学演算のロジックを書く"
+  },
+  "subtask.cs_final": {
+   "ar": "الاختبار النهائي وتسليم المشروع",
+   "en": "Final testing and project submission",
+   "fr": "Tests finaux et remise du projet",
+   "es": "Pruebas finales y entrega del proyecto",
+   "de": "Abschließende Tests und Projektabgabe",
+   "tr": "Son testler ve proje teslimi",
+   "id": "Pengujian akhir dan pengumpulan proyek",
+   "ja": "最終テストとプロジェクト提出"
+  },
+  "goal.midterms": {
+   "ar": "التفوق في امتحانات منتصف الفصل بمعدل 90%+",
+   "en": "Excell in the midterm exams with 90%+ average",
+   "fr": "Exceller aux examens partiels avec 90 % et plus",
+   "es": "Sobresalir en los exámenes parciales con 90%+ de promedio",
+   "de": "In den Zwischenprüfungen mit 90 %+ glänzen",
+   "tr": "Ara sınavlarda %90+ ortalamayla başarılı ol",
+   "id": "Berprestasi di UTS dengan rata-rata 90+",
+   "ja": "中間試験で平均90％以上を達成"
+  },
+  "goal.midterms.note": {
+   "ar": "خطة مركزة: الرياضيات ثم الفيزياء ثم الكيمياء.",
+   "en": "Focused plan: math first, then physics, then chemistry.",
+   "fr": "Plan ciblé : d’abord les maths, puis la physique, puis la chimie.",
+   "es": "Plan centrado: primero matemáticas, luego física y después química.",
+   "de": "Fokussierter Plan: erst Mathe, dann Physik, dann Chemie.",
+   "tr": "Odaklı plan: önce matematik, sonra fizik, sonra kimya.",
+   "id": "Rencana terfokus: matematika dulu, lalu fisika, lalu kimia.",
+   "ja": "集中プラン：数学→物理→化学の順で。"
+  },
+  "goal.calculus": {
+   "ar": "إتقان التفاضل والتكامل قبل الامتحان",
+   "en": "Master calculus before the exam",
+   "fr": "Maîtriser le calcul différentiel et intégral avant l'examen",
+   "es": "Dominar el cálculo antes del examen",
+   "de": "Die Analysis vor der Prüfung beherrschen",
+   "tr": "Sınav öncesi kalkülüse hâkim ol",
+   "id": "Kuasai kalkulus sebelum ujian",
+   "ja": "試験前に微積分をマスターする"
+  },
+  "goal.weekly30": {
+   "ar": "مذاكرة 30 ساعة أسبوعياً بانتظام",
+   "en": "Study 30 hours a week, consistently",
+   "fr": "Étudier 30 heures par semaine, avec régularité",
+   "es": "Estudiar 30 horas semanales con constancia",
+   "de": "Beständig 30 Stunden pro Woche lernen",
+   "tr": "Düzenli olarak haftada 30 saat çalış",
+   "id": "Belajar 30 jam per minggu secara konsisten",
+   "ja": "週30時間、コンスタントに勉強する"
+  },
+  "goal.gpa": {
+   "ar": "رفع المعدل التراكمي إلى 3.7",
+   "en": "Raise my GPA to 3.7",
+   "fr": "Porter ma moyenne générale à 3,7",
+   "es": "Subir mi media a 3.7",
+   "de": "Meinen Notenschnitt auf 3,7 heben",
+   "tr": "Genel not ortalamamı 3,7’ye çıkar",
+   "id": "Naikkan IPK ke 3,7",
+   "ja": "GPAを3.7まで上げる"
+  },
+  "goal.gpa.note": {
+   "ar": "يتطلب تفوقاً في امتحانات منتصف الفصل والنهائية.",
+   "en": "Requires excelling in both the midterm and final exams.",
+   "fr": "Exige d'exceller aux partiels comme aux examens finaux.",
+   "es": "Requiere sobresalir tanto en los parciales como en los finales.",
+   "de": "Erfordert Spitzenleistungen in Zwischen- und Abschlussprüfungen.",
+   "tr": "Ara ve final sınavlarında üstün başarı gerektirir.",
+   "id": "Menuntut prestasi tinggi di UTS dan UAS.",
+   "ja": "中間・期末の両方で高得点が必要。"
+  },
+  "goal.cs_project": {
+   "ar": "إتمام المشروع الفصلي في البرمجة بدرجة كاملة",
+   "en": "Complete the term programming project with full marks",
+   "fr": "Terminer le projet de programmation avec la note maximale",
+   "es": "Completar el proyecto de programación con la nota máxima",
+   "de": "Das Semester-Projekt mit voller Punktzahl abschließen",
+   "tr": "Dönem projesini tam puanla tamamla",
+   "id": "Selesaikan proyek pemrograman dengan nilai penuh",
+   "ja": "学期プロジェクトを満点で仕上げる"
+  },
+  "goal.cards_habit": {
+   "ar": "بناء عادة مراجعة يومية للبطاقات",
+   "en": "Build a daily flashcard review habit",
+   "fr": "Installer une habitude de révision quotidienne des cartes",
+   "es": "Crear el hábito de repasar tarjetas a diario",
+   "de": "Eine tägliche Karten-Wiederholungsgewohnheit aufbauen",
+   "tr": "Günlük kart tekrarı alışkanlığı edin",
+   "id": "Bangun kebiasaan review kartu harian",
+   "ja": "毎日のカード復習を習慣にする"
+  },
+  "goal.bio_quiz": {
+   "ar": "اجتياز الاختبار القصير في الأحياء",
+   "en": "Pass the biology quiz",
+   "fr": "Réussir le test de biologie",
+   "es": "Aprobar el examen corto de biología",
+   "de": "Den Bio-Test bestehen",
+   "tr": "Biyoloji kısa sınavını geç",
+   "id": "Lulus kuis biologi",
+   "ja": "生物の小テストに合格する"
+  },
+  "note.calculus.title": {
+   "ar": "ملخص التفاضل والتكامل — شامل",
+   "en": "Calculus summary — complete",
+   "fr": "Résumé d’analyse — complet",
+   "es": "Resumen de cálculo — completo",
+   "de": "Analysis-Zusammenfassung — vollständig",
+   "tr": "Kalkülüs özeti — kapsamlı",
+   "id": "Ringkasan kalkulus — lengkap",
+   "ja": "微積分まとめ — 完全版"
+  },
+  "note.calculus.summary": {
+   "ar": "قواعد الاشتقاق الأساسية + التكامل بالتجزئة + أهم الأخطاء الشائعة.",
+   "en": "Core differentiation rules + integration by parts + the most common mistakes.",
+   "fr": "Règles de dérivation essentielles + intégration par parties + erreurs fréquentes.",
+   "es": "Reglas de derivación esenciales + integración por partes + errores comunes.",
+   "de": "Zentrale Ableitungsregeln + partielle Integration + häufigste Fehler.",
+   "tr": "Temel türev kuralları + kısmi integrasyon + en sık hatalar.",
+   "id": "Aturan turunan inti + integral parsial + kesalahan paling umum.",
+   "ja": "微分の基本法則 + 部分積分 + よくあるミス。"
+  },
+  "note.calculus.markdown": {
+   "ar": "# ملخص التفاضل والتكامل\n\n## أولًا: النهايات\n- قاعدة لوبيتال للصيغة 0/0\n- نهايات الدوال المثلثية الأساسية\n\n## ثانيًا: قواعد الاشتقاق\n- قاعدة السلسلة: (f∘g)' = f'(g)·g'\n- الاشتقاق الضمني — خطوات الحل\n- اشتقاق الدوال المركبة\n\n## ثالثًا: التطبيقات القصوى\n1. القيم العظمى والصغرى المحلية\n2. اختبار المشتقة الأولى والثانية\n3. مسائل التطبيقات (الحركة، الاقتصاد)\n\n## رابعًا: التكامل\n- التكامل بالتعويض (u-substitution)\n- التكامل بالتجزئة: ∫u dv = uv − ∫v du\n- التكامل المحدود وحساب المساحات\n\n> ملاحظة للمراجعة النهائية: ركّز على تمارين صفحة 84 و102 — وردت في امتحانات سابقة.\n\nانظر أيضًا: [[قوانين الفيزياء — الكهرومغناطيسية]]",
+   "en": "# Calculus Summary\n\n## 1. Limits\n- L’Hôpital’s rule for 0/0 forms\n- Limits of the basic trigonometric functions\n\n## 2. Differentiation rules\n- Chain rule: (f∘g)’ = f’(g)·g’\n- Implicit differentiation — solution steps\n- Derivatives of composite functions\n\n## 3. Extrema applications\n1. Local maxima and minima\n2. First and second derivative tests\n3. Applied problems (motion, economics)\n\n## 4. Integration\n- Integration by substitution (u-substitution)\n- Integration by parts: ∫u dv = uv − ∫v du\n- The definite integral and areas\n\n> Final-review note: focus on the exercises on pages 84 and 102 — both appeared in past exams.\n\nSee also: [[Physics laws — electromagnetism]]",
+   "fr": "# Résumé d’analyse\n\n## 1. Limites\n- Règle de L’Hôpital pour les formes 0/0\n- Limites des fonctions trigonométriques de base\n\n## 2. Règles de dérivation\n- Règle de la chaîne : (f∘g)’ = f’(g)·g’\n- Dérivation implicite — étapes de résolution\n- Dérivées des fonctions composées\n\n## 3. Applications des extrema\n1. Maxima et minima locaux\n2. Tests de la première et de la seconde dérivée\n3. Problèmes appliqués (mouvement, économie)\n\n## 4. Intégration\n- Intégration par substitution (changement de variable)\n- Intégration par parties : ∫u dv = uv − ∫v du\n- Intégrale définie et calcul d’aires\n\n> Note pour la révision finale : concentrer sur les exercices des pages 84 et 102 — ils sont tombés aux examens passés.\n\nVoir aussi : [[Lois de physique — électromagnétisme]]",
+   "es": "# Resumen de cálculo\n\n## 1. Límites\n- Regla de L’Hôpital para formas 0/0\n- Límites de las funciones trigonométricas básicas\n\n## 2. Reglas de derivación\n- Regla de la cadena: (f∘g)’ = f’(g)·g’\n- Derivación implícita — pasos de resolución\n- Derivadas de funciones compuestas\n\n## 3. Aplicaciones de los extremos\n1. Máximos y mínimos locales\n2. Criterios de la primera y segunda derivada\n3. Problemas aplicados (movimiento, economía)\n\n## 4. Integración\n- Integración por sustitución\n- Integración por partes: ∫u dv = uv − ∫v du\n- Integral definida y cálculo de áreas\n\n> Nota para el repaso final: céntrate en los ejercicios de las páginas 84 y 102 — han aparecido en exámenes anteriores.\n\nVer también: [[Leyes de física — electromagnetismo]]",
+   "de": "# Analysis-Zusammenfassung\n\n## 1. Grenzwerte\n- Regel von L’Hôpital für 0/0-Formen\n- Grenzwerte der grundlegenden trigonometrischen Funktionen\n\n## 2. Ableitungsregeln\n- Kettenregel: (f∘g)’ = f’(g)·g’\n- Implizite Differentiation — Lösungsschritte\n- Ableitungen verketteter Funktionen\n\n## 3. Extremwertaufgaben\n1. Lokale Maxima und Minima\n2- Erste- und zweite-Ableitungs-Tests\n3. Anwendungsaufgaben (Bewegung, Wirtschaft)\n\n## 4. Integration\n- Integration durch Substitution\n- Partielle Integration: ∫u dv = uv − ∫v du\n- Bestimmtes Integral und Flächenberechnung\n\n> Hinweis für die Endwiederholung: Fokus auf die Aufgaben der Seiten 84 und 102 — beide kamen in früheren Prüfungen vor.\n\nSiehe auch: [[Physikalische Gesetze — Elektromagnetismus]]",
+   "tr": "# Kalkülüs Özeti\n\n## 1. Limitler\n- 0/0 biçimleri için L’Hôpital kuralı\n- Temel trigonometrik fonksiyonların limitleri\n\n## 2. Türev kuralları\n- Zincir kuralı: (f∘g)’ = f’(g)·g’\n- Örtük türev — çözüm adımları\n- Bileşke fonksiyonların türevi\n\n## 3. Ekstremum uygulamaları\n1. Yerel maksimum ve minimumlar\n2. Birinci ve ikinci türev testleri\n3. Uygulama problemleri (hareket, ekonomi)\n\n## 4. İntegrasyon\n- Yerine koyma yöntemiyle integrasyon\n- Kısmi integrasyon: ∫u dv = uv − ∫v du\n- Belirli integral ve alan hesabı\n\n> Son tekrar notu: 84. ve 102. sayfalardaki alıştırmalara odaklan — önceki sınavlarda çıktılar.\n\nAyrıca bkz: [[Fizik kanunları — elektromanyetizma]]",
+   "id": "# Ringkasan Kalkulus\n\n## 1. Limit\n- Aturan L’Hôpital untuk bentuk 0/0\n- Limit fungsi trigonometri dasar\n\n## 2. Aturan turunan\n- Aturan rantai: (f∘g)’ = f’(g)·g’\n- Turunan implisit — langkah penyelesaian\n- Turunan fungsi komposit\n\n## 3. Aplikasi nilai ekstrem\n1. Maksimum dan minimum lokal\n2. Uji turunan pertama dan kedua\n3. Soal terapan (gerak, ekonomi)\n\n## 4. Integral\n- Integral dengan substitusi\n- Integral parsial: ∫u dv = uv − ∫v du\n- Integral tentu dan luas daerah\n\n> Catatan review akhir: fokus pada soal halaman 84 dan 102 — pernah keluar di ujian sebelumnya.\n\nLihat juga: [[Hukum fisika — elektromagnetisme]]",
+   "ja": "# 微積分まとめ\n\n## 1. 極限\n- 0/0 形に対するロピタルの定理\n- 基本的な三角関数の極限\n\n## 2. 微分法則\n- 合成関数の微分： (f∘g)’ = f’(g)·g’\n- 陰関数微分 — 解法の手順\n- 合成関数の導関数\n\n## 3. 極値の応用\n1. 極大値と極小値\n2. 第一・第二次導関数判定\n3. 応用問題（運動・経済）\n\n## 4. 積分\n- 置換積分\n- 部分積分： ∫u dv = uv − ∫v du\n- 定積分と面積計算\n\n> 仕上げの復習メモ：84ページと102ページの問題に集中 — 過去問で出題済み。\n\n関連： [[物理法則 — 電磁気学]]"
+  },
+  "note.physics_laws.title": {
+   "ar": "قوانين الفيزياء — الكهرومغناطيسية",
+   "en": "Physics laws — electromagnetism",
+   "fr": "Lois de physique — électromagnétisme",
+   "es": "Leyes de física — electromagnetismo",
+   "de": "Physikalische Gesetze — Elektromagnetismus",
+   "tr": "Fizik kanunları — elektromanyetizma",
+   "id": "Hukum fisika — elektromagnetisme",
+   "ja": "物理法則 — 電磁気学"
+  },
+  "note.physics_laws.summary": {
+   "ar": "قانون كولوم، المجال الكهربائي، فرق الجهد، السعة.",
+   "en": "Coulomb's law, the electric field, potential difference, capacitance.",
+   "fr": "Loi de Coulomb, champ électrique, différence de potentiel, capacité.",
+   "es": "Ley de Coulomb, campo eléctrico, diferencia de potencial, capacitancia.",
+   "de": "Coulomb-Gesetz, elektrisches Feld, Potentialdifferenz, Kapazität.",
+   "tr": "Coulomb yasası, elektrik alanı, potansiyel farkı, kapasitans.",
+   "id": "Hukum Coulomb, medan listrik, beda potensial, kapasitansi.",
+   "ja": "クーロンの法則、電場、電位差、静電容量。"
+  },
+  "note.physics_laws.markdown": {
+   "ar": "# قوانين الكهرباء الساكنة\n\n## قانون كولوم\nF = k·|q₁·q₂|/r²\n\n## المجال الكهربائي\nE = F/q  —  للنقطة: E = k·q/r²\n\n## فرق الجهد والشغل\nV = W/q  —  شحنة نقطية: V = k·q/r\n\n## السعة الكهربائية\nC = Q/V  —  المكثف ذو اللوحين: C = ε₀·A/d\n\n### أخطاء شائعة في الامتحان\n- نسيان تحويل السنتيمتر إلى متر\n- خلط إشارة الشحنات في قانون كولوم",
+   "en": "# Electrostatics laws\n\n## Coulomb’s law\nF = k·|q₁·q₂|/r²\n\n## The electric field\nE = F/q  —  point charge: E = k·q/r²\n\n## Potential difference and work\nV = W/q  —  point charge: V = k·q/r\n\n## Capacitance\nC = Q/V  —  parallel-plate capacitor: C = ε₀·A/d\n\n### Common exam mistakes\n- Forgetting to convert centimeters to meters\n- Mixing up the sign of charges in Coulomb’s law",
+   "fr": "# Lois de l’électrostatique\n\n## Loi de Coulomb\nF = k·|q₁·q₂|/r²\n\n## Le champ électrique\nE = F/q  —  charge ponctuelle : E = k·q/r²\n\n## Différence de potentiel et travail\nV = W/q  —  charge ponctuelle : V = k·q/r\n\n## La capacité électrique\nC = Q/V  —  condensateur plan : C = ε₀·A/d\n\n### Erreurs fréquentes à l’examen\n- Oublier de convertir les centimètres en mètres\n- Confondre le signe des charges dans la loi de Coulomb",
+   "es": "# Leyes de la electrostática\n\n## Ley de Coulomb\nF = k·|q₁·q₂|/r²\n\n## El campo eléctrico\nE = F/q  —  carga puntual: E = k·q/r²\n\n## Diferencia de potencial y trabajo\nV = W/q  —  carga puntual: V = k·q/r\n\n## La capacitancia\nC = Q/V  —  condensador de placas: C = ε₀·A/d\n\n### Errores comunes en el examen\n- Olvidar convertir centímetros a metros\n- Confundir el signo de las cargas en la ley de Coulomb",
+   "de": "# Gesetze der Elektrostatik\n\n## Coulomb-Gesetz\nF = k·|q₁·q₂|/r²\n\n## Das elektrische Feld\nE = F/q  —  Punktladung: E = k·q/r²\n\n## Potentialdifferenz und Arbeit\nV = W/q  —  Punktladung: V = k·q/r\n\n## Die Kapazität\nC = Q/V  —  Plattenkondensator: C = ε₀·A/d\n\n### Häufige Prüfungsfehler\n- Vergessen, Zentimeter in Meter umzurechnen\n- Das Vorzeichen der Ladungen im Coulomb-Gesetz vertauschen",
+   "tr": "# Elektrostatik kanunları\n\n## Coulomb yasası\nF = k·|q₁·q₂|/r²\n\n## Elektrik alanı\nE = F/q  —  noktasal yük için: E = k·q/r²\n\n## Potansiyel farkı ve iş\nV = W/q  —  noktasal yük için: V = k·q/r\n\n## Kapasitans\nC = Q/V  —  paralel plaka kondansatör: C = ε₀·A/d\n\n### Sınavdaki yaygın hatalar\n- Santimetreyi metreye çevirmeyi unutmak\n- Coulomb yasasında yüklerin işaretini karıştırmak",
+   "id": "# Hukum elektrostatika\n\n## Hukum Coulomb\nF = k·|q₁·q₂|/r²\n\n## Medan listrik\nE = F/q  —  muatan titik: E = k·q/r²\n\n## Beda potensial dan usaha\nV = W/q  —  muatan titik: V = k·q/r\n\n## Kapasitansi\nC = Q/V  —  kapasitor pelat sejajar: C = ε₀·A/d\n\n### Kesalahan umum saat ujian\n- Lupa mengubah sentimeter ke meter\n- Tertukar tanda muatan pada hukum Coulomb",
+   "ja": "# 静電気の法則\n\n## クーロンの法則\nF = k·|q₁·q₂|/r²\n\n## 電場\nE = F/q  —  点電荷: E = k·q/r²\n\n## 電位差と仕事\nV = W/q  —  点電荷: V = k·q/r\n\n## 静電容量\nC = Q/V  —  平行板コンデンサー: C = ε₀·A/d\n\n### 試験でよくあるミス\n- センチメートルをメートルに変換し忘れる\n- クーロンの法則で電荷の符号を混同する"
+  },
+  "note.final_plan.title": {
+   "ar": "خطة المراجعة النهائية قبل الامتحانات",
+   "en": "Final review plan before the exams",
+   "fr": "Plan de révision finale avant les examens",
+   "es": "Plan de repaso final antes de los exámenes",
+   "de": "Finaler Wiederholungsplan vor den Prüfungen",
+   "tr": "Sınavlar öncesi final tekrar planı",
+   "id": "Rencana review akhir menjelang ujian",
+   "ja": "試験前の最終復習プラン"
+  },
+  "note.final_plan.summary": {
+   "ar": "ترتيب المواد حسب الأولوية: الرياضيات (غدًا) ← الفيزياء ← الكيمياء ← الإنجليزية.",
+   "en": "Subjects by priority: math (tomorrow) → physics → chemistry → English.",
+   "fr": "Matières par priorité : maths (demain) → physique → chimie → anglais.",
+   "es": "Asignaturas por prioridad: matemáticas (mañana) → física → química → inglés.",
+   "de": "Fächer nach Priorität: Mathe (morgen) → Physik → Chemie → Englisch.",
+   "tr": "Önceliğe göre dersler: matematik (yarın) → fizik → kimya → İngilizce.",
+   "id": "Mata pelajaran sesuai prioritas: matematika (besok) → fisika → kimia → bahasa Inggris.",
+   "ja": "優先順位ごとの教科：数学（明日）→ 物理 → 化学 → 英語。"
+  },
+  "note.final_plan.markdown": {
+   "ar": "# خطة المراجعة النهائية\n\n| اليوم | التركيز | المدة |\n|------|---------|------|\n| اليوم | رياضيات — مراجعة شاملة + نموذج | 3.5 س |\n| غدًا (الامتحان) | مراجعة خفيفة صباحًا فقط | 45 د |\n| +2 | فيزياء — مسائل كولوم | 2 س |\n| +3 | إنجليزي — مفردات وقواعد | 1.5 س |\n| +4..+8 | كيمياء — فصول الاتزان | 4 س |\n\n- [x] تجهيز الملخصات\n- [ ] طباعة نموذج 2024\n- [ ] النوم مبكرًا ليلة الامتحان",
+   "en": "# Final review plan\n\n| Day | Focus | Time |\n|-----|-------|------|\n| Today | Math — full review + past paper | 3.5 h |\n| Tomorrow (exam) | Light morning review only | 45 min |\n| +2 | Physics — Coulomb problems | 2 h |\n| +3 | English — vocabulary and grammar | 1.5 h |\n| +4..+8 | Chemistry — equilibrium chapters | 4 h |\n\n- [x] Summaries ready\n- [ ] Print the 2024 past paper\n- [ ] Sleep early the night before the exam",
+   "fr": "# Plan de révision finale\n\n| Jour | Priorité | Durée |\n|------|----------|-------|\n| Aujourd’hui | Maths — révision complète + annale | 3 h 30 |\n| Demain (examen) | Révision légère le matin seulement | 45 min |\n| +2 | Physique — exercices Coulomb | 2 h |\n| +3 | Anglais — vocabulaire et grammaire | 1 h 30 |\n| +4..+8 | Chimie — chapitres d’équilibre | 4 h |\n\n- [x] Résumés prêts\n- [ ] Imprimer l’annale 2024\n- [ ] Se coucher tôt la veille de l’examen",
+   "es": "# Plan de repaso final\n\n| Día | Enfoque | Tiempo |\n|-----|---------|--------|\n| Hoy | Matemáticas — repaso completo + examen de práctica | 3,5 h |\n| Mañana (examen) | Solo repaso ligero por la mañana | 45 min |\n| +2 | Física — problemas de Coulomb | 2 h |\n| +3 | Inglés — vocabulario y gramática | 1,5 h |\n| +4..+8 | Química — capítulos de equilibrio | 4 h |\n\n- [x] Resúmenes listos\n- [ ] Imprimir el examen 2024\n- [ ] Dormir temprano la víspera del examen",
+   "de": "# Finaler Wiederholungsplan\n\n| Tag | Schwerpunkt | Dauer |\n|-----|-------------|-------|\n| Heute | Mathe — Vollständige Wiederholung + Altklausur | 3,5 h |\n| Morgen (Prüfung) | Nur leichte Wiederholung am Morgen | 45 Min |\n| +2 | Physik — Coulomb-Aufgaben | 2 h |\n| +3 | Englisch — Vokabeln und Grammatik | 1,5 h |\n| +4..+8 | Chemie — Gleichgewichtskapitel | 4 h |\n\n- [x] Zusammenfassungen fertig\n- [ ] Altklausur 2024 ausdrucken\n- [ ] Vor der Prüfung früh schlafen",
+   "tr": "# Final tekrar planı\n\n| Gün | Odak | Süre |\n|-----|------|------|\n| Bugün | Matematik — kapsamlı tekrar + çıkmış soru | 3,5 sa |\n| Yarın (sınav) | Sadece sabah hafif tekrar | 45 dk |\n| +2 | Fizik — Coulomb soruları | 2 sa |\n| +3 | İngilizce — kelime ve dil bilgisi | 1,5 sa |\n| +4..+8 | Kimya — denge üniteleri | 4 sa |\n\n- [x] Özetler hazır\n- [ ] 2024 çıkmış sorusunu yazdır\n- [ ] Sınavdan önceki gece erken uyu",
+   "id": "# Rencana review akhir\n\n| Hari | Fokus | Waktu |\n|------|-------|-------|\n| Hari ini | Matematika — review penuh + soal tahun lalu | 3,5 jam |\n| Besok (ujian) | Review ringan pagi saja | 45 mnt |\n| +2 | Fisika — soal Coulomb | 2 jam |\n| +3 | Bahasa Inggris — kosakata & tata bahasa | 1,5 jam |\n| +4..+8 | Kimia — bab kesetimbangan | 4 jam |\n\n- [x] Ringkasan siap\n- [ ] Cetak soal 2024\n- [ ] Tidur lebih awal malam sebelum ujian",
+   "ja": "# 最終復習プラン\n\n| 日程 | 重点 | 時間 |\n|------|------|------|\n| 今日 | 数学 — 総復習 + 過去問 | 3.5時間 |\n| 明日（試験） | 午前の軽い復習のみ | 45分 |\n| +2 | 物理 — クーロンの法則の問題 | 2時間 |\n| +3 | 英語 — 単語と文法 | 1.5時間 |\n| +4..+8 | 化学 — 平衡の章 | 4時間 |\n\n- [x] まとめ完了\n- [ ] 2024年の過去問を印刷\n- [ ] 前夜は早く寝る"
+  },
+  "note.english_vocab.title": {
+   "ar": "مفردات الوحدة الخامسة — تدريبات إضافية",
+   "en": "Unit 5 vocabulary — extra practice",
+   "fr": "Vocabulaire de l’unité 5 — entraînement supplémentaire",
+   "es": "Vocabulario de la unidad 5 — práctica extra",
+   "de": "Vokabeln Einheit 5 — Zusatzübungen",
+   "tr": "5. ünite kelimeleri — ek alıştırmalar",
+   "id": "Kosakata unit 5 — latihan tambahan",
+   "ja": "ユニット5の単語 — 追加練習"
+  },
+  "note.english_vocab.summary": {
+   "ar": "استخدم الكلمة في جملة من إنشائك لتثبيتها في الذاكرة.",
+   "en": "Use each word in a sentence of your own to lock it into memory.",
+   "fr": "Employe chaque mot dans une phrase de ton cru pour l’ancrer en mémoire.",
+   "es": "Usa cada palabra en una frase propia para fijarla en la memoria.",
+   "de": "Verwende jedes Wort in einem eigenen Satz, um es im Gedächtnis zu verankern.",
+   "tr": "Her kelimeyi kendi cümlende kullanarak hafızana yerleştir.",
+   "id": "Gunakan setiap kata dalam kalimatmu sendiri agar melekat di ingatan.",
+   "ja": "自分で作った文で使って記憶に定着させる。"
+  },
+  "note.biology.title": {
+   "ar": "ملاحظات محاضرة الخلية — الأحياء",
+   "en": "Cell lecture notes — biology",
+   "fr": "Notes de cours sur la cellule — biologie",
+   "es": "Apuntes de la clase de la célula — biología",
+   "de": "Mitschrift zur Zellvorlesung — Biologie",
+   "tr": "Hücre dersi notları — biyoloji",
+   "id": "Catatan kuliah sel — biologi",
+   "ja": "細胞の講義ノート — 生物"
+  },
+  "note.biology.summary": {
+   "ar": "الغشاء البلازمي: النقل السلبي (الانتشار البسيط والميسّر) والنقل النشط (ضد تدرج التركيز باستهلاك ATP).",
+   "en": "The plasma membrane: passive transport (simple and facilitated diffusion) and active transport (against the gradient, using ATP).",
+   "fr": "La membrane plasmique : transport passif (diffusion simple et facilitée) et transport actif (contre le gradient, grâce à l’ATP).",
+   "es": "La membrana plasmática: transporte pasivo (difusión simple y facilitada) y transporte activo (contra el gradiente, con consumo de ATP).",
+   "de": "Die Plasmamembran: passiver Transport (einfache und erleichterte Diffusion) und aktiver Transport (gegen den Gradienten, unter ATP-Verbrauch).",
+   "tr": "Plazma zarı: pasif taşıma (basit ve kolaylaştırılmış difüzyon) ve aktif taşıma (gradiyente karşı, ATP harcayarak).",
+   "id": "Membran plasma: transpor pasif (difusi sederhana dan terbantu) dan transpor aktif (melawan gradien, memakai ATP).",
+   "ja": "細胞膜：受動輸送（単純拡散・促通拡散）と能動輸送（勾配に逆らいATPを消費）。"
+  },
+  "note.chem.title": {
+   "ar": "أهم تفاعلات الاتزان الكيميائي",
+   "en": "The key chemical equilibrium reactions",
+   "fr": "Les réactions d’équilibre chimique essentielles",
+   "es": "Las reacciones clave del equilibrio químico",
+   "de": "Die wichtigsten Gleichgewichtsreaktionen",
+   "tr": "En önemli kimyasal denge tepkimeleri",
+   "id": "Reaksi kesetimbangan kimia terpenting",
+   "ja": "重要な化学平衡反応"
+  },
+  "note.chem.summary": {
+   "ar": "مبدأ لو شاتلييه: أي مؤثر خارجي يزيح الاتزان في الاتجاه الذي يضعف أثره.",
+   "en": "Le Chatelier's principle: any external change shifts the equilibrium in the direction that weakens it.",
+   "fr": "Principe de Le Chatelier : toute perturbation extérieure déplace l’équilibre dans le sens qui s’y oppose.",
+   "es": "Principio de Le Chatelier: cualquier cambio externo desplaza el equilibrio en la dirección que se opone a él.",
+   "de": "Prinzip von Le Chatelier: Jede äußere Störung verschiebt das Gleichgewicht in die Richtung, die sie abschwächt.",
+   "tr": "Le Chatelier ilkesi: dışarıdan gelen her etki, dengeyi bu etkiyi zayıflatan yöne kaydırır.",
+   "id": "Asas Le Chatelier: gangguan dari luar menggeser kesetimbangan ke arah yang melawannya.",
+   "ja": "ル・シャトリエの原理：外部からの変化は、それを弱める方向へ平衡を移動させる。"
+  },
+  "note.resources.title": {
+   "ar": "روابط ومصادر دراسية مفيدة",
+   "en": "Useful study links and resources",
+   "fr": "Liens et ressources d’étude utiles",
+   "es": "Enlaces y recursos de estudio útiles",
+   "de": "Nützliche Lernlinks und Ressourcen",
+   "tr": "Faydalı çalışma bağlantıları ve kaynaklar",
+   "id": "Tautan dan sumber belajar yang bermanfaat",
+   "ja": "役立つ学習リンクとリソース"
+  },
+  "note.resources.summary": {
+   "ar": "قائمة المصادر المجانية المستخدمة في المراجعة.",
+   "en": "The list of free resources used for revision.",
+   "fr": "La liste des ressources gratuites utilisées pour les révisions.",
+   "es": "La lista de recursos gratuitos usados para repasar.",
+   "de": "Die Liste der kostenlosen Ressourcen zum Wiederholen.",
+   "tr": "Tekrar için kullanılan ücretsiz kaynakların listesi.",
+   "id": "Daftar sumber gratis yang dipakai untuk review.",
+   "ja": "復習に使った無料リソースの一覧。"
+  },
+  "note.template.title": {
+   "ar": "قالب: ملخص فصل",
+   "en": "Template: chapter summary",
+   "fr": "Modèle : résumé de chapitre",
+   "es": "Plantilla: resumen de capítulo",
+   "de": "Vorlage: Kapitelzusammenfassung",
+   "tr": "Şablon: ünite özeti",
+   "id": "Templat: ringkasan bab",
+   "ja": "テンプレート：章のまとめ"
+  },
+  "note.template.summary": {
+   "ar": "بنية جاهزة لتلخيص أي فصل بسرعة.",
+   "en": "A ready structure to summarize any chapter fast.",
+   "fr": "Une structure prête à résumer n’importe quel chapitre rapidement.",
+   "es": "Una estructura lista para resumir cualquier capítulo rápido.",
+   "de": "Eine fertige Struktur, um jedes Kapitel schnell zusammenzufassen.",
+   "tr": "Her üniteyi hızlıca özetlemeye hazır bir yapı.",
+   "id": "Struktur siap pakai untuk meringkas bab apa pun dengan cepat.",
+   "ja": "どの章もすばやく要約できるひな形。"
+  },
+  "note.template.markdown": {
+   "ar": "# عنوان الفصل\n\n## الأفكار الرئيسية\n-\n\n## التعريفات والقوانين\n-\n\n## أمثلة محلولة\n-\n\n## أخطاء شائعة\n-",
+   "en": "# Chapter title\n\n## Key ideas\n-\n\n## Definitions and laws\n-\n\n## Worked examples\n-\n\n## Common mistakes\n-",
+   "fr": "# Titre du chapitre\n\n## Idées clés\n-\n\n## Définitions et lois\n-\n\n## Exemples résolus\n-\n\n## Erreurs fréquentes\n-",
+   "es": "# Título del capítulo\n\n## Ideas clave\n-\n\n## Definiciones y leyes\n-\n\n## Ejemplos resueltos\n-\n\n## Errores comunes\n-",
+   "de": "# Kapiteltitel\n\n## Kernideen\n-\n\n## Definitionen und Gesetze\n-\n\n## Gelöste Beispiele\n-\n\n## Häufige Fehler\n-",
+   "tr": "# Ünite başlığı\n\n## Ana fikirler\n-\n\n## Tanımlar ve kanunlar\n-\n\n## Çözülmüş örnekler\n-\n\n## Yaygın hatalar\n-",
+   "id": "# Judul bab\n\n## Ide utama\n-\n\n## Definisi dan hukum\n-\n\n## Contoh soal terpecahkan\n-\n\n## Kesalahan umum\n-",
+   "ja": "# 章のタイトル\n\n## 重要ポイント\n-\n\n## 定義と法則\n-\n\n## 例題\n-\n\n## よくあるミス\n-"
+  },
+  "note.tag.math": {
+   "ar": "رياضيات",
+   "en": "math",
+   "fr": "maths",
+   "es": "matemáticas",
+   "de": "mathe",
+   "tr": "matematik",
+   "id": "matematika",
+   "ja": "数学"
+  },
+  "note.tag.summary": {
+   "ar": "ملخص",
+   "en": "summary",
+   "fr": "résumé",
+   "es": "resumen",
+   "de": "zusammenfassung",
+   "tr": "özet",
+   "id": "ringkasan",
+   "ja": "まとめ"
+  },
+  "note.tag.exam": {
+   "ar": "امتحان",
+   "en": "exam",
+   "fr": "examen",
+   "es": "examen",
+   "de": "prüfung",
+   "tr": "sınav",
+   "id": "ujian",
+   "ja": "試験"
+  },
+  "note.tag.physics": {
+   "ar": "فيزياء",
+   "en": "physics",
+   "fr": "physique",
+   "es": "física",
+   "de": "physik",
+   "tr": "fizik",
+   "id": "fisika",
+   "ja": "物理"
+  },
+  "note.tag.plan": {
+   "ar": "خطة",
+   "en": "plan",
+   "fr": "plan",
+   "es": "plan",
+   "de": "plan",
+   "tr": "plan",
+   "id": "rencana",
+   "ja": "計画"
+  },
+  "note.tag.english": {
+   "ar": "إنجليزي",
+   "en": "english",
+   "fr": "anglais",
+   "es": "inglés",
+   "de": "englisch",
+   "tr": "ingilizce",
+   "id": "inggris",
+   "ja": "英語"
+  },
+  "deck.vocab.name": {
+   "ar": "مفردات إنجليزية — الوحدة الخامسة",
+   "en": "English vocabulary — unit 5",
+   "fr": "Vocabulaire anglais — unité 5",
+   "es": "Vocabulario de inglés — unidad 5",
+   "de": "Englisch-Vokabeln — Einheit 5",
+   "tr": "İngilizce kelimeler — 5. ünite",
+   "id": "Kosakata bahasa Inggris — unit 5",
+   "ja": "英単語 — ユニット5"
+  },
+  "deck.vocab.desc": {
+   "ar": "أهم 20 كلمة لاختبار الوحدات 4-6.",
+   "en": "The 20 key words for the units 4-6 test.",
+   "fr": "Les 20 mots clés pour le test des unités 4-6.",
+   "es": "Las 20 palabras clave para el examen de las unidades 4-6.",
+   "de": "Die 20 Schlüsselwörter für den Test der Einheiten 4-6.",
+   "tr": "4-6. ünite sınavı için en önemli 20 kelime.",
+   "id": "20 kata kunci untuk tes unit 4-6.",
+   "ja": "ユニット4〜6テストの重要20語。"
+  },
+  "deck.physics.name": {
+   "ar": "قوانين ومعادلات الفيزياء",
+   "en": "Physics laws and equations",
+   "fr": "Lois et équations de physique",
+   "es": "Leyes y ecuaciones de física",
+   "de": "Physikalische Gesetze und Formeln",
+   "tr": "Fizik kanunları ve denklemleri",
+   "id": "Hukum dan persamaan fisika",
+   "ja": "物理の法則と公式"
+  },
+  "deck.physics.desc": {
+   "ar": "قوانين الكهرباء الساكنة للمذاكرة السريعة.",
+   "en": "Electrostatics laws for rapid revision.",
+   "fr": "Les lois de l'électrostatique pour réviser vite.",
+   "es": "Leyes de la electrostática para repasar rápido.",
+   "de": "Elektrostatik-Gesetze für schnelles Wiederholen.",
+   "tr": "Hızlı tekrar için elektrostatik kanunları.",
+   "id": "Hukum elektrostatika untuk review cepat.",
+   "ja": "素早く復習するための静電気法則。"
+  },
+  "deck.chem.name": {
+   "ar": "رموز ومصطلحات كيميائية",
+   "en": "Chemical symbols and terms",
+   "fr": "Symboles et termes chimiques",
+   "es": "Símbolos y términos químicos",
+   "de": "Chemische Symbole und Fachbegriffe",
+   "tr": "Kimyasal semboller ve terimler",
+   "id": "Simbol dan istilah kimia",
+   "ja": "化学の元素記号と用語"
+  },
+  "deck.chem.desc": {
+   "ar": "رموز العناصر والمصطلحات الأساسية.",
+   "en": "Element symbols and essential terms.",
+   "fr": "Symboles des éléments et termes essentiels.",
+   "es": "Símbolos de los elementos y términos esenciales.",
+   "de": "Elementsymbole und Grundbegriffe.",
+   "tr": "Element sembolleri ve temel terimler.",
+   "id": "Simbol unsur dan istilah dasar.",
+   "ja": "元素記号と基本用語。"
+  },
+  "card.chem.note": {
+   "ar": "متقنة جيدًا — من منهج المرحلة السابقة.",
+   "en": "Well mastered — from the previous level’s curriculum.",
+   "fr": "Bien maîtrisé — au programme du niveau précédent.",
+   "es": "Bien dominado — del curso del nivel anterior.",
+   "de": "Sicher beherrscht — aus dem Lehrplan der vorherigen Stufe.",
+   "tr": "İyi ezberlenmiş — önceki seviyenin müfredatından.",
+   "id": "Sudah dikuasai — dari kurikulum jenjang sebelumnya.",
+   "ja": "習得済み — 前の学年の範囲から。"
+  },
+  "vocab.accomplish": {
+   "ar": "يُنجز / يحقق هدفًا",
+   "en": "to achieve or complete a goal",
+   "fr": "accomplir / réaliser",
+   "es": "lograr / cumplir",
+   "de": "erreichen / vollbringen",
+   "tr": "başarmak / gerçekleştirmek",
+   "id": "mencapai / menyelesaikan",
+   "ja": "達成する・果たす"
+  },
+  "vocab.significant": {
+   "ar": "مهم / جوهري",
+   "en": "important; large enough to matter",
+   "fr": "important / significatif",
+   "es": "importante / significativo",
+   "de": "bedeutend / wesentlich",
+   "tr": "önemli / anlamlı",
+   "id": "penting / signifikan",
+   "ja": "重要な・意味のある"
+  },
+  "vocab.develop": {
+   "ar": "يُطوّر / ينمّي",
+   "en": "to grow or bring into being",
+   "fr": "développer",
+   "es": "desarrollar",
+   "de": "entwickeln / ausbauen",
+   "tr": "geliştirmek",
+   "id": "mengembangkan",
+   "ja": "発展させる・開発する"
+  },
+  "vocab.environment": {
+   "ar": "البيئة المحيطة",
+   "en": "the surroundings or conditions",
+   "fr": "environnement / milieu",
+   "es": "entorno / medio ambiente",
+   "de": "Umfeld / Umwelt",
+   "tr": "çevre / ortam",
+   "id": "lingkungan",
+   "ja": "環境・周囲の状況"
+  },
+  "vocab.establish": {
+   "ar": "يُؤسّس / ينشئ",
+   "en": "to set up or found",
+   "fr": "établir / fonder",
+   "es": "establecer / fundar",
+   "de": "errichten / begründen",
+   "tr": "kurmak / tesis etmek",
+   "id": "mendirikan / menetapkan",
+   "ja": "設立する・確立する"
+  },
+  "vocab.evidence": {
+   "ar": "دليل / برهان",
+   "en": "facts that prove something",
+   "fr": "preuve / indice",
+   "es": "prueba / evidencia",
+   "de": "Beweis / Nachweis",
+   "tr": "kanıt / delil",
+   "id": "bukti",
+   "ja": "証拠・根拠"
+  },
+  "vocab.factor": {
+   "ar": "عامل / عنصر مؤثر",
+   "en": "one of the elements that contribute",
+   "fr": "facteur / élément",
+   "es": "factor / elemento",
+   "de": "Faktor / Einflussgröße",
+   "tr": "etken / faktör",
+   "id": "faktor",
+   "ja": "要因・要素"
+  },
+  "vocab.indicate": {
+   "ar": "يُشير إلى / يدل على",
+   "en": "to point to or suggest",
+   "fr": "indiquer / montrer",
+   "es": "indicar / señalar",
+   "de": "anzeigen / hinweisen auf",
+   "tr": "göstermek / işaret etmek",
+   "id": "menunjukkan",
+   "ja": "示す・指し示す"
+  },
+  "vocab.interpret": {
+   "ar": "يُفسّر / يترجم تأويليًا",
+   "en": "to explain the meaning of",
+   "fr": "interpréter",
+   "es": "interpretar",
+   "de": "deuten / interpretieren",
+   "tr": "yorumlamak / teşhis etmek",
+   "id": "menafsirkan",
+   "ja": "解釈する"
+  },
+  "vocab.involve": {
+   "ar": "يتضمّن / ينطوي على",
+   "en": "to include as a necessary part",
+   "fr": "impliquer / comporter",
+   "es": "implicar / involucrar",
+   "de": "beinhalten / einbeziehen",
+   "tr": "içermek / kapsamak",
+   "id": "melibatkan / mencakup",
+   "ja": "含む・伴う"
+  },
+  "vocab.isolate": {
+   "ar": "يعزل / يفرد",
+   "en": "to separate from others",
+   "fr": "isoler / séparer",
+   "es": "aislar / separar",
+   "de": "isolation / abtrennen",
+   "tr": "izole etmek / ayırmak",
+   "id": "mengisolasi / memisahkan",
+   "ja": "孤立させる・分離する"
+  },
+  "vocab.maintain": {
+   "ar": "يحافظ على / يصون",
+   "en": "to keep in good condition",
+   "fr": "maintenir / entretenir",
+   "es": "mantener / conservar",
+   "de": "aufrechterhalten / warten",
+   "tr": "korumak / sürdürmek",
+   "id": "memelihara / menjaga",
+   "ja": "維持する・保つ"
+  },
+  "vocab.obtain": {
+   "ar": "يحصل على / ينال",
+   "en": "to get or acquire",
+   "fr": "obtenir / acquérir",
+   "es": "obtener / conseguir",
+   "de": "erhalten / erlangen",
+   "tr": "elde etmek / kazanmak",
+   "id": "memperoleh / mendapatkan",
+   "ja": "入手する・得る"
+  },
+  "vocab.participate": {
+   "ar": "يشارك / يأخذ دورًا",
+   "en": "to take part",
+   "fr": "participer",
+   "es": "participar",
+   "de": "teilnehmen / sich beteiligen",
+   "tr": "katılmak",
+   "id": "berpartisipasi / ikut serta",
+   "ja": "参加する"
+  },
+  "vocab.perceive": {
+   "ar": "يدرك / يتبيّن",
+   "en": "to notice or become aware of",
+   "fr": "percevoir / remarquer",
+   "es": "percibir / darse cuenta",
+   "de": "wahrnehmen / erkennen",
+   "tr": "algılamak / fark etmek",
+   "id": "memahami / menyadari",
+   "ja": "知覚する・気づく"
+  },
+  "vocab.persist": {
+   "ar": "يستمر / يُصرّ على",
+   "en": "to keep going despite difficulty",
+   "fr": "persister / persévérer",
+   "es": "persistir / insistir",
+   "de": "durchhalten / beharren",
+   "tr": "ısrar etmek / sebat etmek",
+   "id": "bertahan / gigih",
+   "ja": "粘り強く続ける"
+  },
+  "vocab.relevant": {
+   "ar": "ذو صلة / وثيق الارتباط",
+   "en": "closely connected to the matter",
+   "fr": "pertinent / pertinent(e)",
+   "es": "pertinente / relevante",
+   "de": "relevant / sachdienlich",
+   "tr": "ilgili / alakalı",
+   "id": "relevan / terkait",
+   "ja": "関連のある・的を射た"
+  },
+  "vocab.reside": {
+   "ar": "يقيم / يسكن",
+   "en": "to live somewhere permanently",
+   "fr": "résider / habiter",
+   "es": "residir / vivir",
+   "de": "wohnen / ansässig sein",
+   "tr": "ikamet etmek",
+   "id": "bertempat tinggal",
+   "ja": "居住する・住む"
+  },
+  "vocab.structure": {
+   "ar": "بنية / هيكل تنظيمي",
+   "en": "the way parts are arranged",
+   "fr": "structure / organisation",
+   "es": "estructura",
+   "de": "Struktur / Aufbau",
+   "tr": "yapı / örgü",
+   "id": "struktur",
+   "ja": "構造・体系"
+  },
+  "vocab.theory": {
+   "ar": "نظرية / فرضية مفسّرة",
+   "en": "an idea that explains something",
+   "fr": "théorie",
+   "es": "teoría",
+   "de": "Theorie / Lehrmeinung",
+   "tr": "kuram / teori",
+   "id": "teori",
+   "ja": "理論・学説"
+  },
+  "pcard.coulomb_law": {
+   "ar": "قانون كولوم",
+   "en": "Coulomb's law",
+   "fr": "Loi de Coulomb",
+   "es": "Ley de Coulomb",
+   "de": "Coulomb-Gesetz",
+   "tr": "Coulomb yasası",
+   "id": "Hukum Coulomb",
+   "ja": "クーロンの法則"
+  },
+  "pcard.point_field": {
+   "ar": "المجال الكهربائي لشحنة نقطية",
+   "en": "Electric field of a point charge",
+   "fr": "Champ électrique d’une charge ponctuelle",
+   "es": "Campo eléctrico de una carga puntual",
+   "de": "Elektrisches Feld einer Punktladung",
+   "tr": "Noktasal yükün elektrik alanı",
+   "id": "Medan listrik muatan titik",
+   "ja": "点電荷の電場"
+  },
+  "pcard.field_def": {
+   "ar": "تعريف المجال الكهربائي",
+   "en": "Definition of the electric field",
+   "fr": "Définition du champ électrique",
+   "es": "Definición del campo eléctrico",
+   "de": "Definition des elektrischen Feldes",
+   "tr": "Elektrik alanının tanımı",
+   "id": "Definisi medan listrik",
+   "ja": "電場の定義"
+  },
+  "pcard.field_def.back": {
+   "ar": "E = F/q (قوة لكل وحدة شحنة)",
+   "en": "E = F/q (force per unit charge)",
+   "fr": "E = F/q (force par unité de charge)",
+   "es": "E = F/q (fuerza por unidad de carga)",
+   "de": "E = F/q (Kraft pro Ladungseinheit)",
+   "tr": "E = F/q (birim yük başına kuvvet)",
+   "id": "E = F/q (gaya per satuan muatan)",
+   "ja": "E = F/q（単位電荷あたりの力）"
+  },
+  "pcard.point_potential": {
+   "ar": "فرق الجهد لشحنة نقطية",
+   "en": "Potential of a point charge",
+   "fr": "Potentiel d’une charge ponctuelle",
+   "es": "Potencial de una carga puntual",
+   "de": "Potential einer Punktladung",
+   "tr": "Noktasal yükün potansiyeli",
+   "id": "Potensial muatan titik",
+   "ja": "点電荷の電位"
+  },
+  "pcard.work_potential": {
+   "ar": "العلاقة بين الشغل وفرق الجهد",
+   "en": "Work and potential difference",
+   "fr": "Travail et différence de potentiel",
+   "es": "Trabajo y diferencia de potencial",
+   "de": "Arbeit und Potentialdifferenz",
+   "tr": "İş ve potansiyel farkı",
+   "id": "Usaha dan beda potensial",
+   "ja": "仕事と電位差"
+  },
+  "pcard.capacitor": {
+   "ar": "سعة المكثف",
+   "en": "Capacitance of a capacitor",
+   "fr": "Capacité d’un condensateur",
+   "es": "Capacidad de un condensador",
+   "de": "Kapazität eines Kondensators",
+   "tr": "Kondansatörün kapasitansı",
+   "id": "Kapasitansi kapasitor",
+   "ja": "コンデンサーの容量"
+  },
+  "pcard.plate_capacitor": {
+   "ar": "سعة المكثف ذي اللوحين",
+   "en": "Parallel-plate capacitor",
+   "fr": "Condensateur plan",
+   "es": "Condensador de placas paralelas",
+   "de": "Plattenkondensator",
+   "tr": "Paralel plaka kondansatör",
+   "id": "Kapasitor pelat sejajar",
+   "ja": "平行板コンデンサー"
+  },
+  "pcard.capacitor_energy": {
+   "ar": "طاقة المكثف",
+   "en": "Energy stored in a capacitor",
+   "fr": "Énergie d’un condensateur",
+   "es": "Energía de un condensador",
+   "de": "Energie eines Kondensators",
+   "tr": "Kondansatörün enerjisi",
+   "id": "Energi kapasitor",
+   "ja": "コンデンサーのエネルギー"
+  },
+  "pcard.coulomb_k": {
+   "ar": "ثابت كولوم k",
+   "en": "Coulomb constant k",
+   "fr": "Constante de Coulomb k",
+   "es": "Constante de Coulomb k",
+   "de": "Coulomb-Konstante k",
+   "tr": "Coulomb sabiti k",
+   "id": "Konstanta Coulomb k",
+   "ja": "クーロン定数 k"
+  },
+  "pcard.epsilon0": {
+   "ar": "سماحية الفراغ ε₀",
+   "en": "Vacuum permittivity ε₀",
+   "fr": "Permittivité du vide ε₀",
+   "es": "Permitividad del vacío ε₀",
+   "de": "Elektrische Feldkonstante ε₀",
+   "tr": "Boşluk geçirgenliği ε₀",
+   "id": "Permitivitas ruang hampa ε₀",
+   "ja": "真空の誘電率 ε₀"
+  },
+  "pcard.field_lines": {
+   "ar": "خطوط المجال الكهربائي",
+   "en": "Electric field lines",
+   "fr": "Lignes de champ électrique",
+   "es": "Líneas de campo eléctrico",
+   "de": "Elektrische Feldlinien",
+   "tr": "Elektrik alan çizgileri",
+   "id": "Garis-garis medan listrik",
+   "ja": "電気力線"
+  },
+  "pcard.field_lines.back": {
+   "ar": "تخرج من الشحنة الموجبة وتدخل السالبة",
+   "en": "Leave the positive charge, enter the negative",
+   "fr": "Sortent de la charge positive, entrent dans la négative",
+   "es": "Salen de la carga positiva, entran en la negativa",
+   "de": "Verlassen die positive Ladung, treten in die negative ein",
+   "tr": "Pozitif yükten çıkar, negatife girer",
+   "id": "Keluar dari muatan positif, masuk ke muatan negatif",
+   "ja": "正電荷から出て負電荷に入る"
+  },
+  "pcard.superposition": {
+   "ar": "مبدأ تراكب المجالات",
+   "en": "Principle of superposition of fields",
+   "fr": "Principe de superposition des champs",
+   "es": "Principio de superposición de campos",
+   "de": "Superpositionsprinzip der Felder",
+   "tr": "Alanların üst üste binmesi ilkesi",
+   "id": "Asas superposisi medan",
+   "ja": "場の重ね合わせの原理"
+  },
+  "pcard.superposition.back": {
+   "ar": "المجال المحصلة = مجموع متجهي المجالات",
+   "en": "Net field = the vector sum of the fields",
+   "fr": "Champ résultant = somme vectorielle des champs",
+   "es": "Campo resultante = suma vectorial de los campos",
+   "de": "Gesamtfeld = Vektorsumme der Felder",
+   "tr": "Bileşke alan = alanların vektörel toplamı",
+   "id": "Medan total = jumlah vektor medan-medan",
+   "ja": "合成電場 = 各電場のベクトル和"
+  },
+  "element.Na": {
+   "ar": "الصوديوم",
+   "en": "Sodium",
+   "fr": "Sodium",
+   "es": "Sodio",
+   "de": "Natrium",
+   "tr": "Sodyum",
+   "id": "Natrium",
+   "ja": "ナトリウム"
+  },
+  "element.K": {
+   "ar": "البوتاسيوم",
+   "en": "Potassium",
+   "fr": "Potassium",
+   "es": "Potasio",
+   "de": "Kalium",
+   "tr": "Potasyum",
+   "id": "Kalium",
+   "ja": "カリウム"
+  },
+  "element.Ca": {
+   "ar": "الكالسيوم",
+   "en": "Calcium",
+   "fr": "Calcium",
+   "es": "Calcio",
+   "de": "Calcium",
+   "tr": "Kalsiyum",
+   "id": "Kalsium",
+   "ja": "カルシウム"
+  },
+  "element.Fe": {
+   "ar": "الحديد",
+   "en": "Iron",
+   "fr": "Fer",
+   "es": "Hierro",
+   "de": "Eisen",
+   "tr": "Demir",
+   "id": "Besi",
+   "ja": "鉄"
+  },
+  "element.Cu": {
+   "ar": "النحاس",
+   "en": "Copper",
+   "fr": "Cuivre",
+   "es": "Cobre",
+   "de": "Kupfer",
+   "tr": "Bakır",
+   "id": "Tembaga",
+   "ja": "銅"
+  },
+  "element.Zn": {
+   "ar": "الزنك",
+   "en": "Zinc",
+   "fr": "Zinc",
+   "es": "Zinc",
+   "de": "Zink",
+   "tr": "Çinko",
+   "id": "Seng",
+   "ja": "亜鉛"
+  },
+  "element.Ag": {
+   "ar": "الفضة",
+   "en": "Silver",
+   "fr": "Argent",
+   "es": "Plata",
+   "de": "Silber",
+   "tr": "Gümüş",
+   "id": "Perak",
+   "ja": "銀"
+  },
+  "element.Au": {
+   "ar": "الذهب",
+   "en": "Gold",
+   "fr": "Or",
+   "es": "Oro",
+   "de": "Gold",
+   "tr": "Altın",
+   "id": "Emas",
+   "ja": "金"
+  },
+  "element.Pb": {
+   "ar": "الرصاص",
+   "en": "Lead",
+   "fr": "Plomb",
+   "es": "Plomo",
+   "de": "Blei",
+   "tr": "Kurşun",
+   "id": "Timbal",
+   "ja": "鉛"
+  },
+  "element.Sn": {
+   "ar": "القصدير",
+   "en": "Tin",
+   "fr": "Étain",
+   "es": "Estaño",
+   "de": "Zinn",
+   "tr": "Kalay",
+   "id": "Timah",
+   "ja": "錫"
+  },
+  "grade.math_quiz1": {
+   "ar": "اختبار قصير 1 — النهايات",
+   "en": "Quiz 1 — limits",
+   "fr": "Test 1 — limites",
+   "es": "Examen corto 1 — límites",
+   "de": "Test 1 — Grenzwerte",
+   "tr": "Kısa sınav 1 — limitler",
+   "id": "Kuis 1 — limit",
+   "ja": "小テスト1 — 極限"
+  },
+  "grade.math_quiz2": {
+   "ar": "اختبار قصير 2 — الاشتقاق",
+   "en": "Quiz 2 — differentiation",
+   "fr": "Test 2 — dérivation",
+   "es": "Examen corto 2 — derivación",
+   "de": "Test 2 — Differentiation",
+   "tr": "Kısa sınav 2 — türev",
+   "id": "Kuis 2 — turunan",
+   "ja": "小テスト2 — 微分"
+  },
+  "grade.math_quiz3": {
+   "ar": "اختبار قصير 3 — التكامل",
+   "en": "Quiz 3 — integration",
+   "fr": "Test 3 — intégration",
+   "es": "Examen corto 3 — integración",
+   "de": "Test 3 — Integration",
+   "tr": "Kısa sınav 3 — integral",
+   "id": "Kuis 3 — integral",
+   "ja": "小テスト3 — 積分"
+  },
+  "grade.math_quiz3.note": {
+   "ar": "راجع قاعدة السلسلة قبل الامتحان",
+   "en": "Review the chain rule before the exam",
+   "fr": "Réviser la règle de la chaîne avant l’examen",
+   "es": "Repasar la regla de la cadena antes del examen",
+   "de": "Vor der Prüfung die Kettenregel wiederholen",
+   "tr": "Sınavdan önce zincir kuralını tekrar et",
+   "id": "Review aturan rantai sebelum ujian",
+   "ja": "試験前に合成関数の微分を復習"
+  },
+  "grade.math_hw1": {
+   "ar": "واجب منزلي — التكامل",
+   "en": "Homework — integration",
+   "fr": "Devoir — intégration",
+   "es": "Tarea — integración",
+   "de": "Hausaufgabe — Integration",
+   "tr": "Ödev — integral",
+   "id": "Tugas — integral",
+   "ja": "課題 — 積分"
+  },
+  "grade.math_hw2": {
+   "ar": "واجب منزلي — تطبيقات المشتقة",
+   "en": "Homework — applications of the derivative",
+   "fr": "Devoir — applications de la dérivée",
+   "es": "Tarea — aplicaciones de la derivada",
+   "de": "Hausaufgabe — Anwendungen der Ableitung",
+   "tr": "Ödev — türevin uygulamaları",
+   "id": "Tugas — aplikasi turunan",
+   "ja": "課題 — 導関数の応用"
+  },
+  "grade.phys_quiz": {
+   "ar": "اختبار قصير — المجال الكهربائي",
+   "en": "Quiz — the electric field",
+   "fr": "Test — le champ électrique",
+   "es": "Examen corto — el campo eléctrico",
+   "de": "Test — das elektrische Feld",
+   "tr": "Kısa sınav — elektrik alanı",
+   "id": "Kuis — medan listrik",
+   "ja": "小テスト — 電場"
+  },
+  "grade.phys_lab": {
+   "ar": "تقرير معمل — قانون كولوم",
+   "en": "Lab report — Coulomb’s law",
+   "fr": "Compte rendu de TP — loi de Coulomb",
+   "es": "Informe de laboratorio — ley de Coulomb",
+   "de": "Protokoll — Coulomb-Gesetz",
+   "tr": "Deney raporu — Coulomb yasası",
+   "id": "Laporan praktikum — hukum Coulomb",
+   "ja": "実験レポート — クーロンの法則"
+  },
+  "grade.phys_lab.note": {
+   "ar": "تقرير ممتاز التنظيم",
+   "en": "An excellently organized report",
+   "fr": "Un rapport remarquablement structuré",
+   "es": "Un informe excelentemente organizado",
+   "de": "Ein hervorragend strukturiertes Protokoll",
+   "tr": "Mükemmel düzenlenmiş bir rapor",
+   "id": "Laporan yang tersusun sangat rapi",
+   "ja": "非常に整理されたレポート"
+  },
+  "grade.phys_hw": {
+   "ar": "واجب — الدوائر",
+   "en": "Homework — circuits",
+   "fr": "Devoir — les circuits",
+   "es": "Tarea — circuitos",
+   "de": "Hausaufgabe — Schaltungen",
+   "tr": "Ödev — devreler",
+   "id": "Tugas — rangkaian",
+   "ja": "課題 — 回路"
+  },
+  "grade.chem_quiz": {
+   "ar": "اختبار قصير — الحركية",
+   "en": "Quiz — kinetics",
+   "fr": "Test — cinétique",
+   "es": "Examen corto — cinética",
+   "de": "Test — Kinetik",
+   "tr": "Kısa sınav — kinetik",
+   "id": "Kuis — kinetika",
+   "ja": "小テスト — 反応速度"
+  },
+  "grade.chem_hw": {
+   "ar": "واجب — الاتزان",
+   "en": "Homework — equilibrium",
+   "fr": "Devoir — équilibre",
+   "es": "Tarea — equilibrio",
+   "de": "Hausaufgabe — Gleichgewicht",
+   "tr": "Ödev — denge",
+   "id": "Tugas — kesetimbangan",
+   "ja": "課題 — 平衡"
+  },
+  "grade.bio_quiz": {
+   "ar": "اختبار قصير — الخلية",
+   "en": "Quiz — the cell",
+   "fr": "Test — la cellule",
+   "es": "Examen corto — la célula",
+   "de": "Test — die Zelle",
+   "tr": "Kısa sınav — hücre",
+   "id": "Kuis — sel",
+   "ja": "小テスト — 細胞"
+  },
+  "grade.bio_lab": {
+   "ar": "تقرير معمل — المجهر",
+   "en": "Lab report — the microscope",
+   "fr": "Compte rendu de TP — le microscope",
+   "es": "Informe de laboratorio — el microscopio",
+   "de": "Protokoll — das Mikroskop",
+   "tr": "Deney raporu — mikroskop",
+   "id": "Laporan praktikum — mikroskop",
+   "ja": "実験レポート — 顕微鏡"
+  },
+  "grade.native_essay": {
+   "ar": "تعبير — القراءة والمعرفة",
+   "en": "Essay — reading and knowledge",
+   "fr": "Dissertation — la lecture et le savoir",
+   "es": "Redacción — lectura y conocimiento",
+   "de": "Aufsatz — Lesen und Wissen",
+   "tr": "Kompozisyon — okuma ve bilgi",
+   "id": "Esai — membaca dan pengetahuan",
+   "ja": "作文 — 読書と知識"
+  },
+  "grade.eng_quiz": {
+   "ar": "اختبار قصير — الوحدة الرابعة",
+   "en": "Quiz — unit 4",
+   "fr": "Test — unité 4",
+   "es": "Examen corto — unidad 4",
+   "de": "Test — Einheit 4",
+   "tr": "Kısa sınav — 4. ünite",
+   "id": "Kuis — unit 4",
+   "ja": "小テスト — ユニット4"
+  },
+  "grade.eng_project": {
+   "ar": "عرض تقديمي — Technology",
+   "en": "Presentation — Technology",
+   "fr": "Exposé — Technology",
+   "es": "Presentación — Technology",
+   "de": "Präsentation — Technology",
+   "tr": "Sunum — Technology",
+   "id": "Presentasi — Technology",
+   "ja": "発表 — Technology"
+  },
+  "grade.cs_milestone": {
+   "ar": "مرحلة المشروع الأولى",
+   "en": "Project milestone 1",
+   "fr": "Jalon 1 du projet",
+   "es": "Hito 1 del proyecto",
+   "de": "Projektmeilenstein 1",
+   "tr": "Proje aşaması 1",
+   "id": "Tahap proyek 1",
+   "ja": "プロジェクト第1段階"
+  },
+  "habit.cards": {
+   "ar": "مراجعة البطاقات قبل النوم",
+   "en": "Flashcards before bed",
+   "fr": "Cartes avant de dormir",
+   "es": "Tarjetas antes de dormir",
+   "de": "Karten vor dem Schlafengehen",
+   "tr": "Uyumadan önce kart tekrarı",
+   "id": "Kartu sebelum tidur",
+   "ja": "寝る前のカード復習"
+  },
+  "habit.reading": {
+   "ar": "قراءة 20 صفحة يوميًا",
+   "en": "Read 20 pages daily",
+   "fr": "Lire 20 pages par jour",
+   "es": "Leer 20 páginas al día",
+   "de": "Täglich 20 Seiten lesen",
+   "tr": "Günde 20 sayfa oku",
+   "id": "Baca 20 halaman setiap hari",
+   "ja": "毎日20ページ読む"
+  },
+  "habit.math": {
+   "ar": "حل مسائل رياضيات",
+   "en": "Solve math problems",
+   "fr": "Résoudre des exercices de maths",
+   "es": "Resolver problemas de matemáticas",
+   "de": "Mathe-Aufgaben lösen",
+   "tr": "Matematik sorusu çöz",
+   "id": "Kerjakan soal matematika",
+   "ja": "数学の問題を解く"
+  },
+  "habit.workout": {
+   "ar": "تمرين صباحي خفيف",
+   "en": "Light morning exercise",
+   "fr": "Exercice léger du matin",
+   "es": "Ejercicio ligero matutino",
+   "de": "Leichte Morgenübung",
+   "tr": "Sabah hafif egzersizi",
+   "id": "Olahraga ringan pagi",
+   "ja": "朝の軽い運動"
+  },
+  "session.label.review": {
+   "ar": "مراجعة",
+   "en": "review",
+   "fr": "révision",
+   "es": "repaso",
+   "de": "Wiederholung",
+   "tr": "tekrar",
+   "id": "review",
+   "ja": "復習"
+  },
+  "session.label.solve": {
+   "ar": "حل مسائل",
+   "en": "problem solving",
+   "fr": "résolution d'exercices",
+   "es": "resolución de problemas",
+   "de": "Aufgaben lösen",
+   "tr": "soruları çöz",
+   "id": "kerja soal",
+   "ja": "問題演習"
+  },
+  "session.label.memorize": {
+   "ar": "حفظ",
+   "en": "memorization",
+   "fr": "mémorisation",
+   "es": "memorización",
+   "de": "Auswendiglernen",
+   "tr": "ezber",
+   "id": "hafalan",
+   "ja": "暗記"
+  },
+  "session.label.reading": {
+   "ar": "قراءة",
+   "en": "reading",
+   "fr": "lecture",
+   "es": "lectura",
+   "de": "Lektüre",
+   "tr": "okuma",
+   "id": "membaca",
+   "ja": "読書"
+  },
+  "session.label.summary": {
+   "ar": "تلخيص",
+   "en": "summarizing",
+   "fr": "résumé",
+   "es": "resumen",
+   "de": "Zusammenfassen",
+   "tr": "özet çıkarma",
+   "id": "membuat ringkasan",
+   "ja": "要約"
+  },
+  "session.goal.finish_chapter": {
+   "ar": "إنهاء مراجعة الفصل كاملاً",
+   "en": "Finish reviewing the whole chapter",
+   "fr": "Terminer la révision du chapitre entier",
+   "es": "Terminar de repasar el capítulo completo",
+   "de": "Das ganze Kapitel fertig wiederholen",
+   "tr": "Ünitenin tamamını tekrar et",
+   "id": "Selesaikan review seluruh bab",
+   "ja": "章全体の復習を終える"
+  },
+  "session.goal.ten_problems": {
+   "ar": "حل 10 مسائل على الأقل",
+   "en": "Solve at least 10 problems",
+   "fr": "Résoudre au moins 10 exercices",
+   "es": "Resolver al menos 10 problemas",
+   "de": "Mindestens 10 Aufgaben lösen",
+   "tr": "En az 10 soru çöz",
+   "id": "Selesaikan minimal 10 soal",
+   "ja": "最低10問解く"
+  },
+  "session.goal.deep_focus": {
+   "ar": "التركيز العميق دون مقاطعات",
+   "en": "Deep focus without interruptions",
+   "fr": "Concentration profonde sans interruptions",
+   "es": "Concentración profunda sin interrupciones",
+   "de": "Tiefe Konzentration ohne Unterbrechungen",
+   "tr": "Kesintisiz derin odak",
+   "id": "Fokus mendalam tanpa gangguan",
+   "ja": "中断なしの深い集中"
+  },
+  "session.goal.understand_first": {
+   "ar": "فهم المفهوم قبل الحفظ",
+   "en": "Understand the concept before memorizing",
+   "fr": "Comprendre le concept avant de mémoriser",
+   "es": "Entender el concepto antes de memorizar",
+   "de": "Das Konzept verstehen, dann erst auswendig lernen",
+   "tr": "Ezberden önce kavramı anla",
+   "id": "Pahami konsep sebelum menghafal",
+   "ja": "暗記の前に概念を理解する"
+  },
+  "session.goal.night_review": {
+   "ar": "مراجعة سريعة قبل النوم",
+   "en": "A quick review before sleep",
+   "fr": "Une révision rapide avant de dormir",
+   "es": "Un repaso rápido antes de dormir",
+   "de": "Eine schnelle Wiederholung vor dem Schlafen",
+   "tr": "Uyumadan önce hızlı bir tekrar",
+   "id": "Review singkat sebelum tidur",
+   "ja": "寝る前の軽い復習"
+  },
+  "session.goal.chapter4": {
+   "ar": "قراءة الفصل الرابع",
+   "en": "Read chapter 4",
+   "fr": "Lire le chapitre 4",
+   "es": "Leer el capítulo 4",
+   "de": "Kapitel 4 lesen",
+   "tr": "4. üniteyi oku",
+   "id": "Baca bab 4",
+   "ja": "第4章を読む"
+  },
+  "session.goal.final_review": {
+   "ar": "مراجعة نهائية قبل امتحان الغد",
+   "en": "Final review before tomorrow’s exam",
+   "fr": "Révision finale avant l’examen de demain",
+   "es": "Repaso final antes del examen de mañana",
+   "de": "Letzte Wiederholung vor der morgigen Prüfung",
+   "tr": "Yarınki sınav öncesi son tekrar",
+   "id": "Review akhir sebelum ujian besok",
+   "ja": "明日の試験前の最終復習"
+  },
+  "session.goal.coulomb_drill": {
+   "ar": "تمارين قانون كولوم",
+   "en": "Coulomb's law drills",
+   "fr": "Exercices sur la loi de Coulomb",
+   "es": "Ejercicios de la ley de Coulomb",
+   "de": "Übungen zum Coulomb-Gesetz",
+   "tr": "Coulomb yasası alıştırmaları",
+   "id": "Latihan hukum Coulomb",
+   "ja": "クーロンの法則の演習"
+  },
+  "plan.today.summary": {
+   "ar": "يوم تركيز كامل على الرياضيات قبل امتحان الغد",
+   "en": "A full math focus day before tomorrow’s exam",
+   "fr": "Une journée entière consacrée aux maths avant l’examen de demain",
+   "es": "Un día completo de matemáticas antes del examen de mañana",
+   "de": "Ein ganzer Tag Mathe vor der morgigen Prüfung",
+   "tr": "Yarınki sınav öncesi tam bir matematik günü",
+   "id": "Sehari penuh fokus matematika menjelang ujian besok",
+   "ja": "明日の試験に向けた数学集中デー"
+  },
+  "plan.block.morning_review.label": {
+   "ar": "مراجعة صباحية خفيفة",
+   "en": "Light morning review",
+   "fr": "Révision légère du matin",
+   "es": "Repaso ligero de la mañana",
+   "de": "Leichte Morgenwiederholung",
+   "tr": "Hafif sabah tekrarı",
+   "id": "Review ringan pagi",
+   "ja": "朝の軽い復習"
+  },
+  "plan.block.morning_review.reason": {
+   "ar": "أولوية قصوى: الامتحان غدًا صباحًا",
+   "en": "Top priority: the exam is tomorrow morning",
+   "fr": "Priorité absolue : l’examen est demain matin",
+   "es": "Prioridad máxima: el examen es mañana por la mañana",
+   "de": "Höchste Priorität: die Prüfung ist morgen früh",
+   "tr": "En yüksek öncelik: sınav yarın sabah",
+   "id": "Prioritas utama: ujian besok pagi",
+   "ja": "最優先：試験は明日の午前"
+  },
+  "plan.block.quick_drills.label": {
+   "ar": "تمارين سريعة",
+   "en": "Quick drills",
+   "fr": "Exercices rapides",
+   "es": "Ejercicios rápidos",
+   "de": "Schnelle Übungen",
+   "tr": "Hızlı alıştırmalar",
+   "id": "Latihan cepat",
+   "ja": "クイックドリル"
+  },
+  "plan.block.quick_drills.reason": {
+   "ar": "إبقاء الفيزياء دافئة دون إرهاق",
+   "en": "Keep physics warm without burnout",
+   "fr": "Garder la physique au chaud sans s’épuiser",
+   "es": "Mantener la física en forma sin agotarse",
+   "de": "Physik warmhalten ohne Erschöpfung",
+   "tr": "Fiziği yormadan sıcak tut",
+   "id": "Jaga fisika tetap hangat tanpa kelelahan",
+   "ja": "疲れずに物理の感覚を保つ"
+  },
+  "plan.block.past_paper.label": {
+   "ar": "حل نموذج امتحان 2024 كاملاً",
+   "en": "Solve the full 2024 past paper",
+   "fr": "Résoudre l'annale 2024 en entier",
+   "es": "Resolver el examen 2024 completo",
+   "de": "Die Altklausur 2024 komplett lösen",
+   "tr": "2024 çıkmış sorusunu tamamen çöz",
+   "id": "Kerjakan soal 2024 lengkap",
+   "ja": "2024年の過去問を完全に解く"
+  },
+  "plan.block.past_paper.reason": {
+   "ar": "محاكاة ظروف الامتحان الفعلية",
+   "en": "Simulate real exam conditions",
+   "fr": "Simuler les conditions réelles de l'examen",
+   "es": "Simular las condiciones reales del examen",
+   "de": "Echte Prüfungsbedingungen simulieren",
+   "tr": "Gerçek sınav koşullarını taklit et",
+   "id": "Simulasikan kondisi ujian yang sebenarnya",
+   "ja": "本番の試験環境を再現"
+  },
+  "plan.block.break.label": {
+   "ar": "استراحة وحركة",
+   "en": "Break and move",
+   "fr": "Pause et mouvement",
+   "es": "Descanso y movimiento",
+   "de": "Pause und Bewegung",
+   "tr": "Mola ve hareket",
+   "id": "Istirahat dan gerak",
+   "ja": "休憩と軽い運動"
+  },
+  "plan.block.break.reason": {
+   "ar": "فاصل تجديد التركيز",
+   "en": "A focus-renewing pause",
+   "fr": "Une pause pour renouveler la concentration",
+   "es": "Una pausa para renovar la concentración",
+   "de": "Eine Pause zur Erneuerung der Konzentration",
+   "tr": "Odağı yenileyen bir mola",
+   "id": "Jeda untuk memulihkan fokus",
+   "ja": "集中力を回復する休憩"
+  },
+  "plan.block.deriv_rules.label": {
+   "ar": "مراجعة قواعد الاشتقاق",
+   "en": "Review the differentiation rules",
+   "fr": "Réviser les règles de dérivation",
+   "es": "Repasar las reglas de derivación",
+   "de": "Die Ableitungsregeln wiederholen",
+   "tr": "Türev kurallarını tekrar et",
+   "id": "Review aturan turunan",
+   "ja": "微分法則を復習"
+  },
+  "plan.block.deriv_rules.reason": {
+   "ar": "أضعف نقطة في الاختبارات القصيرة السابقة",
+   "en": "The weakest spot in the previous quizzes",
+   "fr": "Le point faible des tests précédents",
+   "es": "El punto débil de los exámenes anteriores",
+   "de": "Der schwächste Punkt der bisherigen Tests",
+   "tr": "Önceki kısa sınavlardaki en zayıf nokta",
+   "id": "Titik terlemah di kuis-kuis sebelumnya",
+   "ja": "前回の小テストでの弱点"
+  },
+  "plan.block.equilibrium.label": {
+   "ar": "قراءة فصل الاتزان",
+   "en": "Read the equilibrium chapter",
+   "fr": "Lire le chapitre sur l'équilibre",
+   "es": "Leer el capítulo de equilibrio",
+   "de": "Das Gleichgewichtskapitel lesen",
+   "tr": "Denge ünitesini oku",
+   "id": "Baca bab kesetimbangan",
+   "ja": "平衡の章を読む"
+  },
+  "plan.block.equilibrium.reason": {
+   "ar": "الامتحان بعد 9 أيام — توزيع زمني مبكر",
+   "en": "The exam is in 9 days — start spreading the time now",
+   "fr": "L'examen est dans 9 jours — répartir le temps dès maintenant",
+   "es": "El examen es en 9 días — distribuir el tiempo desde ya",
+   "de": "Die Prüfung ist in 9 Tagen — die Zeit jetzt verteilen",
+   "tr": "Sınav 9 gün sonra — süreyi şimdiden dağıt",
+   "id": "Ujian 9 hari lagi — bagi waktunya mulai sekarang",
+   "ja": "試験は9日後 — 今から時間を配分"
+  },
+  "plan.block.vocab_cards.label": {
+   "ar": "بطاقات المفردات",
+   "en": "Vocabulary cards",
+   "fr": "Cartes de vocabulaire",
+   "es": "Tarjetas de vocabulario",
+   "de": "Vokabelkarten",
+   "tr": "Kelime kartları",
+   "id": "Kartu kosakata",
+   "ja": "単語カード"
+  },
+  "plan.block.vocab_cards.reason": {
+   "ar": "عادة مسائية ثابتة",
+   "en": "A fixed evening habit",
+   "fr": "Une habitude fixe du soir",
+   "es": "Un hábito fijo nocturno",
+   "de": "Eine feste Abendgewohnheit",
+   "tr": "Sabit bir akşam alışkanlığı",
+   "id": "Kebiasaan malam yang tetap",
+   "ja": "毎晩の固定習慣"
+  },
+  "plan.yesterday.summary": {
+   "ar": "مراجعة رياضيات + محاضرة فيزياء",
+   "en": "Math review + physics lecture",
+   "fr": "Révision de maths + cours de physique",
+   "es": "Repaso de matemáticas + clase de física",
+   "de": "Mathe-Wiederholung + Physik-Vorlesung",
+   "tr": "Matematik tekrarı + fizik dersi",
+   "id": "Review matematika + kuliah fisika",
+   "ja": "数学の復習 + 物理の講義"
+  },
+  "plan.block.chapter2.label": {
+   "ar": "مراجعة الفصل الثاني",
+   "en": "Review chapter 2",
+   "fr": "Réviser le chapitre 2",
+   "es": "Repasar el capítulo 2",
+   "de": "Kapitel 2 wiederholen",
+   "tr": "2. üniteyi tekrar et",
+   "id": "Review bab 2",
+   "ja": "第2章を復習"
+  },
+  "plan.block.chapter2.reason": {
+   "ar": "خط الأساس قبل يوم الامتحان",
+   "en": "The baseline before exam day",
+   "fr": "La base avant le jour de l’examen",
+   "es": "La base antes del día del examen",
+   "de": "Die Grundlage vor dem Prüfungstag",
+   "tr": "Sınav günü öncesi temel",
+   "id": "Landasan sebelum hari ujian",
+   "ja": "試験前日の土台固め"
+  },
+  "plan.block.field_drills.label": {
+   "ar": "تمارين المجال الكهربائي",
+   "en": "Electric field drills",
+   "fr": "Exercices sur le champ électrique",
+   "es": "Ejercicios de campo eléctrico",
+   "de": "Übungen zum elektrischen Feld",
+   "tr": "Elektrik alanı alıştırmaları",
+   "id": "Latihan medan listrik",
+   "ja": "電場の演習"
+  },
+  "plan.block.field_drills.reason": {
+   "ar": "واجب الأسبوع",
+   "en": "This week’s homework",
+   "fr": "Le devoir de la semaine",
+   "es": "La tarea de la semana",
+   "de": "Die Hausaufgabe der Woche",
+   "tr": "Bu haftanın ödevi",
+   "id": "Tugas pekan ini",
+   "ja": "今週の課題"
+  },
+  "plan.block.integrals.label": {
+   "ar": "حل مسائل التكامل",
+   "en": "Solve integration problems",
+   "fr": "Résoudre des exercices d'intégration",
+   "es": "Resolver problemas de integración",
+   "de": "Integrationsaufgaben lösen",
+   "tr": "Integral sorularını çöz",
+   "id": "Kerjakan soal integral",
+   "ja": "積分の問題を解く"
+  },
+  "plan.block.integrals.reason": {
+   "ar": "أعلى وزن في الامتحان",
+   "en": "The highest-weight topic in the exam",
+   "fr": "Le chapitre au plus gros coefficient",
+   "es": "El tema con mayor peso en el examen",
+   "de": "Das thematisch schwerste Prüfungskapitel",
+   "tr": "Sınavdaki en yüksek ağırlıklı konu",
+   "id": "Bobot terbesar di ujian",
+   "ja": "試験で配点が最も高い"
+  },
+  "plan.block.evening_cards.label": {
+   "ar": "بطاقات مسائية",
+   "en": "Evening cards",
+   "fr": "Cartes du soir",
+   "es": "Tarjetas de la tarde",
+   "de": "Abendkarten",
+   "tr": "Akşam kartları",
+   "id": "Kartu malam",
+   "ja": "夜のカード"
+  },
+  "plan.block.evening_cards.reason": {
+   "ar": "إغلاق اليوم بمراجعة خفيفة",
+   "en": "Close the day with a light review",
+   "fr": "Clôturer la journée par une révision légère",
+   "es": "Cerrar el día con un repaso ligero",
+   "de": "Den Tag mit einer leichten Wiederholung abschließen",
+   "tr": "Günü hafif bir tekrarla kapat",
+   "id": "Tutup hari dengan review ringan",
+   "ja": "軽い復習で一日を締める"
+  },
+  "distract.whatsapp": {
+   "ar": "رسائل واتساب مجموعة الدفعة",
+   "en": "Class group-chat messages",
+   "fr": "Messages du groupe de classe",
+   "es": "Mensajes del grupo de clase",
+   "de": "Nachrichten aus dem Kurs-Chat",
+   "tr": "Sınıf grubu mesajları",
+   "id": "Pesan grup kelas",
+   "ja": "クラスのグループチャット"
+  },
+  "distract.instagram": {
+   "ar": "تمرير سريع على إنستغرام",
+   "en": "Doomscrolling Instagram",
+   "fr": "Scroller sans fin sur Instagram",
+   "es": "Scrollear Instagram sin parar",
+   "de": "Endloses Scrollen auf Instagram",
+   "tr": "Instagram’da sonsuz kaydırma",
+   "id": "Gulir Instagram tanpa henti",
+   "ja": "Instagramの無限スクロール"
+  },
+  "distract.sleepy": {
+   "ar": "نعاس بعد الغداء",
+   "en": "Post-lunch drowsiness",
+   "fr": "Somnolence après le déjeuner",
+   "es": "Somnolencia tras el almuerzo",
+   "de": "Mittagstief",
+   "tr": "Yemek sonrası uyku hâli",
+   "id": "Kantuk setelah makan siang",
+   "ja": "昼食後の眠気"
+  },
+  "distract.noise": {
+   "ar": "ضجيج في المنزل",
+   "en": "Noise at home",
+   "fr": "Bruit à la maison",
+   "es": "Ruido en casa",
+   "de": "Lärm zu Hause",
+   "tr": "Evde gürültü",
+   "id": "Kebisingan di rumah",
+   "ja": "家の中の騒音"
+  },
+  "distract.thinking": {
+   "ar": "سرحت أفكر في النتيجة",
+   "en": "Zoned out thinking about results",
+   "fr": "Parti(e) penser aux résultats",
+   "es": "Me fui pensando en los resultados",
+   "de": "Abgelenkt durch Gedanken an die Ergebnisse",
+   "tr": "Sonuçları düşünerek daldım",
+   "id": "Melamun memikirkan hasil",
+   "ja": "結果について考え込んだ"
+  },
+  "distract.email": {
+   "ar": "إشعار بريد غير مهم",
+   "en": "An unimportant email notification",
+   "fr": "Une notification d’e-mail sans importance",
+   "es": "Una notificación de correo sin importancia",
+   "de": "Eine unwichtige E-Mail-Benachrichtigung",
+   "tr": "Önemsiz bir e-posta bildirimi",
+   "id": "Notifikasi email tak penting",
+   "ja": "重要でないメール通知"
+  },
+  "distract.videos": {
+   "ar": "فيديو قصير واحد… ثم عشرة",
+   "en": "Just one short video… then ten",
+   "fr": "Une courte vidéo… puis dix",
+   "es": "Un video corto… luego diez",
+   "de": "Nur ein kurzes Video… dann zehn",
+   "tr": "Sadece bir kısa video… sonra on tane",
+   "id": "Cuma satu video pendek… lalu sepuluh",
+   "ja": "ショート動画を1本…気づけば10本"
+  },
+  "sound.rain_cafe": {
+   "ar": "مطر هادئ + مقهى",
+   "en": "Calm rain + café",
+   "fr": "Pluie calme + café",
+   "es": "Lluvia tranquila + café",
+   "de": "Ruhiger Regen + Café",
+   "tr": "Sakin yağmur + kafe",
+   "id": "Hujan tenang + kafe",
+   "ja": "静かな雨 + カフェ"
+  },
+  "sound.dawn_forest": {
+   "ar": "غابة فجرًا",
+   "en": "Forest at dawn",
+   "fr": "La forêt à l’aube",
+   "es": "El bosque al amanecer",
+   "de": "Wald im Morgengrauen",
+   "tr": "Şafakta orman",
+   "id": "Hutan saat fajar",
+   "ja": "夜明けの森"
+  }
+ }
+}

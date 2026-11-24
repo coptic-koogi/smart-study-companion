@@ -1,0 +1,50 @@
+{
+ "ar": {
+  "name": "رفيق المذاكرة الذكي",
+  "short": "خطّط يوم دراستك، ركّز بعمق، وتابع تقدّمك الحقيقي — دون إنترنت تمامًا.",
+  "subtitle": "ركّز، خطّط، وأنجز أكثر",
+  "promo": "جديد: متتبّع العادات، حضور المحاضرات، ومدرب أذكى — وما زلنا نعمل دون اتصال أولًا."
+ },
+ "de": {
+  "name": "Smart Study Companion",
+  "short": "Plane deinen Lerntag, fokussiere dich und verfolge den Fortschritt — offline.",
+  "subtitle": "Lernen, fokussieren, bestehen",
+  "promo": "Neu: Habit-Tracker, Anwesenheit und ein noch schlauerer Coach — weiterhin komplett offline."
+ },
+ "en": {
+  "name": "Smart Study Companion",
+  "short": "Plan your study day, focus deeply, and track real progress — fully offline.",
+  "subtitle": "Focus, plan, and achieve more",
+  "promo": "New: habits tracker, class attendance, and an even smarter coach — all still offline-first."
+ },
+ "es": {
+  "name": "Smart Study Companion",
+  "short": "Planifica tu día, concéntrate y sigue tu progreso — sin conexión.",
+  "subtitle": "Estudia, concéntrate, logra",
+  "promo": "Novedades: seguimiento de hábitos, asistencia a clase y un entrenador más inteligente — sin conexión."
+ },
+ "fr": {
+  "name": "Smart Study Companion",
+  "short": "Planifie ta journée, révise à fond et suis tes progrès — hors ligne.",
+  "subtitle": "Réviser, planifier, réussir",
+  "promo": "Nouveau : suivi des habitudes, présence en cours et un coach encore plus malin — toujours hors ligne."
+ },
+ "id": {
+  "name": "Smart Study Companion",
+  "short": "Rencanakan hari belajarmu, fokus dalam, dan pantau kemajuan — 100% offline.",
+  "subtitle": "Fokus, rencana, prestasi",
+  "promo": "Baru: pelacak kebiasaan, presensi kelas, dan coach yang lebih pintar — tetap offline."
+ },
+ "ja": {
+  "name": "Smart Study Companion",
+  "short": "勉強の1日を計画し、深く集中し、成長を記録 — 完全オフラインで。",
+  "subtitle": "集中して、計画して、実現する",
+  "promo": "新機能：習慣トラッカー、出席管理、さらに賢くなったコーチ — 依然オフラインファースト。"
+ },
+ "tr": {
+  "name": "Smart Study Companion",
+  "short": "Gününü planla, derinden odaklan, ilerlemeni takip et — tamamen offline.",
+  "subtitle": "Odaklan, planla, başar",
+  "promo": "Yeni: alışkanlık takibi, ders devamsızlığı ve daha akıllı bir koç — hâlâ çevrimdışı."
+ }
+}

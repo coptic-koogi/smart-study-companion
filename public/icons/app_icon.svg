@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>

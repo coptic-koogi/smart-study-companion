@@ -1,0 +1,1734 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Study Companion — Privacy Policy</title>
+<meta name="description" content="Privacy policy of Smart Study Companion (رفيق المذاكرة الذكي) — 100% offline-first, no accounts, no tracking. Available in 8 languages.">
+<style>
+:root {
+  --teal9:#0A2E29; --teal8:#0F4D46; --teal7:#0F766E; --teal5:#0D9488; --teal4:#2DD4BF;
+  --teal1:#CCFBF1; --mint:#99F6E4; --paper:#FAFAF9; --ink:#0B1F1C; --muted:#486B64;
+  --amber:#F59E0B;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,
+    'Noto Sans','Noto Sans JP','Noto Sans Arabic','Noto Kufi Arabic',sans-serif;
+  background:
+    radial-gradient(1100px 500px at 80% -10%, rgba(45,212,191,.14), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(15,118,110,.10), transparent 55%),
+    var(--paper);
+  color:var(--ink); line-height:1.65;
+}
+.topbar {
+  position:sticky; top:0; z-index:50; background:rgba(250,250,249,.92);
+  backdrop-filter:blur(10px); border-bottom:1px solid rgba(15,118,110,.14);
+}
+.topbar-inner {
+  max-width:900px; margin:0 auto; padding:12px 20px;
+  display:flex; align-items:center; gap:14px; flex-wrap:wrap;
+}
+.brand { display:flex; align-items:center; gap:10px; margin-inline-end:auto; }
+.brand svg { width:38px; height:38px; border-radius:9px; box-shadow:0 4px 14px rgba(3,18,15,.22); }
+.brand .bname { font-weight:700; font-size:15px; color:var(--teal9); letter-spacing:.01em; }
+.brand .bsub { font-size:11.5px; color:var(--muted); }
+.tabs { display:flex; gap:6px; flex-wrap:wrap; }
+.tab {
+  border:1px solid rgba(15,118,110,.22); background:#fff; color:var(--teal8);
+  font-size:13px; font-weight:600; padding:7px 14px; border-radius:99px; cursor:pointer;
+  transition:all .18s ease; font-family:inherit;
+}
+.tab:hover { border-color:var(--teal5); background:var(--teal1); }
+.tab.active { background:var(--teal7); border-color:var(--teal7); color:#fff;
+  box-shadow:0 6px 16px rgba(15,118,110,.30); }
+.wrap { max-width:900px; margin:0 auto; padding:28px 20px 60px; }
+.pane { display:none; animation:fadein .35s ease; }
+.pane.active { display:block; }
+.pane.rtl { direction:rtl; text-align:right; }
+@keyframes fadein { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:none; } }
+.hero {
+  display:flex; gap:26px; align-items:center; padding:34px 34px;
+  background:linear-gradient(140deg, #0F6E65 0%, #0B4F49 55%, #083833 100%);
+  border-radius:26px; color:#F2FBF8; box-shadow:0 22px 50px rgba(8,56,51,.28);
+  position:relative; overflow:hidden; margin-bottom:18px;
+}
+.hero::after {
+  content:''; position:absolute; inset:auto -80px -140px auto; width:340px; height:340px;
+  border-radius:50%; border:2px solid rgba(45,212,191,.18); pointer-events:none;
+}
+.hero::before {
+  content:''; position:absolute; inset:auto -130px -190px auto; width:440px; height:440px;
+  border-radius:50%; border:2px solid rgba(45,212,191,.10); pointer-events:none;
+}
+.hero-icon { flex:0 0 118px; }
+.hero-icon svg { width:118px; height:118px; border-radius:26px;
+  box-shadow:0 16px 40px rgba(2,16,14,.4); }
+.hero h1 { font-size:clamp(26px, 4vw, 38px); line-height:1.15; letter-spacing:-.01em; }
+.appname { margin-top:6px; font-size:17px; color:var(--mint); font-weight:600; }
+.chips { display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
+.chip {
+  display:inline-flex; align-items:center; gap:7px; padding:6px 13px; border-radius:99px;
+  background:rgba(153,246,228,.12); border:1px solid rgba(45,212,191,.32);
+  color:#D9FBF3; font-size:13px; font-weight:600;
+}
+.chip .dot { width:7px; height:7px; border-radius:50%; background:var(--teal4); }
+.updated { font-size:13.5px; color:var(--muted); margin:0 4px 22px; }
+.card {
+  background:#fff; border:1px solid rgba(15,118,110,.13); border-radius:20px;
+  padding:24px 26px; margin-bottom:16px;
+  box-shadow:0 8px 24px rgba(10,46,41,.06);
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.card:hover { transform:translateY(-2px); box-shadow:0 14px 32px rgba(10,46,41,.10); }
+.card-head { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
+.emoji {
+  width:40px; height:40px; border-radius:12px; display:grid; place-items:center;
+  background:linear-gradient(150deg, var(--teal1), #E8FBF5); font-size:20px; flex:0 0 40px;
+}
+.card h2 { font-size:19px; color:var(--teal9); letter-spacing:-.01em; }
+.card p { margin-bottom:12px; font-size:15px; color:#24413B; }
+.card p:last-child { margin-bottom:0; }
+.plist { list-style:none; margin-top:6px; display:flex; flex-direction:column; gap:10px; }
+.plist li { display:flex; gap:10px; align-items:flex-start; font-size:14.5px; color:#24413B; }
+.plist .tick {
+  flex:0 0 8px; width:8px; height:8px; border-radius:50%; margin-top:8px;
+  background:linear-gradient(135deg, var(--teal4), var(--teal5));
+  box-shadow:0 0 0 3px rgba(45,212,191,.18);
+}
+footer { margin-top:26px; text-align:center; }
+.foot-contact { font-size:13px; color:var(--muted); }
+.foot-contact a { color:var(--teal5); text-decoration:none; font-weight:600; }
+.badge {
+  display:inline-flex; align-items:center; gap:8px; margin-top:10px; padding:8px 16px;
+  border-radius:99px; background:var(--teal1); color:var(--teal8); font-size:13px; font-weight:600;
+}
+@media (max-width:640px) {
+  .hero { flex-direction:column; text-align:center; padding:26px 20px; }
+  .chips { justify-content:center; }
+  .card { padding:20px 18px; }
+  .pane.rtl .card-head { flex-direction:row-reverse; }
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper:#0B1512; --ink:#E7F6F1; --muted:#8FB6AD; }
+  body { background:
+    radial-gradient(1100px 500px at 80% -10%, rgba(45,212,191,.10), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(13,148,136,.12), transparent 55%),
+    #0B1512; }
+  .topbar { background:rgba(11,21,18,.92); border-bottom-color:rgba(45,212,191,.18); }
+  .brand .bname { color:#D9FBF3; }
+  .tab { background:rgba(153,246,228,.06); border-color:rgba(45,212,191,.25); color:#BDEFE2; }
+  .tab.active { background:var(--teal5); border-color:var(--teal5); color:#04211C; }
+  .card { background:#0E1D19; border-color:rgba(45,212,191,.16);
+    box-shadow:0 8px 24px rgba(0,0,0,.25); }
+  .card h2 { color:#D9FBF3; }
+  .card p, .plist li { color:#C4E4DC; }
+  .emoji { background:rgba(45,212,191,.12); }
+  .updated { color:#8FB6AD; }
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topbar-inner">
+  <div class="brand">
+    <?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+
+    <div><div class="bname">Smart Study Companion</div>
+    <div class="bsub">رفيق المذاكرة الذكي</div></div>
+  </div>
+  <nav class="tabs" aria-label="Language"><button class="tab" data-lang="en" onclick="setLang('en')">English</button><button class="tab rtl" data-lang="ar" onclick="setLang('ar')">العربية</button><button class="tab" data-lang="fr" onclick="setLang('fr')">Français</button><button class="tab" data-lang="es" onclick="setLang('es')">Español</button><button class="tab" data-lang="de" onclick="setLang('de')">Deutsch</button><button class="tab" data-lang="tr" onclick="setLang('tr')">Türkçe</button><button class="tab" data-lang="id" onclick="setLang('id')">Indonesia</button><button class="tab" data-lang="ja" onclick="setLang('ja')">日本語</button></nav>
+</div></div>
+<div class="wrap">
+<div class="pane" id="pane-en" lang="en">
+  <div class="hero">
+    <div class="hero-icon"><?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+</div>
+    <div class="hero-copy">
+      <h1>Privacy Policy</h1>
+      <div class="appname">Smart Study Companion</div>
+      <div class="chips"><span class="chip"><span class="dot"></span>100% offline-first</span><span class="chip"><span class="dot"></span>No accounts</span><span class="chip"><span class="dot"></span>No tracking</span></div>
+    </div>
+  </div>
+  <div class="updated">Last updated: 2026-10-15</div>
+  <section class="card" id="sec-0">
+  <div class="card-head"><span class="emoji">🔒</span><h2>Introduction</h2></div>
+  <div class="card-body"><p>Smart Study Companion is built on one principle: your privacy is not a feature we boast about — it is the foundation the app was designed on. This policy explains in plain language, with no fine print, what happens to your data. The short answer: nothing ever leaves your device.</p><p>The app is offline-first: every tool — tasks, plans, the focus engine, flashcards, statistics — works fully without any network connection. The sections below show exactly where your data lives and who can reach it.</p></div>
+</section>
+<section class="card" id="sec-1">
+  <div class="card-head"><span class="emoji">📱</span><h2>The data we collect</h2></div>
+  <div class="card-body"><p>The honest answer: nothing. The app collects no data about you. Everything you write — tasks, subjects, sessions, notes, flashcards, grades, settings — is stored in a single local database on your own device.</p><ul class="plist"><li><span class="tick"></span><span>No sign-in, no accounts, no identifiers.</span></li><li><span class="tick"></span><span>No data is ever sent to our servers — there are no servers at all.</span></li><li><span class="tick"></span><span>The smart coach is fully rule-based and local, with zero network calls.</span></li><li><span class="tick"></span><span>We run no analytics or tracking of our own inside the app.</span></li><li><span class="tick"></span><span>Your saved places and location reminders, your search history and saved filters, and your notification engagement stats — all local data on your device, wipeable with a tap from their own screens, never leaving your device.</span></li></ul></div>
+</section>
+<section class="card" id="sec-2">
+  <div class="card-head"><span class="emoji">🔧</span><h2>Permissions we use</h2></div>
+  <div class="card-body"><p>The app asks for few permissions, and each has a clear purpose you can tie to a feature you can see:</p><ul class="plist"><li><span class="tick"></span><span>Notifications: the task and session reminders you choose yourself — all can be disabled.</span></li><li><span class="tick"></span><span>Exact alarms: so a reminder lands at its exact minute, not earlier or later.</span></li><li><span class="tick"></span><span>Background audio: ambient sounds keep playing with the screen locked during focus sessions.</span></li><li><span class="tick"></span><span>Location (optional): only for the place reminders you link yourself — your coordinates stay on your device and are never sent anywhere; denying the permission affects nothing else.</span></li><li><span class="tick"></span><span>Microphone (optional): voice search only — your speech is turned into text on the spot, no audio is recorded, stored, or ever leaves your device, and you can always type instead.</span></li><li><span class="tick"></span><span>Storage access (optional): only to import backups and .apkg or CSV files when you ask for it.</span></li></ul></div>
+</section>
+<section class="card" id="sec-3">
+  <div class="card-head"><span class="emoji">📺</span><h2>Advertising</h2></div>
+  <div class="card-body"><p>The free edition serves ads through Google AdMob. On iOS, the App Tracking Transparency prompt appears once before any ad — declining it does not block the app or reduce its features, and ads remain non-personalized. Rewarded ads are entirely optional: they only play when you press play yourself, in exchange for points added to your balance.</p><p>You can end ads permanently by upgrading to premium — or without paying at all, by redeeming points earned from your daily activity.</p><ul class="plist"><li><span class="tick"></span><span>The iOS ATT prompt appears once and is safe to decline.</span></li><li><span class="tick"></span><span>Non-personalized ads are the default on every platform.</span></li><li><span class="tick"></span><span>We sell no data to anyone — we don't have any to sell.</span></li></ul></div>
+</section>
+<section class="card" id="sec-4">
+  <div class="card-head"><span class="emoji">💳</span><h2>Purchases &amp; premium</h2></div>
+  <div class="card-body"><p>All purchases and subscriptions are processed entirely by Google Play or the App Store — no card data ever reaches us, and we never see payment details. Prices appear in your local currency per your store, and subscriptions renew automatically until you cancel them in the store's own settings.</p><ul class="plist"><li><span class="tick"></span><span>Three plans: monthly, discounted yearly, or a one-time lifetime purchase.</span></li><li><span class="tick"></span><span>The Restore Purchases button is always available and brings premium back on any new device.</span></li><li><span class="tick"></span><span>The essentials are free forever: tasks, focus, flashcards, and every study tool are never behind the paywall.</span></li></ul></div>
+</section>
+<section class="card" id="sec-5">
+  <div class="card-head"><span class="emoji">⭐</span><h2>Points</h2></div>
+  <div class="card-body"><p>The points balance you earn from your activity — finished tasks, completed focus sessions, daily challenges, commitment streaks — is stored locally inside your database like everything else, tied to no identity beyond this device.</p><p>Deleting your data erases the points balance with it — the honest price of it being your data, not ours.</p></div>
+</section>
+<section class="card" id="sec-6">
+  <div class="card-head"><span class="emoji">💾</span><h2>Backups &amp; import</h2></div>
+  <div class="card-body"><p>Backup is entirely optional and the resulting file stays on your device or wherever you keep it — no cloud upload from inside the app, no automatic upload at any time. Sharing the file happens only when you choose to share it.</p><ul class="plist"><li><span class="tick"></span><span>A full JSON export of all your data — restores the whole app on any device.</span></li><li><span class="tick"></span><span>A CSV export of your study sessions — for your archive or spreadsheets.</span></li><li><span class="tick"></span><span>The backup file contains your data in full; treat it like your house keys.</span></li></ul></div>
+</section>
+<section class="card" id="sec-7">
+  <div class="card-head"><span class="emoji">🎒</span><h2>Children &amp; teens</h2></div>
+  <div class="card-body"><p>The app is designed for high-school, university, and older students (13+), and is not directed at children below that. Since we collect no data from anyone, the same strict standard applies to every user without exception.</p><p>Premium purchases run through the store account a parent or guardian normally controls — with their consent — and appear on the store's statement, never on ours.</p></div>
+</section>
+<section class="card" id="sec-8">
+  <div class="card-head"><span class="emoji">⚖️</span><h2>Your rights</h2></div>
+  <div class="card-body"><p>Because your data lives on your device, your rights are tangible and immediate — no one needs an email to exercise them:</p><ul class="plist"><li><span class="tick"></span><span>Delete everything in one press from the privacy center, behind a double confirmation that guards against mistakes.</span></li><li><span class="tick"></span><span>Export a complete copy of your data at any moment — one file you can take anywhere.</span></li><li><span class="tick"></span><span>There is no lock-in and no account we hold; you own your keys to begin with.</span></li><li><span class="tick"></span><span>Clear your search history or your notification engagement stats with one tap from the search screen and the Smart tools tab — granular control that never requires deleting everything.</span></li></ul></div>
+</section>
+<section class="card" id="sec-9">
+  <div class="card-head"><span class="emoji">🤖</span><h2>AI features, honestly</h2></div>
+  <div class="card-body"><p>The built-in Smart Coach is rule-based and runs entirely on your device — it plans and advises without any network calls. If you choose to connect your own AI provider (any OpenAI-compatible endpoint, such as a local Ollama server), requests go directly from your device to the endpoint you configured. Your API key is stored only in your device’s secure storage (Keychain / Keystore) and is never visible to us — we have no servers to receive it.</p></div>
+</section>
+<section class="card" id="sec-10">
+  <div class="card-head"><span class="emoji">🌍</span><h2>Regional rights (GDPR, CCPA &amp; more)</h2></div>
+  <div class="card-body"><p>Because Smart Study Companion collects nothing and operates on your device, there is no personal data for us to process, share, or sell — the strongest privacy posture under the GDPR (EU/UK), CCPA/CPRA (California), and similar laws. Purchases are processed solely by Google Play and the Apple App Store under their own privacy policies, and advertising runs through Google AdMob subject to Google’s privacy policy. You can exercise every right — access, deletion, portability — instantly, yourself, from the Privacy Center inside the app: export a complete copy or erase everything in one tap.</p></div>
+</section>
+<section class="card" id="sec-11">
+  <div class="card-head"><span class="emoji">✉️</span><h2>Changes &amp; contact</h2></div>
+  <div class="card-body"><p>If we ever update this policy, the new date appears at the top of the page — and no meaning changes without being spelled out. For privacy questions you can write to: support@smartstudy.app — an informational address that receives no data from the app, because the app sends nothing in the first place.</p></div>
+</section>
+  <footer>
+    <div class="foot-contact">Last updated: 2026-10-15 · support@smartstudy.app</div>
+  </footer>
+</div>
+<div class="pane rtl" id="pane-ar" lang="ar">
+  <div class="hero">
+    <div class="hero-icon"><?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+</div>
+    <div class="hero-copy">
+      <h1>سياسة الخصوصية</h1>
+      <div class="appname">رفيق المذاكرة الذكي</div>
+      <div class="chips"><span class="chip"><span class="dot"></span>يعمل دون إنترنت أولًا</span><span class="chip"><span class="dot"></span>بلا حسابات</span><span class="chip"><span class="dot"></span>بلا تتبع</span></div>
+    </div>
+  </div>
+  <div class="updated">آخر تحديث: 2026-10-15</div>
+  <section class="card" id="sec-0">
+  <div class="card-head"><span class="emoji">🔒</span><h2>مقدمة</h2></div>
+  <div class="card-body"><p>بُني «رفيق الدراسة الذكي» على مبدأ واحد: خصوصيتك ليست ميزة إضافية نتباهى بها، بل الأساس الذي صُمم التطبيق فوقه. هذه السياسة تشرح بلغة واضحة — بلا غموض ولا حاشية صغيرة — ماذا يحدث لبياناتك، والجواب المختصر: لا شيء يغادر جهازك.</p><p>التطبيق يعمل دون اتصال بالإنترنت أولًا: كل الأدوات — المهام والخطط ومحرك التركيز والبطاقات والإحصاءات — تعمل كاملة بلا أي اتصال شبكة، وستفهم من الأقسام التالية أين تُخزَّن بياناتك ومن يستطيع الوصول إليها.</p></div>
+</section>
+<section class="card" id="sec-1">
+  <div class="card-head"><span class="emoji">📱</span><h2>البيانات التي نجمعها</h2></div>
+  <div class="card-body"><p>الجواب الصادق: لا شيء. التطبيق لا يجمع أي بيانات عنك. كل ما تكتبه — المهام والمواد والجلسات والملاحظات والبطاقات والدرجات والإعدادات — يُخزَّن في قاعدة بيانات محلية واحدة على جهازك أنت.</p><ul class="plist"><li><span class="tick"></span><span>لا يوجد تسجيل دخول ولا حسابات ولا هويات.</span></li><li><span class="tick"></span><span>لا تُرسل أي بيانات إلى خوادمنا — لا توجد خوادم أصلًا.</span></li><li><span class="tick"></span><span>المدرب الذكي يعمل بقواعد محلية بالكامل دون أي استدعاء شبكة.</span></li><li><span class="tick"></span><span>لا نستخدم أي أدوات تحليلات أو تتبّع من صنعنا.</span></li><li><span class="tick"></span><span>مواقعك المحفوظة وتذكيراتك الجغرافية وسجل بحثك وفلاترك المحفوظة وإحصاءات تفاعلك مع الإشعارات — كلها بيانات محلية على جهازك، تُمسح بضغطة من شاشاتها، ولا تغادر جهازك أبدًا.</span></li></ul></div>
+</section>
+<section class="card" id="sec-2">
+  <div class="card-head"><span class="emoji">🔧</span><h2>الأذونات المستخدمة</h2></div>
+  <div class="card-body"><p>التطبيق يطلب أذونات قليلة، ولكل واحد منها وظيفة واضحة تستطيع ربطها بميزة تراها بنفسك:</p><ul class="plist"><li><span class="tick"></span><span>الإشعارات: تذكيرات المهام والجلسات التي تختارها بنفسك — يمكنك تعطيلها كلها.</span></li><li><span class="tick"></span><span>تنبيهات دقيقة: وصول التذكير في وقته المحدد تمامًا، لا قبله ولا بعده.</span></li><li><span class="tick"></span><span>تشغيل الصوت في الخلفية: استمرار الأصوات المحيطة أثناء قفل الشاشة أثناء جلسة التركيز.</span></li><li><span class="tick"></span><span>الموقع (اختياري): لتذكيرات المكان التي تربطها بنفسك — إحداثياتك تبقى على جهازك ولا تُرسل إلى أي مكان أبدًا، وتعطيل الإذن لا يؤثر في شيء آخر.</span></li><li><span class="tick"></span><span>الميكروفون (اختياري): للبحث الصوتي فقط — يُحوَّل كلامك إلى نص في اللحظة نفسها ولا يُسجَّل أي صوت ولا يُخزَّن ولا يغادر جهازك، ويمكنك دائمًا الكتابة بدلًا منه.</span></li><li><span class="tick"></span><span>الوصول إلى الملفات (اختياري): لاستيراد النسخ الاحتياطية وملفات .apkg وCSV من التخزين فقط عند طلبك.</span></li></ul></div>
+</section>
+<section class="card" id="sec-3">
+  <div class="card-head"><span class="emoji">📺</span><h2>الإعلانات</h2></div>
+  <div class="card-body"><p>النسخة المجانية تعرض إعلانات عبر شبكة Google AdMob. على iOS يظهر لك طلب إذن التتبع (ATT) مرة واحدة قبل أي إعلان — رفضه لا يمنعك من استخدام التطبيق ولا يقلل ميزاته، والإعلانات تبقى غير مخصّصة. إعلانات المكافأة اختيارية بالكامل: لا تُشغَّل إلا بضغطك أنت مقابل نقاط تضيفها لرصيدك.</p><p>يمكنك إنهاء الإعلانات نهائيًا بالترقية إلى بريميوم — أو حتى دون دفع، باستبدال النقاط المجموعة من نشاطك اليومي.</p><ul class="plist"><li><span class="tick"></span><span>طلب ATT على iOS يظهر مرة واحدة ويمكن رفضه بأمان.</span></li><li><span class="tick"></span><span>الإعلانات غير المخصّصة هي الوضع الافتراضي على كل الأنظمة.</span></li><li><span class="tick"></span><span>لا نبيع بياناتك لأي جهة — نحن لا نملكها أصلًا.</span></li></ul></div>
+</section>
+<section class="card" id="sec-4">
+  <div class="card-head"><span class="emoji">💳</span><h2>المشتريات والبريميوم</h2></div>
+  <div class="card-body"><p>كل عمليات الشراء والاشتراكات تُعالج بالكامل عبر متجر Google Play أو App Store — لا تصلنا أي بيانات بطاقة، ولا نرى تفاصيل الدفع. الأسعار تظهر بعملتك المحلية حسب متجرك، والاشتراك يتجدد تلقائيًا حتى تلغيه من إعدادات المتجر نفسه.</p><ul class="plist"><li><span class="tick"></span><span>ثلاث خطط: اشتراك شهري، أو سنوي بخصم، أو دفعة واحدة مدى الحياة.</span></li><li><span class="tick"></span><span>زر «استعادة المشتريات» متاح دائمًا ويعيد بريميوم على أي جهاز جديد.</span></li><li><span class="tick"></span><span>الأساسيات مجانية للأبد: المهام والتركيز والبطاقات وكل أدوات الدراسة لا تُشترى.</span></li></ul></div>
+</section>
+<section class="card" id="sec-5">
+  <div class="card-head"><span class="emoji">⭐</span><h2>النقاط</h2></div>
+  <div class="card-body"><p>رصيد النقاط الذي تجمعه من نشاطك — إنجاز المهام، وإكمال جلسات التركيز، والتحديات اليومية، وسلاسل الالتزام — يُخزَّن محليًا داخل قاعدة بياناتك مثل بقية بياناتك، ولا يرتبط بأي هوية خارج هذا الجهاز.</p><p>حذف بياناتك يمسح رصيد النقاط معها؛ هذا هو الثمن الصادق لكونه بياناتك أنت لا بياناتنا.</p></div>
+</section>
+<section class="card" id="sec-6">
+  <div class="card-head"><span class="emoji">💾</span><h2>النسخ الاحتياطي والاستيراد</h2></div>
+  <div class="card-body"><p>النسخ الاحتياطي اختياري بالكامل ويبقى الملف الناتج على جهازك أو حيث تحفظه أنت — لا نسخ إلى أي سحابة من داخل التطبيق، ولا رفع تلقائي في أي وقت. مشاركة الملف تحدث فقط عندما تختار أنت مشاركته.</p><ul class="plist"><li><span class="tick"></span><span>تصدير JSON كامل لكل بياناتك — نسخة تُعيد التطبيق كاملًا على أي جهاز.</span></li><li><span class="tick"></span><span>تصدير CSV لجلسات مذاكرتك — لأرشفتك أو جداولك.</span></li><li><span class="tick"></span><span>ملف النسخة يحتوي بياناتك كاملة؛ عامل ملف النسخة كما تعامل مفاتيح بيتك.</span></li></ul></div>
+</section>
+<section class="card" id="sec-7">
+  <div class="card-head"><span class="emoji">🎒</span><h2>الأطفال والمراهقون</h2></div>
+  <div class="card-body"><p>التطبيق مصمم للطلاب في المرحلة الثانوية والجامعية وأعلى (١٣ سنة فأكثر)، ولا يستهدف الأطفال دون ذلك. ولأننا لا نجمع أي بيانات من أي فئة عمرية، فالمعايير نفسها المتشددة تنطبق على جميع المستخدمين بلا استثناء.</p><p>عمليات شراء بريميوم تتم عبر حساب المتجر الذي يديره ولي الأمر عادةً — وبإذنه — وتظهر الفواتير في كشف حساب المتجر لا عندنا.</p></div>
+</section>
+<section class="card" id="sec-8">
+  <div class="card-head"><span class="emoji">⚖️</span><h2>حقوقك</h2></div>
+  <div class="card-body"><p>لأن بياناتك مقيمة على جهازك، حقوقك ملموسة ومباشرة ولا تحتاج مراسلة أحد لتنفيذها:</p><ul class="plist"><li><span class="tick"></span><span>احذف كل شيء بضغطة واحدة من مركز الخصوصية، بعد تأكيد مزدوج يمنع الخطأ.</span></li><li><span class="tick"></span><span>صدّر نسخة كاملة من بياناتك في أي لحظة — ملف واحد تحمله أينما شئت.</span></li><li><span class="tick"></span><span>لا يوجد قفل خروج ولا حساب نحتفظ به؛ أنت تملك مفاتيحك أصلًا.</span></li><li><span class="tick"></span><span>امسح سجل بحثك أو إحصاءات تفاعلك مع الإشعارات بضغطة واحدة من شاشة البحث وتبويب الأدوات الذكية — تحكّم دقيق لا يحتاج حذف كل شيء.</span></li></ul></div>
+</section>
+<section class="card" id="sec-9">
+  <div class="card-head"><span class="emoji">🤖</span><h2>ميزات الذكاء الاصطناعي بصراحة</h2></div>
+  <div class="card-body"><p>المدرب الذكي المدمج قائم على قواعد ويعمل بالكامل على جهازك — يخطط وينصح دون أي اتصال بالشبكة. وإذا اخترت ربط مزوّد ذكاء اصطناعي خاص بك (أي نقطة نهاية متوافقة مع OpenAI مثل خادم Ollama محلي)، فتذهب الطلبات مباشرةً من جهازك إلى النقطة التي حددتها أنت. ومفتاح الـAPI يُخزَّن في وحدة التخزين الآمنة لجهازك فقط (Keychain / Keystore) ولا يصل إلينا أبدًا — فليس لدينا خوادم تستقبله أصلًا.</p></div>
+</section>
+<section class="card" id="sec-10">
+  <div class="card-head"><span class="emoji">🌍</span><h2>الحقوق الإقليمية (GDPR وCCPA وغيرها)</h2></div>
+  <div class="card-body"><p>لأن «رفيق المذاكرة الذكي» لا يجمع شيئًا ويعمل على جهازك، فلا توجد بيانات شخصية نعالجها أو نشاركها أو نبيعها — وهذا أقوى موقف خصوصية بموجب اللائحة العامة لحماية البيانات GDPR (الاتحاد الأوروبي/المملكة المتحدة) وقانون CCPA/CPRA (كاليفورنيا) وما شابههما. تُعالج عمليات الشراء حصرًا عبر Google Play وApple App Store وفق سياسات خصوصيتهما، وتُدار الإعلانات عبر Google AdMotبموجب سياسة خصوصية Google. ويمكنك ممارسة كل حق — الوصول والحذف والنقل — فورًا وبنفسك من «مركز الخصوصية» داخل التطبيق: صدّر نسخة كاملة أو امسح كل شيء بلمسة واحدة.</p></div>
+</section>
+<section class="card" id="sec-11">
+  <div class="card-head"><span class="emoji">✉️</span><h2>التغييرات والتواصل</h2></div>
+  <div class="card-body"><p>إذا حدّثنا هذه السياسة مستقبلًا، سيظهر التاريخ الجديد أعلى الصفحة — ولا نغيّر المعنى دون أن نبيّنه. لأسئلة الخصوصية يمكنك مراسلة: support@smartstudy.app — بريد توضيحي لا يستقبل أي بيانات من التطبيق، لأن التطبيق لا يرسل شيئًا أصلًا.</p></div>
+</section>
+  <footer>
+    <div class="foot-contact">آخر تحديث: 2026-10-15 · support@smartstudy.app</div>
+  </footer>
+</div>
+<div class="pane" id="pane-fr" lang="fr">
+  <div class="hero">
+    <div class="hero-icon"><?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+</div>
+    <div class="hero-copy">
+      <h1>Politique de confidentialité</h1>
+      <div class="appname">Smart Study Companion</div>
+      <div class="chips"><span class="chip"><span class="dot"></span>100 % hors ligne</span><span class="chip"><span class="dot"></span>Sans compte</span><span class="chip"><span class="dot"></span>Sans traçage</span></div>
+    </div>
+  </div>
+  <div class="updated">Dernière mise à jour: 2026-10-15</div>
+  <section class="card" id="sec-0">
+  <div class="card-head"><span class="emoji">🔒</span><h2>Introduction</h2></div>
+  <div class="card-body"><p>Smart Study Companion repose sur un principe : votre vie privée n'est pas un argument marketing, mais le socle de la conception. Cette politique explique en langage clair ce qu'il advient de vos données. Réponse courte : rien ne quitte votre appareil.</p><p>L'application fonctionne d'abord hors ligne : chaque outil — tâches, plans, moteur de concentration, cartes, statistiques — marche sans réseau. Les sections suivantes précisent où vivent vos données et qui peut y accéder.</p></div>
+</section>
+<section class="card" id="sec-1">
+  <div class="card-head"><span class="emoji">📱</span><h2>Les données que nous collectons</h2></div>
+  <div class="card-body"><p>La réponse honnête : rien. Tout ce que vous écrivez — tâches, matières, séances, notes, cartes, réglages — est stocké dans une base locale unique sur votre appareil.</p><ul class="plist"><li><span class="tick"></span><span>Aucune connexion, aucun compte, aucun identifiant.</span></li><li><span class="tick"></span><span>Aucune donnée envoyée à nos serveurs — il n'y a pas de serveurs.</span></li><li><span class="tick"></span><span>Le coach intelligent est entièrement local, sans appel réseau.</span></li><li><span class="tick"></span><span>Aucune analyse ni traçage de notre cru dans l'application.</span></li><li><span class="tick"></span><span>Vos lieux enregistrés et rappels géographiques, votre historique de recherche et filtres enregistrés, et vos statistiques d'interaction avec les notifications — des données locales sur votre appareil, effaçables d'un geste depuis leurs écrans, ne quittant jamais votre appareil.</span></li></ul></div>
+</section>
+<section class="card" id="sec-2">
+  <div class="card-head"><span class="emoji">🔧</span><h2>Autorisations utilisées</h2></div>
+  <div class="card-body"><p>L'application demande peu d'autorisations, chacune liée à une fonction visible :</p><ul class="plist"><li><span class="tick"></span><span>Notifications : les rappels de tâches et de séances que vous choisissez — tous désactivables.</span></li><li><span class="tick"></span><span>Alarmes exactes : pour que le rappel arrive à la minute près.</span></li><li><span class="tick"></span><span>Audio en arrière-plan : les sons d'ambiance continuent écran verrouillé.</span></li><li><span class="tick"></span><span>Localisation (facultatif) : uniquement pour les rappels de lieu que vous créez vous-même — vos coordonnées restent sur votre appareil et ne sont jamais envoyées nulle part ; refuser l'autorisation n'affecte rien d'autre.</span></li><li><span class="tick"></span><span>Micro (facultatif) : recherche vocale uniquement — votre parole est convertie en texte à la volée, aucun son n'est enregistré, stocké ou ne quitte votre appareil, et vous pouvez toujours taper à la place.</span></li><li><span class="tick"></span><span>Accès au stockage (facultatif) : uniquement pour importer sauvegardes, .apkg ou CSV à votre demande.</span></li></ul></div>
+</section>
+<section class="card" id="sec-3">
+  <div class="card-head"><span class="emoji">📺</span><h2>Publicité</h2></div>
+  <div class="card-body"><p>L'édition gratuite diffuse des annonces via Google AdMob. Sur iOS, l'invite ATT apparaît une fois avant toute publicité — la refuser ne limite pas l'application ; les annonces restent non personnalisées. Les récompensées sont facultatives : elles ne se lancent que sur votre action.</p><p>Vous pouvez supprimer les pubs avec Premium — ou sans payer, en échangeant vos points d'activité.</p><ul class="plist"><li><span class="tick"></span><span>L'invite iOS ATT apparaît une fois et peut être refusée sans risque.</span></li><li><span class="tick"></span><span>Les annonces non personnalisées sont la valeur par défaut partout.</span></li><li><span class="tick"></span><span>Nous ne vendons aucune donnée — nous n'en possédons pas.</span></li></ul></div>
+</section>
+<section class="card" id="sec-4">
+  <div class="card-head"><span class="emoji">💳</span><h2>Achats &amp; Premium</h2></div>
+  <div class="card-body"><p>Tous les achats passent intégralement par Google Play ou l'App Store — aucune donnée bancaire ne nous parvient. Les prix s'affichent en devise locale ; l'abonnement se renouvelle jusqu'à résiliation dans le magasin.</p><ul class="plist"><li><span class="tick"></span><span>Trois formules : mensuelle, annuelle remisée, ou achat à vie unique.</span></li><li><span class="tick"></span><span>Le bouton « Restaurer » est toujours disponible et rétablit Premium sur tout appareil.</span></li><li><span class="tick"></span><span>L'essentiel reste gratuit pour toujours : aucune outil d'étude n'est payant.</span></li></ul></div>
+</section>
+<section class="card" id="sec-5">
+  <div class="card-head"><span class="emoji">⭐</span><h2>Points</h2></div>
+  <div class="card-body"><p>Le solde de points gagné par votre activité — tâches finies, séances complétées, défis, séries — est stocké localement dans votre base, sans identité au-delà de cet appareil.</p><p>Supprimer vos données efface aussi vos points — le prix honnête de données qui vous appartiennent.</p></div>
+</section>
+<section class="card" id="sec-6">
+  <div class="card-head"><span class="emoji">💾</span><h2>Sauvegardes &amp; import</h2></div>
+  <div class="card-body"><p>La sauvegarde est facultative et le fichier reste chez vous — aucun envoi cloud depuis l'app, aucun téléversement automatique. Le partage n'a lieu que si vous le décidez.</p><ul class="plist"><li><span class="tick"></span><span>Export JSON complet — restaure toute l'application sur tout appareil.</span></li><li><span class="tick"></span><span>Export CSV de vos séances — pour vos archives ou tableurs.</span></li><li><span class="tick"></span><span>Le fichier contient toutes vos données ; traitez-le comme vos clés.</span></li></ul></div>
+</section>
+<section class="card" id="sec-7">
+  <div class="card-head"><span class="emoji">🎒</span><h2>Enfants &amp; adolescents</h2></div>
+  <div class="card-body"><p>L'application vise lycéens, étudiants et au-delà (13+), sans s'adresser aux enfants plus jeunes. Ne collectant aucune donnée, la même norme stricte s'applique à tous.</p><p>Les achats passent par le compte du magasin, généralement contrôlé par un parent — avec son accord — et figurent sur son relevé.</p></div>
+</section>
+<section class="card" id="sec-8">
+  <div class="card-head"><span class="emoji">⚖️</span><h2>Vos droits</h2></div>
+  <div class="card-body"><p>Puisque vos données vivent sur votre appareil, vos droits sont concrets et immédiats — sans courrier à adresser :</p><ul class="plist"><li><span class="tick"></span><span>Tout supprimer d'un geste depuis le centre de confidentialité, après double confirmation.</span></li><li><span class="tick"></span><span>Exporter une copie complète à tout instant — un fichier à emporter.</span></li><li><span class="tick"></span><span>Aucun verrouillage ni compte retenu ; vous détenez vos clés dès le départ.</span></li><li><span class="tick"></span><span>Effacez votre historique de recherche ou vos statistiques d'interaction avec les notifications d'un simple geste depuis l'écran de recherche et l'onglet Outils intelligents — un contrôle précis qui n'exige jamais de tout supprimer.</span></li></ul></div>
+</section>
+<section class="card" id="sec-9">
+  <div class="card-head"><span class="emoji">🤖</span><h2>Les fonctions IA, en toute honnêteté</h2></div>
+  <div class="card-body"><p>Le Smart Coach intégré est fondé sur des règles et fonctionne entièrement sur ton appareil — il planifie et conseille sans aucun appel réseau. Si tu choisis de connecter ton propre fournisseur d’IA (tout point de terminaison compatible OpenAI, comme un serveur Ollama local), les requêtes partent directement de ton appareil vers ce point. Ta clé d’API reste uniquement dans le stockage sécurisé de ton appareil (Keychain / Keystore) et ne nous est jamais visible — nous n’avons aucun serveur pour la recevoir.</p></div>
+</section>
+<section class="card" id="sec-10">
+  <div class="card-head"><span class="emoji">🌍</span><h2>Droits régionaux (RGPD, CCPA, etc.)</h2></div>
+  <div class="card-body"><p>Comme Smart Study Companion ne collecte rien et fonctionne sur ton appareil, il n’existe aucune donnée personnelle que nous traiterions, partagerions ou vendrions — la meilleure posture possible au regard du RGPD (UE/RU), du CCPA/CPRA (Californie) et des lois similaires. Les achats sont traités exclusivement par Google Play et l’App Store d’Apple selon leurs propres politiques, et la publicité passe par Google AdMob, soumise à la politique de confidentialité de Google. Tu peux exercer chacun de tes droits — accès, suppression, portabilité — instantanément, toi-même, depuis le centre de confidentialité de l’app : exporter une copie complète ou tout effacer d’un geste.</p></div>
+</section>
+<section class="card" id="sec-11">
+  <div class="card-head"><span class="emoji">✉️</span><h2>Modifications &amp; contact</h2></div>
+  <div class="card-body"><p>En cas de mise à jour, la nouvelle date figure en tête de page — aucun changement de sens sans le préciser. Pour toute question : support@smartstudy.app — une adresse informative qui ne reçoit rien de l'application.</p></div>
+</section>
+  <footer>
+    <div class="foot-contact">Dernière mise à jour: 2026-10-15 · support@smartstudy.app</div>
+  </footer>
+</div>
+<div class="pane" id="pane-es" lang="es">
+  <div class="hero">
+    <div class="hero-icon"><?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+</div>
+    <div class="hero-copy">
+      <h1>Política de privacidad</h1>
+      <div class="appname">Smart Study Companion</div>
+      <div class="chips"><span class="chip"><span class="dot"></span>100 % sin conexión</span><span class="chip"><span class="dot"></span>Sin cuentas</span><span class="chip"><span class="dot"></span>Sin rastreo</span></div>
+    </div>
+  </div>
+  <div class="updated">Última actualización: 2026-10-15</div>
+  <section class="card" id="sec-0">
+  <div class="card-head"><span class="emoji">🔒</span><h2>Introducción</h2></div>
+  <div class="card-body"><p>Smart Study Companion se basa en un principio: tu privacidad no es una función de la que presumimos — es el cimiento sobre el que se ha diseñado la app. Esta política explica en lenguaje claro, sin letra pequeña, qué ocurre con tus datos. La respuesta corta: nada sale nunca de tu dispositivo.</p><p>La app funciona primero sin conexión: todas las herramientas — tareas, planes, motor de concentración, flashcards y estadísticas — funcionan completas sin ningún tipo de conexión de red. Las secciones siguientes muestran exactamente dónde viven tus datos y quién puede acceder a ellos.</p></div>
+</section>
+<section class="card" id="sec-1">
+  <div class="card-head"><span class="emoji">📱</span><h2>Los datos que recopilamos</h2></div>
+  <div class="card-body"><p>La respuesta honesta: nada. La app no recopila ningún dato sobre ti. Todo lo que escribes — tareas, asignaturas, sesiones, notas, flashcards, calificaciones, ajustes — se guarda en una única base de datos local en tu propio dispositivo.</p><ul class="plist"><li><span class="tick"></span><span>Sin inicio de sesión, sin cuentas, sin identificadores.</span></li><li><span class="tick"></span><span>Ningún dato se envía jamás a nuestros servidores — no hay servidores en absoluto.</span></li><li><span class="tick"></span><span>El entrenador inteligente se basa por completo en reglas y es local, con cero llamadas de red.</span></li><li><span class="tick"></span><span>No ejecutamos ninguna analítica ni seguimiento propios dentro de la app.</span></li><li><span class="tick"></span><span>Tus lugares guardados y recordatorios geográficos, tu historial de búsqueda y filtros guardados, y tus estadísticas de interacción con las notificaciones — datos locales en tu dispositivo, borrables con un toque desde sus propias pantallas, que nunca abandonan tu dispositivo.</span></li></ul></div>
+</section>
+<section class="card" id="sec-2">
+  <div class="card-head"><span class="emoji">🔧</span><h2>Permisos que usamos</h2></div>
+  <div class="card-body"><p>La app pide pocos permisos, y cada uno tiene una finalidad clara que puedes vincular a una función que ves:</p><ul class="plist"><li><span class="tick"></span><span>Notificaciones: los recordatorios de tareas y sesiones que tú eliges — todos se pueden desactivar.</span></li><li><span class="tick"></span><span>Alarmas exactas: para que un recordatorio caiga en su minuto exacto, ni antes ni después.</span></li><li><span class="tick"></span><span>Audio en segundo plano: los sonidos ambientales siguen sonando con la pantalla bloqueada durante las sesiones de concentración.</span></li><li><span class="tick"></span><span>Ubicación (opcional): solo para los recordatorios de lugar que vinculas tú mismo — tus coordenadas permanecen en tu dispositivo y nunca se envían a ninguna parte; denegar el permiso no afecta a nada más.</span></li><li><span class="tick"></span><span>Micrófono (opcional): solo para la búsqueda por voz — tu voz se convierte en texto al instante, no se graba ni almacena ningún audio ni sale de tu dispositivo, y siempre puedes escribir en su lugar.</span></li><li><span class="tick"></span><span>Acceso al almacenamiento (opcional): solo para importar copias de seguridad y archivos .apkg o CSV cuando tú lo pidas.</span></li></ul></div>
+</section>
+<section class="card" id="sec-3">
+  <div class="card-head"><span class="emoji">📺</span><h2>Publicidad</h2></div>
+  <div class="card-body"><p>La edición gratuita muestra anuncios a través de Google AdMob. En iOS, el aviso de App Tracking Transparency aparece una vez antes de cualquier anuncio — rechazarlo no bloquea la app ni reduce sus funciones, y los anuncios siguen sin personalizar. Los anuncios con recompensa son totalmente opcionales: solo se reproducen cuando tú pulsas reproducir, a cambio de puntos que se añaden a tu saldo.</p><p>Puedes poner fin a los anuncios de forma permanente subiendo a premium — o sin pagar en absoluto, canjeando puntos ganados con tu actividad diaria.</p><ul class="plist"><li><span class="tick"></span><span>El aviso ATT de iOS aparece una vez y es seguro rechazarlo.</span></li><li><span class="tick"></span><span>Los anuncios no personalizados son la opción predeterminada en todas las plataformas.</span></li><li><span class="tick"></span><span>No vendemos tus datos a nadie — no tenemos ninguno que vender.</span></li></ul></div>
+</section>
+<section class="card" id="sec-4">
+  <div class="card-head"><span class="emoji">💳</span><h2>Compras y premium</h2></div>
+  <div class="card-body"><p>Todas las compras y suscripciones se procesan por completo a través de Google Play o App Store — no llega a nosotros ningún dato de tarjeta, y nunca vemos los detalles de pago. Los precios aparecen en tu moneda local según tu tienda, y las suscripciones se renuevan automáticamente hasta que las cancelas en los ajustes de la propia tienda.</p><ul class="plist"><li><span class="tick"></span><span>Tres planes: mensual, anual con descuento o un pago único de por vida.</span></li><li><span class="tick"></span><span>El botón «Restaurar compras» está siempre disponible y devuelve premium en cualquier dispositivo nuevo.</span></li><li><span class="tick"></span><span>Lo esencial es gratis para siempre: tareas, concentración, flashcards y toda herramienta de estudio no están nunca tras un muro de pago.</span></li></ul></div>
+</section>
+<section class="card" id="sec-5">
+  <div class="card-head"><span class="emoji">⭐</span><h2>Puntos</h2></div>
+  <div class="card-body"><p>El saldo de puntos que ganas con tu actividad — tareas terminadas, sesiones de concentración completadas, retos diarios, rachas de compromiso — se guarda localmente dentro de tu base de datos como todo lo demás, sin vincularse a ninguna identidad fuera de este dispositivo.</p><p>Borrar tus datos elimina también el saldo de puntos — el precio honesto de que sean tus datos, no los nuestros.</p></div>
+</section>
+<section class="card" id="sec-6">
+  <div class="card-head"><span class="emoji">💾</span><h2>Copias de seguridad e importación</h2></div>
+  <div class="card-body"><p>La copia de seguridad es totalmente opcional y el archivo resultante se queda en tu dispositivo o donde tú lo guardes — ninguna subida a la nube desde dentro de la app, ninguna subida automática en ningún momento. Compartir el archivo solo ocurre cuando tú decides compartirlo.</p><ul class="plist"><li><span class="tick"></span><span>Una exportación JSON completa de todos tus datos — restaura la app entera en cualquier dispositivo.</span></li><li><span class="tick"></span><span>Una exportación CSV de tus sesiones de estudio — para tu archivo u hojas de cálculo.</span></li><li><span class="tick"></span><span>El archivo de copia contiene todos tus datos completos; trátalo como las llaves de tu casa.</span></li></ul></div>
+</section>
+<section class="card" id="sec-7">
+  <div class="card-head"><span class="emoji">🎒</span><h2>Niños y adolescentes</h2></div>
+  <div class="card-body"><p>La app está diseñada para estudiantes de secundaria, universidad y de más edad (13+), y no se dirige a niños por debajo de esa edad. Como no recopilamos datos de nadie, la misma norma estricta se aplica a todos los usuarios sin excepción.</p><p>Las compras de premium se realizan a través de la cuenta de la tienda que normalmente controla un padre o tutor — con su consentimiento — y aparecen en el extracto de la tienda, nunca en el nuestro.</p></div>
+</section>
+<section class="card" id="sec-8">
+  <div class="card-head"><span class="emoji">⚖️</span><h2>Tus derechos</h2></div>
+  <div class="card-body"><p>Como tus datos viven en tu dispositivo, tus derechos son tangibles e inmediatos — no hace falta enviar un correo a nadie para ejercerlos:</p><ul class="plist"><li><span class="tick"></span><span>Borra todo con una pulsación desde el centro de privacidad, tras una doble confirmación que protege contra errores.</span></li><li><span class="tick"></span><span>Exporta una copia completa de tus datos en cualquier momento — un archivo que puedes llevar a donde quieras.</span></li><li><span class="tick"></span><span>No hay atadura ni cuenta que retengamos; tú ya eres dueño de tus llaves.</span></li><li><span class="tick"></span><span>Borra tu historial de búsqueda o tus estadísticas de interacción con las notificaciones con un toque desde la pantalla de búsqueda y la pestaña Herramientas inteligentes — control granular que nunca exige borrarlo todo.</span></li></ul></div>
+</section>
+<section class="card" id="sec-9">
+  <div class="card-head"><span class="emoji">🤖</span><h2>Funciones de IA, con honestidad</h2></div>
+  <div class="card-body"><p>El Smart Coach integrado se basa en reglas y funciona por completo en tu dispositivo: planifica y aconseja sin ninguna llamada de red. Si decides conectar tu propio proveedor de IA (cualquier endpoint compatible con OpenAI, como un servidor Ollama local), las peticiones van directamente de tu dispositivo a ese endpoint. Tu clave de API se guarda solo en el almacenamiento seguro de tu dispositivo (Keychain / Keystore) y nunca llega a nosotros: no tenemos servidores que la reciban.</p></div>
+</section>
+<section class="card" id="sec-10">
+  <div class="card-head"><span class="emoji">🌍</span><h2>Derechos regionales (RGPD, CCPA y más)</h2></div>
+  <div class="card-body"><p>Como Smart Study Companion no recopila nada y funciona en tu dispositivo, no existe ningún dato personal que procesemos, compartamos o vendamos — la mejor postura de privacidad bajo el RGPD (UE/Reino Unido), la CCPA/CPRA (California) y leyes similares. Las compras las procesan únicamente Google Play y el Apple App Store conforme a sus propias políticas, y la publicidad funciona mediante Google AdMob, sujeta a la política de privacidad de Google. Puedes ejercer todos tus derechos — acceso, eliminación, portabilidad — al instante, tú mismo, desde el centro de privacidad de la app: exporta una copia completa o bórralo todo de una sola vez.</p></div>
+</section>
+<section class="card" id="sec-11">
+  <div class="card-head"><span class="emoji">✉️</span><h2>Cambios y contacto</h2></div>
+  <div class="card-body"><p>Si alguna vez actualizamos esta política, la nueva fecha aparecerá en lo alto de la página — y ningún cambio de significado se produce sin que se explique. Para preguntas de privacidad puedes escribir a: support@smartstudy.app — una dirección informativa que no recibe ningún dato de la app, porque la app no envía nada en primer lugar.</p></div>
+</section>
+  <footer>
+    <div class="foot-contact">Última actualización: 2026-10-15 · support@smartstudy.app</div>
+  </footer>
+</div>
+<div class="pane" id="pane-de" lang="de">
+  <div class="hero">
+    <div class="hero-icon"><?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+</div>
+    <div class="hero-copy">
+      <h1>Datenschutzerklärung</h1>
+      <div class="appname">Smart Study Companion</div>
+      <div class="chips"><span class="chip"><span class="dot"></span>100 % offline</span><span class="chip"><span class="dot"></span>Ohne Konto</span><span class="chip"><span class="dot"></span>Ohne Tracking</span></div>
+    </div>
+  </div>
+  <div class="updated">Letzte Aktualisierung: 2026-10-15</div>
+  <section class="card" id="sec-0">
+  <div class="card-head"><span class="emoji">🔒</span><h2>Einleitung</h2></div>
+  <div class="card-body"><p>Smart Study Companion beruht auf einem Prinzip: deine Privatsphäre ist kein Feature, das wir anpreisen — sie ist das Fundament, auf dem die App entwickelt wurde. Diese Richtlinie erklärt in klarem Deutsch, ohne Kleingedrucktes, was mit deinen Daten passiert. Die kurze Antwort: nichts verlässt jemals dein Gerät.</p><p>Die App ist offline-first: jedes Werkzeug — Aufgaben, Pläne, die Fokus-Engine, Karteikarten, Statistiken — läuft vollständig ohne jede Netzwerkverbindung. Die folgenden Abschnitte zeigen genau, wo deine Daten leben und wer sie erreichen kann.</p></div>
+</section>
+<section class="card" id="sec-1">
+  <div class="card-head"><span class="emoji">📱</span><h2>Die Daten, die wir erheben</h2></div>
+  <div class="card-body"><p>Die ehrliche Antwort: nichts. Die App sammelt keine Daten über dich. Alles, was du schreibst — Aufgaben, Fächer, Sitzungen, Notizen, Karteikarten, Noten, Einstellungen — wird in einer einzigen lokalen Datenbank auf deinem eigenen Gerät gespeichert.</p><ul class="plist"><li><span class="tick"></span><span>Kein Login, keine Konten, keine Kennungen.</span></li><li><span class="tick"></span><span>Es werden niemals Daten an unsere Server gesendet — es gibt überhaupt keine Server.</span></li><li><span class="tick"></span><span>Der Smart-Coach ist vollständig regelbasiert und lokal, ohne jede Netzwerkanfrage.</span></li><li><span class="tick"></span><span>Wir betreiben innerhalb der App keine eigene Analyse oder kein eigenes Tracking.</span></li><li><span class="tick"></span><span>Deine gespeicherten Orte und Ortserinnerungen, deine Suchhistorie und gespeicherten Filter sowie deine Benachrichtigungs-Interaktionsstatistiken — alles lokale Daten auf deinem Gerät, mit einem Tipp aus ihren eigenen Bildschirmen löschbar und niemals außerhalb deines Geräts.</span></li></ul></div>
+</section>
+<section class="card" id="sec-2">
+  <div class="card-head"><span class="emoji">🔧</span><h2>Berechtigungen, die wir nutzen</h2></div>
+  <div class="card-body"><p>Die App fragt wenige Berechtigungen ab, und jede hat einen klaren Zweck, den du einer sichtbaren Funktion zuordnen kannst:</p><ul class="plist"><li><span class="tick"></span><span>Benachrichtigungen: die Aufgaben- und Sitzungs-Erinnerungen, die du selbst wählst — alle lassen sich deaktivieren.</span></li><li><span class="tick"></span><span>Exakte Wecker: damit eine Erinnerung auf die Minute genau ankommt, weder früher noch später.</span></li><li><span class="tick"></span><span>Hintergrund-Audio: Umgebungsgeräusche laufen mit gesperrtem Bildschirm während der Fokussitzungen weiter.</span></li><li><span class="tick"></span><span>Standort (optional): nur für die Orts-Erinnerungen, die du selbst verknüpfst — deine Koordinaten bleiben auf deinem Gerät und werden nie versandt; das Verweigern der Berechtigung beeinträchtigt nichts anderes.</span></li><li><span class="tick"></span><span>Mikrofon (optional): nur für die Sprachsuche — deine Sprache wird sofort in Text umgewandelt, kein Ton wird aufgezeichnet, gespeichert oder verlässt dein Gerät, und du kannst stattdessen immer tippen.</span></li><li><span class="tick"></span><span>Speicherzugriff (optional): nur um Backups und .apkg- oder CSV-Dateien zu importieren, wenn du es verlangst.</span></li></ul></div>
+</section>
+<section class="card" id="sec-3">
+  <div class="card-head"><span class="emoji">📺</span><h2>Werbung</h2></div>
+  <div class="card-body"><p>Die Gratis-Edition schaltet Werbung über Google AdMob. Unter iOS erscheint die App-Tracking-Transparenz-Abfrage einmal vor jeder Werbung — sie abzulehnen blockiert die App nicht und schränkt keine Funktionen ein, und die Werbung bleibt nicht-personalisiert. Rewarded-Ads sind vollkommen optional: sie laufen nur, wenn du selbst auf Play drückst, im Tausch gegen Punkte auf deinem Guthaben.</p><p>Du kannst Werbung dauerhaft beenden, indem du auf Premium upgradest — oder ganz ohne zu zahlen, indem du Punkte aus deiner täglichen Aktivität einlöpst.</p><ul class="plist"><li><span class="tick"></span><span>Die ATT-Abfrage unter iOS erscheint einmal und lässt sich gefahrlos ablehnen.</span></li><li><span class="tick"></span><span>Nicht-personalisierte Werbung ist auf jeder Plattform die Voreinstellung.</span></li><li><span class="tick"></span><span>Wir verkaufen keine Daten an niemanden — wir haben gar keine zu verkaufen.</span></li></ul></div>
+</section>
+<section class="card" id="sec-4">
+  <div class="card-head"><span class="emoji">💳</span><h2>Käufe &amp; Premium</h2></div>
+  <div class="card-body"><p>Alle Käufe und Abonnements werden komplett über Google Play oder den App Store abgewickelt — keine Kartendaten erreichen uns, und wir sehen niemals Zahlungsdetails. Preise erscheinen in deiner Landeswährung gemäß deinem Store, und Abos verlängern sich automatisch, bis du sie in den Einstellungen des Stores selbst kündigst.</p><ul class="plist"><li><span class="tick"></span><span>Drei Pläne: monatlich, vergünstigt jährlich oder ein einmaliger Lebenszeit-Kauf.</span></li><li><span class="tick"></span><span>Der Button „Käufe wiederherstellen“ ist jederzeit verfügbar und bringt Premium auf jedem neuen Gerät zurück.</span></li><li><span class="tick"></span><span>Das Wesentliche ist für immer gratis: Aufgaben, Fokus, Karteikarten und jedes Studienwerkzeug liegen nie hinter einer Paywall.</span></li></ul></div>
+</section>
+<section class="card" id="sec-5">
+  <div class="card-head"><span class="emoji">⭐</span><h2>Punkte</h2></div>
+  <div class="card-body"><p>Das Punkt-Guthaben, das du aus deiner Aktivität verdienst — erledigte Aufgaben, abgeschlossene Fokussitzungen, tägliche Herausforderungen, Einsatz-Serien — wird lokal in deiner Datenbank wie alles andere gespeichert, an keine Identität jenseits dieses Geräts geknüpft.</p><p>Deine Daten zu löschen, löscht auch das Punkt-Guthaben — der ehrliche Preis dafür, dass es deine Daten sind, nicht unsere.</p></div>
+</section>
+<section class="card" id="sec-6">
+  <div class="card-head"><span class="emoji">💾</span><h2>Backups &amp; Import</h2></div>
+  <div class="card-body"><p>Das Backup ist komplett optional, und die erzeugte Datei bleibt auf deinem Gerät oder wo immer du sie aufbewahrst — kein Cloud-Upload aus der App heraus, kein automatischer Upload jemals. Teilen passiert nur, wenn du selbst teilst.</p><ul class="plist"><li><span class="tick"></span><span>Ein vollständiger JSON-Export all deiner Daten — stellt die ganze App auf jedem Gerät wieder her.</span></li><li><span class="tick"></span><span>Ein CSV-Export deiner Studiensitzungen — für dein Archiv oder deine Tabellen.</span></li><li><span class="tick"></span><span>Die Backup-Datei enthält deine Daten vollständig; behandle sie wie deine Hausschlüssel.</span></li></ul></div>
+</section>
+<section class="card" id="sec-7">
+  <div class="card-head"><span class="emoji">🎒</span><h2>Kinder &amp; Jugendliche</h2></div>
+  <div class="card-body"><p>Die App richtet sich an ältere Schüler, Studierende und Ältere (13+), nicht an jüngere Kinder. Da wir von niemandem Daten erheben, gilt derselbe strenge Maßstab für jeden Nutzer ausnahmslos.</p><p>Premium-Käufe laufen über das Store-Konto, das normalerweise ein Elternteil oder Erziehungsberechtigter kontrolliert — mit dessen Einverständnis — und erscheinen auf der Abrechnung des Stores, nie auf unserer.</p></div>
+</section>
+<section class="card" id="sec-8">
+  <div class="card-head"><span class="emoji">⚖️</span><h2>Deine Rechte</h2></div>
+  <div class="card-body"><p>Da deine Daten auf deinem Gerät leben, sind deine Rechte greifbar und unmittelbar — niemand braucht eine E-Mail, um sie auszuüben:</p><ul class="plist"><li><span class="tick"></span><span>Lösche alles mit einem Tipp aus dem Datenschutz-Center, hinter einer doppelten Bestätigung, die vor Irrtümern schützt.</span></li><li><span class="tick"></span><span>Exportiere jederzeit eine vollständige Kopie deiner Daten — eine Datei, die du überall hinnehmen kannst.</span></li><li><span class="tick"></span><span>Es gibt keinen Lock-in und kein Konto, das wir besitzen; du besitzt deine Schlüssel von vornherein.</span></li><li><span class="tick"></span><span>Lösche deine Suchhistorie oder deine Benachrichtigungs-Interaktionsstatistiken mit einem Tipp aus dem Suchbildschirm und dem Tab Smarte Tools — granulare Kontrolle, ohne jemals alles löschen zu müssen.</span></li></ul></div>
+</section>
+<section class="card" id="sec-9">
+  <div class="card-head"><span class="emoji">🤖</span><h2>KI-Funktionen, ehrlich gesagt</h2></div>
+  <div class="card-body"><p>Der eingebaute Smart Coach ist regelbasiert und läuft vollständig auf deinem Gerät — er plant und berät ohne jeden Netzwerkaufruf. Wenn du deinen eigenen KI-Anbieter verbindest (jeder OpenAI-kompatible Endpunkt, etwa ein lokaler Ollama-Server), gehen die Anfragen direkt von deinem Gerät an diesen Endpunkt. Dein API-Schlüssel liegt ausschließlich im sicheren Speicher deines Geräts (Keychain / Keystore) und ist für uns nie sichtbar — wir haben keine Server, die ihn empfangen könnten.</p></div>
+</section>
+<section class="card" id="sec-10">
+  <div class="card-head"><span class="emoji">🌍</span><h2>Regionale Rechte (DSGVO, CCPA und mehr)</h2></div>
+  <div class="card-body"><p>Da Smart Study Companion nichts sammelt und auf deinem Gerät läuft, gibt es keine personenbezogenen Daten, die wir verarbeiten, weitergeben oder verkaufen könnten — die stärkste Datenschutzhaltung nach DSGVO (EU/UK), CCPA/CPRA (Kalifornien) und vergleichbaren Gesetzen. Käufe werden ausschließlich von Google Play und dem Apple App Store gemäß deren eigenen Richtlinien abgewickelt, Werbung läuft über Google AdMob und unterliegt Googles Datenschutzerklärung. Du kannst jedes Recht — Auskunft, Löschung, Datenübertragbarkeit — sofort und selbst im Datenschutzcenter der App ausüben: exportiere eine vollständige Kopie oder lösche alles mit einem Tipp.</p></div>
+</section>
+<section class="card" id="sec-11">
+  <div class="card-head"><span class="emoji">✉️</span><h2>Änderungen &amp; Kontakt</h2></div>
+  <div class="card-body"><p>Falls wir diese Richtlinie jemals aktualisieren, erscheint das neue Datum oben auf der Seite — und keine Bedeutung ändert sich, ohne ausdrücklich erklärt zu werden. Bei Datenschutzfragen kannst du schreiben an: support@smartstudy.app — eine informative Adresse, die keine Daten aus der App empfängt, weil die App von vornherein nichts sendet.</p></div>
+</section>
+  <footer>
+    <div class="foot-contact">Letzte Aktualisierung: 2026-10-15 · support@smartstudy.app</div>
+  </footer>
+</div>
+<div class="pane" id="pane-tr" lang="tr">
+  <div class="hero">
+    <div class="hero-icon"><?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+</div>
+    <div class="hero-copy">
+      <h1>Gizlilik Politikası</h1>
+      <div class="appname">Smart Study Companion</div>
+      <div class="chips"><span class="chip"><span class="dot"></span>%100 çevrimdışı</span><span class="chip"><span class="dot"></span>Hesapsız</span><span class="chip"><span class="dot"></span>Takipsiz</span></div>
+    </div>
+  </div>
+  <div class="updated">Son güncelleme: 2026-10-15</div>
+  <section class="card" id="sec-0">
+  <div class="card-head"><span class="emoji">🔒</span><h2>Giriş</h2></div>
+  <div class="card-body"><p>Smart Study Companion tek bir ilkeye dayanır: gizliliğin övündüğümüz bir özellik değil, uygulamanın tasarlandığı temeldir. Bu poliçe, hiçbir küçük noktası olmadan, sade bir dille verilerine ne olduğunu açıklar. Kısa yanıt: hiçbir şey cihazından çıkmaz.</p><p>Uygulama çevrimdışı önceliklidir: her araç — görevler, planlar, odaklanma motoru, bilgi kartları, istatistikler — herhangi bir ağ bağlantısı olmadan tam çalışır. Aşağıdaki bölümler verilerinin tam olarak nerede yaşadığını ve kimin erişebileceğini gösterir.</p></div>
+</section>
+<section class="card" id="sec-1">
+  <div class="card-head"><span class="emoji">📱</span><h2>Topladığımız veriler</h2></div>
+  <div class="card-body"><p>Dürüst yanıt: hiçbir şey. Uygulama senin hakkında hiçbir veri toplamaz. Yazdığın her şey — görevler, dersler, oturumlar, notlar, bilgi kartları, notlar, ayarlar — kendi cihazında tek bir yerel veritabanında saklanır.</p><ul class="plist"><li><span class="tick"></span><span>Oturum açma yok, hesap yok, tanımlayıcı yok.</span></li><li><span class="tick"></span><span>Sunucularımıza hiçbir veri gönderilmez — zaten sunucu yoktur.</span></li><li><span class="tick"></span><span>Akıllı koç tamamen kural tabanlı ve yereldir; sıfır ağ çağrısı yapar.</span></li><li><span class="tick"></span><span>Uygulama içinde kendi analitik ya da izlememizi çalıştırmayız.</span></li><li><span class="tick"></span><span>Kayıtlı yerleriniz ve konum hatırlatıcılarınız, arama geçmişiniz ve kayıtlı filtreleriniz ile bildirim etkileşim istatistikleriniz — hepsi cihazınızdaki yerel veriler, kendi ekranlarından tek dokunuşla silinebilir ve cihazınızdan asla ayrılmaz.</span></li></ul></div>
+</section>
+<section class="card" id="sec-2">
+  <div class="card-head"><span class="emoji">🔧</span><h2>Kullandığımız izinler</h2></div>
+  <div class="card-body"><p>Uygulama az izin ister; her birinin gördüğün bir özelliğe bağlayabileceğin açık bir amacı vardır:</p><ul class="plist"><li><span class="tick"></span><span>Bildirimler: kendinin seçtiğin görev ve oturum hatırlatmaları — hepsi devre dışı bırakılabilir.</span></li><li><span class="tick"></span><span>Tam alarmlar: bir hatırlatma tam dakikasında düşer; ne önce ne sonra.</span></li><li><span class="tick"></span><span>Arka plan sesi: odaklanma oturumlarında ekran kilitliyken ortam sesleri çalmaya devam eder.</span></li><li><span class="tick"></span><span>Konum (isteğe bağlı): yalnızca kendinizin bağladığınız yer hatırlatıcıları için — koordinatlarınız cihazınızda kalır ve hiçbir yere gönderilmez; izni reddetmek başka hiçbir şeyi etkilemez.</span></li><li><span class="tick"></span><span>Mikrofon (isteğe bağlı): yalnızca sesli arama için — konuşmanız anında metne çevrilir, hiçbir ses kaydedilmez, saklanmaz veya cihazınızı terk etmez; daima yazarak da arayabilirsiniz.</span></li><li><span class="tick"></span><span>Depolama erişimi (isteğe bağlı): yalnızca istediğinde yedekleri ve .apkg ya da CSV dosyalarını içe aktarmak için.</span></li></ul></div>
+</section>
+<section class="card" id="sec-3">
+  <div class="card-head"><span class="emoji">📺</span><h2>Reklamlar</h2></div>
+  <div class="card-body"><p>Ücretsiz sürüm reklamları Google AdMob üzerinden sunar. iOS'ta herhangi bir reklamdan önce App Tracking Transparency izni bir kez görünür — reddetmek uygulamayı engellemez ya da özelliklerini azaltmaz; reklamlar kişiselleştirilmemiş olarak kalır. Ödüllü reklamlar tamamen isteğe bağlıdır: yalnızca sen oynat'a bastığında oynar ve karşılığında bakiyene puan eklenir.</p><p>Reklamları Premium'a yükselterek kalıcı olarak bitirebilirsin — ya da hiç ödemeden, günlük etkinden topladığın puanları kullanarak.</p><ul class="plist"><li><span class="tick"></span><span>iOS ATT izni bir kez görünür ve güvenle reddedilebilir.</span></li><li><span class="tick"></span><span>Kişiselleştirilmemiş reklamlar her platformda varsayılandır.</span></li><li><span class="tick"></span><span>Hiçbir veriyi kimseye satmayız — satacak bir verimiz yok.</span></li></ul></div>
+</section>
+<section class="card" id="sec-4">
+  <div class="card-head"><span class="emoji">💳</span><h2>Satın almalar ve Premium</h2></div>
+  <div class="card-body"><p>Tüm satın almalar ve abonelikler tamamen Google Play ya da App Store tarafından işlenir — hiçbir kart verisi bize ulaşmaz, ödeme ayrıntılarını hiç görmeyiz. Fiyatlar mağazana göre yerel para biriminle görünür ve abonelikler mağazanın kendi ayarlarında iptal edene dek kendiliğinden yenilenir.</p><ul class="plist"><li><span class="tick"></span><span>Üç plan: aylık, indirimli yıllık ya da tek seferlik ömür boyu satın alma.</span></li><li><span class="tick"></span><span>«Satın Almaları Geri Yükle» düğmesi her zaman kullanılabilirdir ve Premium'u herhangi yeni cihazda geri getirir.</span></li><li><span class="tick"></span><span>Temel özellikler sonsuza dek ücretsizdir: görevler, odaklanma, bilgi kartları ve her çalışma aracı asla ödeme duvarı ardında değildir.</span></li></ul></div>
+</section>
+<section class="card" id="sec-5">
+  <div class="card-head"><span class="emoji">⭐</span><h2>Puanlar</h2></div>
+  <div class="card-body"><p>Etkinden kazandığın puan bakiyen — bitirilen görevler, tamamlanan odaklanma oturumları, günlük meydan okumalar, bağlılık serileri — her şey gibi yerel olarak veritabanın içinde saklanır; bu cihaz ötesinde hiçbir kimlikle bağlanmaz.</p><p>Verilerini silmek puan bakiyesini de siler — verilerin senin olmasının, bizim değil, dürüst bedelidir.</p></div>
+</section>
+<section class="card" id="sec-6">
+  <div class="card-head"><span class="emoji">💾</span><h2>Yedekler ve içe aktarma</h2></div>
+  <div class="card-body"><p>Yedek tamamen isteğe bağlıdır ve sonuç dosyası cihazında ya da tuttuğun herhangi yerde kalır — uygulamadan içten buluta yükleme yok, hiçbir zaman kendiliğinden yükleme yok. Dosyayı paylaşmak yalnızca paylaşmayı seçtiğinde olur.</p><ul class="plist"><li><span class="tick"></span><span>Tüm verilerinin tam bir JSON dışa aktarımı — tüm uygulamayı herhangi cihazda geri yükler.</span></li><li><span class="tick"></span><span>Çalışma oturumlarının bir CSV dışa aktarımı — arşivin ya da tabloların için.</span></li><li><span class="tick"></span><span>Yedek dosyası verilerini tam olarak içerir; ev anahtarın gibi muamele et.</span></li></ul></div>
+</section>
+<section class="card" id="sec-7">
+  <div class="card-head"><span class="emoji">🎒</span><h2>Çocuklar ve gençler</h2></div>
+  <div class="card-body"><p>Uygulama lise, üniversite ve üzeri öğrenciler (13+) için tasarlanmıştır; bu yaşın altındaki çocukları hedeflemez. Hiç kimseden veri toplamadığımızdan, aynı sıkı standart hiçbir istisnasız her kullanıcı için geçerlidir.</p><p>Premium satın almaları, çoğunlukla bir ebeveyn ya da vasinin denetlediği mağaza hesabından — onların izniyle — yürür ve mağazanın hesap dökümünde görünür, bizimkinde asla.</p></div>
+</section>
+<section class="card" id="sec-8">
+  <div class="card-head"><span class="emoji">⚖️</span><h2>Hakların</h2></div>
+  <div class="card-body"><p>Verilerin cihazında yaşadığı için hakların elle tutulur ve anlıktır — onları uygulamak için kimse e-postaya muhtaç değildir:</p><ul class="plist"><li><span class="tick"></span><span>Gizlilik merkezinden tek basışta her şeyi sil; çift onay ardında, yanlışlığa kalkan olur.</span></li><li><span class="tick"></span><span>Verilerinin tam bir kopyasını her an dışa aktar — her yere götürebileceğin tek dosya.</span></li><li><span class="tick"></span><span>Hiçbir kilit yok, tuttuğumuz hesap yok; zaten anahtarların sana ait.</span></li><li><span class="tick"></span><span>Arama geçmişinizi veya bildirim etkileşim istatistiklerinizi arama ekranından ve Akıllı araçlar sekmesinden tek dokunuşla silin — her şeyi silmeyi gerektirmeyen ince ayarlı kontrol.</span></li></ul></div>
+</section>
+<section class="card" id="sec-9">
+  <div class="card-head"><span class="emoji">🤖</span><h2>Yapay zekâ özellikleri, dürüstçe</h2></div>
+  <div class="card-body"><p>Yerleşik Akıllı Koç kural tabanlıdır ve tamamen cihazında çalışır — hiçbir ağ çağrısı yapmadan planlar ve önerir. Kendi yapay zekâ sağlayıcını bağlarsan (yerel bir Ollama sunucusu gibi OpenAI uyumlu herhangi bir uç nokta), istekler doğrudan cihazından o uç noktaya gider. API anahtarın yalnızca cihazının güvenli deposunda (Keychain / Keystore) saklanır ve bizim tarafımızdan asla görülemez — onu alacak sunucumuz zaten yok.</p></div>
+</section>
+<section class="card" id="sec-10">
+  <div class="card-head"><span class="emoji">🌍</span><h2>Bölgesel haklar (GDPR, CCPA ve diğerleri)</h2></div>
+  <div class="card-body"><p>Smart Study Companion hiçbir şey toplamadığı ve cihazında çalıştığı için işleyeceğimiz, paylaşacağımız ya da satacağımız kişisel veri yoktur — GDPR (AB/İngiltere), CCPA/CPRA (Kaliforniya) ve benzeri yasalar altında mümkün olan en güçlü gizlilik duruşu. Satın almalar yalnızca Google Play ve Apple App Store tarafından kendi politikaları uyarınca işlenir; reklamlar Google’ın gizlilik politikasına tabi olarak Google AdMob üzerinden sunulur. Her hakkını — erişim, silme, taşınabilirlik — uygulamadaki Gizlilik Merkezi’nden anında ve bizzat kullanabilirsin: eksiksiz bir kopya dışa aktar ya da her şeyi tek dokunuşla sil.</p></div>
+</section>
+<section class="card" id="sec-11">
+  <div class="card-head"><span class="emoji">✉️</span><h2>Değişiklikler ve iletişim</h2></div>
+  <div class="card-body"><p>Bu poliçeyi her güncellersek yeni tarih sayfanın üstünde görünür — hiçbir anlam açıklanmadan değişmez. Gizlilik soruların için yazabileceğin adres: support@smartstudy.app — uygulamadan hiçbir veri almayan bilgilendirici bir adres; çünkü uygulama zaten hiçbir şey göndermez.</p></div>
+</section>
+  <footer>
+    <div class="foot-contact">Son güncelleme: 2026-10-15 · support@smartstudy.app</div>
+  </footer>
+</div>
+<div class="pane" id="pane-id" lang="id">
+  <div class="hero">
+    <div class="hero-icon"><?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+</div>
+    <div class="hero-copy">
+      <h1>Kebijakan Privasi</h1>
+      <div class="appname">Smart Study Companion</div>
+      <div class="chips"><span class="chip"><span class="dot"></span>100% offline</span><span class="chip"><span class="dot"></span>Tanpa akun</span><span class="chip"><span class="dot"></span>Tanpa pelacakan</span></div>
+    </div>
+  </div>
+  <div class="updated">Terakhir diperbarui: 2026-10-15</div>
+  <section class="card" id="sec-0">
+  <div class="card-head"><span class="emoji">🔒</span><h2>Pengantar</h2></div>
+  <div class="card-body"><p>Smart Study Companion dibangun di atas satu prinsip: privasimu bukan fitur yang kami banggakan — itu adalah fondasi tempat aplikasi dirancang. Kebijakan ini menjelaskan dalam bahasa lugas, tanpa catatan kecil, apa yang terjadi pada datamu. Jawaban singkat: tidak ada yang pernah meninggalkan perangkatmu.</p><p>Aplikasi ini luring-pertama: setiap alat — tugas, rencana, mesin fokus, kartu pintar, statistik — bekerja sepenuhnya tanpa koneksi jaringan. Bagian berikut menunjukkan persis di mana datamu hidup dan siapa yang dapat menjangkaunya.</p></div>
+</section>
+<section class="card" id="sec-1">
+  <div class="card-head"><span class="emoji">📱</span><h2>Data yang kami kumpulkan</h2></div>
+  <div class="card-body"><p>Jawaban jujur: tidak ada. Aplikasi tidak mengumpulkan data apa pun tentangmu. Semua yang kamu tulis — tugas, mapel, sesi, catatan, kartu pintar, nilai, pengaturan — disimpan dalam satu basis data lokal di perangkatmu sendiri.</p><ul class="plist"><li><span class="tick"></span><span>Tanpa masuk, tanpa akun, tanpa pengenal.</span></li><li><span class="tick"></span><span>Tak ada data yang pernah dikirim ke server kami — tak ada server sama sekali.</span></li><li><span class="tick"></span><span>Pelatih cerdas sepenuhnya berbasis aturan dan lokal, dengan nol panggilan jaringan.</span></li><li><span class="tick"></span><span>Kami tidak menjalankan analitik atau pelacakan kami sendiri di dalam aplikasi.</span></li><li><span class="tick"></span><span>Tempat tersimpan dan pengingat lokasimu, riwayat pencarian serta filter tersimpanmu, dan statistik interaksi notifikasimu — semuanya data lokal di perangkatmu, dapat dihapus dengan satu ketukan dari layarnya masing-masing, dan tidak pernah meninggalkan perangkatmu.</span></li></ul></div>
+</section>
+<section class="card" id="sec-2">
+  <div class="card-head"><span class="emoji">🔧</span><h2>Izin yang kami gunakan</h2></div>
+  <div class="card-body"><p>Aplikasi meminta sedikit izin, dan masing-masing punya tujuan jelas yang bisa kamu kaitkan ke fitur yang kamu lihat:</p><ul class="plist"><li><span class="tick"></span><span>Notifikasi: pengingat tugas dan sesi yang kamu pilih sendiri — semua dapat dinonaktifkan.</span></li><li><span class="tick"></span><span>Alarm tepat: agar pengingat tiba di menitnya yang persis, tidak lebih awal atau lebih lambat.</span></li><li><span class="tick"></span><span>Audio latar belakang: suara ambient terus diputar dengan layar terkunci selama sesi fokus.</span></li><li><span class="tick"></span><span>Lokasi (opsional): hanya untuk pengingat tempat yang kamu tautkan sendiri — koordinatmu tetap di perangkatmu dan tidak pernah dikirim ke mana pun; menolak izin tidak memengaruhi hal lain.</span></li><li><span class="tick"></span><span>Mikrofon (opsional): hanya untuk pencarian suara — ucapanmu diubah menjadi teks seketika, tidak ada audio yang direkam, disimpan, atau meninggalkan perangkatmu, dan kamu selalu bisa mengetik saja.</span></li><li><span class="tick"></span><span>Akses penyimpanan (opsional): hanya untuk mengimpor cadangan dan berkas .apkg atau CSV saat kamu memintanya.</span></li></ul></div>
+</section>
+<section class="card" id="sec-3">
+  <div class="card-head"><span class="emoji">📺</span><h2>Periklanan</h2></div>
+  <div class="card-body"><p>Edisi gratis menayangkan iklan melalui Google AdMob. Di iOS, permintaan App Tracking Transparency muncul sekali sebelum iklan apa pun — menolaknya tidak memblokir aplikasi atau mengurangi fiturnya, dan iklan tetap non-terpersonalisasi. Iklan berbalasan sepenuhnya opsional: hanya diputar saat kamu menekan putar sendiri, sebagai ganti poin yang ditambahkan ke saldomu.</p><p>Kamu dapat mengakhiri iklan secara permanen dengan naik ke premium — atau tanpa membayar sama sekali, dengan menukar poin yang diperoleh dari aktivitas harianmu.</p><ul class="plist"><li><span class="tick"></span><span>Permintaan ATT iOS muncul sekali dan aman untuk ditolak.</span></li><li><span class="tick"></span><span>Iklan non-terpersonalisasi adalah bawaan di setiap platform.</span></li><li><span class="tick"></span><span>Kami tidak menjual data ke siapa pun — kami tidak punya untuk dijual.</span></li></ul></div>
+</section>
+<section class="card" id="sec-4">
+  <div class="card-head"><span class="emoji">💳</span><h2>Pembelian &amp; premium</h2></div>
+  <div class="card-body"><p>Semua pembelian dan langganan diproses sepenuhnya oleh Google Play atau App Store — tak ada data kartu yang pernah sampai ke kami, dan kami tak pernah melihat rincian pembayaran. Harga tampil dalam mata uang lokalmu sesuai tokomu, dan langganan diperbarui otomatis sampai kamu membatalkannya di pengaturan tokonya sendiri.</p><ul class="plist"><li><span class="tick"></span><span>Tiga paket: bulanan, tahunan diskon, atau pembelian seumur hidup sekali bayar.</span></li><li><span class="tick"></span><span>Tombol Pulihkan Pembelian selalu tersedia dan mengembalikan premium di perangkat baru apa pun.</span></li><li><span class="tick"></span><span>Hal esensial gratis selamanya: tugas, fokus, kartu pintar, dan setiap alat belajar tak pernah di balik paywall.</span></li></ul></div>
+</section>
+<section class="card" id="sec-5">
+  <div class="card-head"><span class="emoji">⭐</span><h2>Poin</h2></div>
+  <div class="card-body"><p>Saldo poin yang kamu peroleh dari aktivitasmu — tugas selesai, sesi fokus rampung, tantangan harian, rentetan komitmen — disimpan secara lokal di dalam basis datamu seperti hal lainnya, tak terkait ke identitas apa pun di luar perangkat ini.</p><p>Menghapus datamu menghapus juga saldo poin — harga jujur dari fakta itu adalah datamu, bukan milik kami.</p></div>
+</section>
+<section class="card" id="sec-6">
+  <div class="card-head"><span class="emoji">💾</span><h2>Cadangan &amp; impor</h2></div>
+  <div class="card-body"><p>Cadangan sepenuhnya opsional dan berkas hasilnya tetap di perangkatmu atau di mana pun kamu menyimpannya — tak ada unggah cloud dari dalam aplikasi, tak ada unggah otomatis kapan pun. Berbagi berkas hanya terjadi saat kamu memilih untuk membagikannya.</p><ul class="plist"><li><span class="tick"></span><span>Ekspor JSON lengkap dari semua datamu — memulihkan seluruh aplikasi di perangkat apa pun.</span></li><li><span class="tick"></span><span>Ekspor CSV sesi belajarmu — untuk arsipmu atau spreadsheetmu.</span></li><li><span class="tick"></span><span>Berkas cadangan berisi datamu secara penuh; perlakukan seperti kunci rumahmu.</span></li></ul></div>
+</section>
+<section class="card" id="sec-7">
+  <div class="card-head"><span class="emoji">🎒</span><h2>Anak &amp; remaja</h2></div>
+  <div class="card-body"><p>Aplikasi dirancang untuk siswa SMA, universitas, dan yang lebih tua (13+), dan tidak ditujukan kepada anak di bawah itu. Karena kami tidak mengumpulkan data dari siapa pun, standar ketat yang sama berlaku untuk setiap pengguna tanpa kecuali.</p><p>Pembelian premium berjalan melalui akun toko yang biasanya dikendalikan oleh orang tua atau wali — dengan persetujuan mereka — dan muncul di rekening toko, tidak pernah di milik kami.</p></div>
+</section>
+<section class="card" id="sec-8">
+  <div class="card-head"><span class="emoji">⚖️</span><h2>Hakmu</h2></div>
+  <div class="card-body"><p>Karena datamu hidup di perangkatmu, hakmu nyata dan seketika — tak ada yang perlu email untuk melatihnya:</p><ul class="plist"><li><span class="tick"></span><span>Hapus semua dalam satu tekan dari pusat privasi, di balik konfirmasi ganda yang menjaga dari kesalahan.</span></li><li><span class="tick"></span><span>Ekspor salinan lengkap datamu kapan pun — satu berkas yang bisa kamu bawa ke mana pun.</span></li><li><span class="tick"></span><span>Tak ada keterikatan dan tak ada akun yang kami pegang; kamu punya kuncimu sendiri dari awal.</span></li><li><span class="tick"></span><span>Hapus riwayat pencarian atau statistik interaksi notifikasimu dengan satu ketukan dari layar pencarian dan tab Alat cerdas — kontrol granular tanpa harus menghapus semuanya.</span></li></ul></div>
+</section>
+<section class="card" id="sec-9">
+  <div class="card-head"><span class="emoji">🤖</span><h2>Fitur AI, dengan jujur</h2></div>
+  <div class="card-body"><p>Smart Coach bawaan berbasis aturan dan berjalan sepenuhnya di perangkatmu — merencanakan dan menyarankan tanpa panggilan jaringan apa pun. Jika kamu menghubungkan penyedia AI-mu sendiri (endpoint yang kompatibel dengan OpenAI, misalnya server Ollama lokal), permintaan langsung dari perangkatmu ke endpoint tersebut. Kunci API-mu hanya tersimpan di penyimpanan aman perangkatmu (Keychain / Keystore) dan tidak pernah terlihat oleh kami — kami tidak punya server untuk menerimanya.</p></div>
+</section>
+<section class="card" id="sec-10">
+  <div class="card-head"><span class="emoji">🌍</span><h2>Hak regional (GDPR, CCPA, dll.)</h2></div>
+  <div class="card-body"><p>Karena Smart Study Companion tidak mengumpulkan apa pun dan berjalan di perangkatmu, tidak ada data pribadi yang kami olah, bagikan, atau jual — postur privasi terkuat berdasarkan GDPR (UE/Inggris), CCPA/CPRA (California), dan hukum serupa. Pembelian diproses semata-mata oleh Google Play dan Apple App Store sesuai kebijakan privasi mereka, dan iklan berjalan melalui Google AdMob yang tunduk pada kebijakan privasi Google. Kamu dapat menjalankan setiap hak — akses, penghapusan, portabilitas — seketika, sendiri, dari Pusat Privasi di dalam aplikasi: ekspor salinan lengkap atau hapus semuanya dalam satu ketukan.</p></div>
+</section>
+<section class="card" id="sec-11">
+  <div class="card-head"><span class="emoji">✉️</span><h2>Perubahan &amp; kontak</h2></div>
+  <div class="card-body"><p>Jika kami pernah memperbarui kebijakan ini, tanggal baru muncul di atas halaman — dan tak ada perubahan makna tanpa dijelaskan. Untuk pertanyaan privasi kamu bisa menulis ke: support@smartstudy.app — alamat informatif yang tak menerima data dari aplikasi, karena aplikasi tak mengirim apa pun sejak awal.</p></div>
+</section>
+  <footer>
+    <div class="foot-contact">Terakhir diperbarui: 2026-10-15 · support@smartstudy.app</div>
+  </footer>
+</div>
+<div class="pane" id="pane-ja" lang="ja">
+  <div class="hero">
+    <div class="hero-icon"><?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Smart Study Companion — brand icon mark v2 (audit-refined).
+  Story: open book (study) + focus ring (deep work) + amber spark (streak).
+  v2 fixes: crisp arc terminals, amber dot AS the arc end-cap, optical
+  recentering, tighter glow, no small-size smudge detail, rim-lit book.
+-->
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F6E65"/>
+      <stop offset="0.55" stop-color="#0B4F49"/>
+      <stop offset="1" stop-color="#083833"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.30" cy="0.22" r="0.80">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="0.5" stop-color="#2DD4BF" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="1.08" r="0.9">
+      <stop offset="0" stop-color="#031917" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#031917" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0.12" y1="0.08" x2="0.92" y2="0.95">
+      <stop offset="0" stop-color="#DDFFF7"/>
+      <stop offset="0.5" stop-color="#7CF0DC"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <filter id="ringGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="sparkGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="11" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="spark" cx="0.5" cy="0.40" r="0.65">
+      <stop offset="0" stop-color="#FFF6DE"/>
+      <stop offset="0.55" stop-color="#FBBF24"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E3F8F1"/>
+    </linearGradient>
+    <linearGradient id="page2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4FDF9"/>
+      <stop offset="1" stop-color="#D2EFE6"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F5A52"/>
+      <stop offset="1" stop-color="#083934"/>
+    </linearGradient>
+    <filter id="bookShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#021B18" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <g id="background">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#glow)"/>
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#vignette)"/>
+    <rect x="0" y="0" width="1024" height="5" fill="#8FEEDD" opacity="0.32"/>
+  </g>
+
+  <!-- Focus ring: center (512,500), r=300, 300° sweep, gap centered at bottom.
+       Both terminals crisp; the amber spark IS the end cap at (662,760). -->
+  <g id="ringGroup" filter="url(#ringGlow)" transform="translate(0 -14)">
+    <path d="M 362 760 A 300 300 0 1 1 644 770"
+          fill="none" stroke="url(#ring)" stroke-width="32" stroke-linecap="round"/>
+  </g>
+  <g id="sparkGroup" filter="url(#sparkGlow)" transform="translate(0 -14)">
+    <circle cx="649" cy="781" r="54" fill="url(#spark)"/>
+    <circle cx="633" cy="765" r="15" fill="#FFFBEA" opacity="0.95"/>
+  </g>
+
+  <!-- Open book, optically centered on the ring axis (x=512). -->
+  <g id="bookGroup" filter="url(#bookShadow)" transform="translate(512 560) scale(0.965) translate(-512 -560) translate(0 -14)">
+    <!-- Under-cover with rim -->
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="url(#cover)"/>
+    <path d="M512 712
+             C 438 652 322 634 236 666
+             L 236 446
+             C 322 414 438 432 512 494
+             C 586 432 702 414 788 446
+             L 788 666
+             C 702 634 586 652 512 712 Z"
+          fill="none" stroke="#5EEAD4" stroke-opacity="0.28" stroke-width="5"/>
+    <!-- Left page -->
+    <path d="M512 684
+             C 450 632 356 616 282 644
+             L 282 464
+             C 356 436 450 452 512 508 Z"
+          fill="url(#page)"/>
+    <!-- Right page -->
+    <path d="M512 684
+             C 574 632 668 616 742 644
+             L 742 464
+             C 668 436 574 452 512 508 Z"
+          fill="url(#page2)"/>
+    <!-- Spine -->
+    <path d="M512 508 L 512 684" stroke="#0A3B36" stroke-width="10" stroke-linecap="round"/>
+    <!-- Clean single fold line per page (survives small sizes) -->
+    <path d="M282 508 C 350 480 448 494 504 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.22" stroke-width="9" stroke-linecap="round"/>
+    <path d="M742 508 C 674 480 576 494 520 540" fill="none"
+          stroke="#0F766E" stroke-opacity="0.20" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <rect x="26" y="26" width="972" height="972" fill="none"
+        stroke="#7DE8DA" stroke-opacity="0.13" stroke-width="4"/>
+</svg>
+</div>
+    <div class="hero-copy">
+      <h1>プライバシーポリシー</h1>
+      <div class="appname">Smart Study Companion</div>
+      <div class="chips"><span class="chip"><span class="dot"></span>完全オフライン</span><span class="chip"><span class="dot"></span>アカウント不要</span><span class="chip"><span class="dot"></span>トラッキングなし</span></div>
+    </div>
+  </div>
+  <div class="updated">最終更新: 2026-10-15</div>
+  <section class="card" id="sec-0">
+  <div class="card-head"><span class="emoji">🔒</span><h2>はじめに</h2></div>
+  <div class="card-body"><p>Smart Study Companionは一つの原則の上に成り立っています：プライバシーは自慢する機能ではなく、アプリが設計された土台です。本ポリシーは、細かい文字なしに、平易な言葉でデータに何が起きるかを説明します。短い答え：端末から外部に何も出ません。</p><p>本アプリはオフラインファーストです：すべてのツール — タスク、計画、集中エンジン、フラッシュカード、統計 — はネットワーク接続なしで完全に動作します。以下の各セクションは、データがどこに住み、誰がアクセスできるかを正確に示します。</p></div>
+</section>
+<section class="card" id="sec-1">
+  <div class="card-head"><span class="emoji">📱</span><h2>収集するデータ</h2></div>
+  <div class="card-body"><p>正直な答え：何もありません。本アプリはあなたに関するデータを一切収集しません。あなたが書いたすべて — タスク、科目、セッション、メモ、フラッシュカード、成績、設定 — はあなた自身の端末上の1つのローカルデータベースに保存されます。</p><ul class="plist"><li><span class="tick"></span><span>サインインなし、アカウントなし、識別子なし。</span></li><li><span class="tick"></span><span>当社のサーバーにデータは一切送信されません — サーバー自体が存在しません。</span></li><li><span class="tick"></span><span>スマートコーチは完全にルールベースでローカル、ネットワーク呼び出しゼロです。</span></li><li><span class="tick"></span><span>アプリ内で独自の分析やトラッキングは一切行いません。</span></li><li><span class="tick"></span><span>保存した場所と位置リマインダー、検索履歴と保存フィルター、通知とのエンゲージメント統計 — いずれも端末内のローカルデータで、各画面からワンタップで消せ、端末の外へ出ることはありません。</span></li></ul></div>
+</section>
+<section class="card" id="sec-2">
+  <div class="card-head"><span class="emoji">🔧</span><h2>使用する権限</h2></div>
+  <div class="card-body"><p>アプリが求める権限は少なく、それぞれに画面で見える機能と結びつく明確な目的があります：</p><ul class="plist"><li><span class="tick"></span><span>通知：あなたが自分で選んだタスク・セッションのリマインダー — すべて無効化できます。</span></li><li><span class="tick"></span><span>厳密なアラーム：リマインダーが分単位で正確に届くため。早すぎず遅すぎず。</span></li><li><span class="tick"></span><span>バックグラウンドオーディオ：集中セッション中は画面をロックしても環境音が再生され続けます。</span></li><li><span class="tick"></span><span>位置情報（任意）：自分で紐付けた場所リマインダー専用 — 座標は端末内にのみ保存され、外部へ送信されることは一切ありません。許可を拒否しても他の機能には影響しません。</span></li><li><span class="tick"></span><span>マイク（任意）：音声検索専用 — 話した内容はその場でテキストへ変換され、音声の録音・保存・端末外への送信は一切行われません。入力での検索も常に可能です。</span></li><li><span class="tick"></span><span>ストレージアクセス（任意）：ユーザーが求めた時のみ、バックアップや .apkg・CSVファイルをインポートするため。</span></li></ul></div>
+</section>
+<section class="card" id="sec-3">
+  <div class="card-head"><span class="emoji">📺</span><h2>広告</h2></div>
+  <div class="card-body"><p>無料版はGoogle AdMob経由で広告を配信します。iOSでは、広告の前にApp Tracking Transparencyのプロンプトが1回だけ表示されます — 拒否してもアプリはブロックされず機能も減りません。広告は非パーソナライズのままです。リワード広告は完全に任意：自分で再生ボタンを押した時だけ再生され、見返りにポイントが残高に加算されます。</p><p>Premiumにアップグレードすれば広告を永久に無くせます — または、1円も払わずに日々の活動で得たポイントを交換することでも。</p><ul class="plist"><li><span class="tick"></span><span>iOSのATTプロンプトは1回だけ表示され、安心して拒否できます。</span></li><li><span class="tick"></span><span>非パーソナライズ広告がすべてのプラットフォームでの既定です。</span></li><li><span class="tick"></span><span>データを誰にも売りません — 売るべきデータ自体がありません。</span></li></ul></div>
+</section>
+<section class="card" id="sec-4">
+  <div class="card-head"><span class="emoji">💳</span><h2>購入とPremium</h2></div>
+  <div class="card-body"><p>すべての購入とサブスクリプションはGoogle PlayまたはApp Storeによって完全に処理されます — カードデータが当社に届くことはなく、決済の詳細は一切見えません。価格はあなたのストアに応じて現地通貨で表示され、サブスクリプションは各ストアの設定で解約するまで自動更新されます。</p><ul class="plist"><li><span class="tick"></span><span>3つのプラン：月額、割引あり年額、または1回限りの買い切り。</span></li><li><span class="tick"></span><span>「購入を復元」ボタンはいつでも利用でき、どの新しい端末にもPremiumを戻せます。</span></li><li><span class="tick"></span><span>基本機能は永遠に無料：タスク・集中・フラッシュカード・すべての学習ツールがペイウォールの後ろに置かれることはありません。</span></li></ul></div>
+</section>
+<section class="card" id="sec-5">
+  <div class="card-head"><span class="emoji">⭐</span><h2>ポイント</h2></div>
+  <div class="card-body"><p>活動で得たポイント残高 — 完了したタスク、完了した集中セッション、日次チャレンジ、継続の連続記録 — は他のすべてと同様にローカルのデータベース内に保存され、この端末を超えるいかなる身元にも結びつきません。</p><p>データを削除するとポイント残高も消去されます — それは「私たちのものではなくあなたのデータ」という正直な代償です。</p></div>
+</section>
+<section class="card" id="sec-6">
+  <div class="card-head"><span class="emoji">💾</span><h2>バックアップとインポート</h2></div>
+  <div class="card-body"><p>バックアップは完全に任意で、生成されたファイルは端末またはお好みの場所に留まります — アプリ内からのクラウドアップロードはなく、自動アップロードも一切ありません。ファイルの共有は、あなたが共有を選んだ時だけ行われます。</p><ul class="plist"><li><span class="tick"></span><span>全データの完全なJSON書き出し — どの端末でもアプリ全体を復元します。</span></li><li><span class="tick"></span><span>学習セッションのCSV書き出し — アーカイブやスプレッドシートに。</span></li><li><span class="tick"></span><span>バックアップファイルにはデータが完全に含まれます；家の鍵と同じように扱ってください。</span></li></ul></div>
+</section>
+<section class="card" id="sec-7">
+  <div class="card-head"><span class="emoji">🎒</span><h2>子供と若者</h2></div>
+  <div class="card-body"><p>本アプリは高校生・大学生・それ以上の年齢の学習者（13歳以上）向けに設計されており、それ未満の子供を対象としていません。当社は誰からもデータを収集しないため、例外なくすべてのユーザーに同じ厳格な基準が適用されます。</p><p>Premiumの購入は、通常は保護者または後見人が管理するストアアカウントを経由して — その同意のもとで — 行われ、当社ではなくストアの明細に表示されます。</p></div>
+</section>
+<section class="card" id="sec-8">
+  <div class="card-head"><span class="emoji">⚖️</span><h2>あなたの権利</h2></div>
+  <div class="card-body"><p>データは端末に住んでいるため、あなたの権利は触れられ、即時です — 行使にメールは要りません：</p><ul class="plist"><li><span class="tick"></span><span>プライバシーセンターから1タップで全件削除 — 誤操作を防ぐ二重確認の裏側から。</span></li><li><span class="tick"></span><span>いつでもデータの完全なコピーを書き出し — どこへでも持って行ける1つのファイル。</span></li><li><span class="tick"></span><span>ロックインはなく、当社が保有するアカウントもありません；あなたは最初から鍵を持っています。</span></li><li><span class="tick"></span><span>検索履歴や通知エンゲージメント統計は、検索画面とスマートツールタブからワンタップで消せます — すべて消す必要のない、きめ細かなコントロールです。</span></li></ul></div>
+</section>
+<section class="card" id="sec-9">
+  <div class="card-head"><span class="emoji">🤖</span><h2>AI機能について、正直に</h2></div>
+  <div class="card-body"><p>内蔵のスマートコーチはルールベースで、端末上だけで完全に動作します — ネットワーク通信なしに計画と助言を行います。独自のAIプロバイダー（ローカルのOllamaサーバーなど、OpenAI互換のエンドポイント）を接続した場合、リクエストは端末からそのエンドポイントへ直接送られます。APIキーは端末の安全なストレージ（Keychain / Keystore）にのみ保存され、当方が見ることは一切ありません — 受け取るサーバー自体が存在しないのです。</p></div>
+</section>
+<section class="card" id="sec-10">
+  <div class="card-head"><span class="emoji">🌍</span><h2>地域の権利（GDPR・CCPAなど）</h2></div>
+  <div class="card-body"><p>Smart Study Companionは何も収集せず、端末上で動作するため、当社が処理・共有・販売する個人データは存在しません — GDPR（EU/英国）、CCPA/CPRA（カリフォルニア）その他の類似法のもとで最も強固なプライバシー姿勢です。購入はGoogle PlayとApple App Storeがそれぞれのプライバシーポリシーに従って exclusively 処理し、広告はGoogleのプライバシーポリシーに従うGoogle AdMob経由で配信されます。すべての権利 — アクセス・削除・ポータビリティ — は、アプリ内のプライバシーセンターから瞬時に、ご自身で行使できます：完全なコピーを書き出すか、ワンタップですべて消去できます。</p></div>
+</section>
+<section class="card" id="sec-11">
+  <div class="card-head"><span class="emoji">✉️</span><h2>変更と連絡先</h2></div>
+  <div class="card-body"><p>本ポリシーを更新する場合は、新しい日付がページ上部に表示されます — 意味の変更は必ず明記されます。プライバシーの質問は support@smartstudy.app 宛にお寄せください — アプリからデータを受け取らない情報用のアドレスです。そもそもアプリは何も送信しないからです。</p></div>
+</section>
+  <footer>
+    <div class="foot-contact">最終更新: 2026-10-15 · support@smartstudy.app</div>
+  </footer>
+</div>
+</div>
+<script>
+function setLang(l) {
+  document.querySelectorAll('.pane').forEach(p => p.classList.remove('active'));
+  document.getElementById('pane-' + l).classList.add('active');
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.lang === l));
+  document.documentElement.lang = l;
+  document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';
+  try { localStorage.setItem('pp-lang', l); } catch (e) {}
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+(function () {
+  var initial = 'en';
+  try {
+    var saved = localStorage.getItem('pp-lang');
+    if (saved && document.getElementById('pane-' + saved)) initial = saved;
+    else {
+      var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      if (document.getElementById('pane-' + nav)) initial = nav;
+    }
+  } catch (e) {}
+  setLang(initial);
+})();
+</script>
+</body>
+</html>

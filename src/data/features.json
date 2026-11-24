@@ -1,0 +1,422 @@
+{
+ "pillars": {
+  "ar": [
+   {
+    "title": "نظّم يومك",
+    "bullets": [
+     "مهام بمهام فرعية وأولويات ومواعيد وتكرار ذكي لا يتركك متأخرًا",
+     "إضافة سريعة بلغة طبيعية: اكتب «واجب الرياضيات كل ثلاثاء ٥ م» ليُجدول فورًا",
+     "جدول حصص أسبوعي بأسبوعين متناوبين (أ/ب) مع القاعات والمعلمين وكشف التعارضات",
+     "جدولة ذكية تراعي محاضراتك وطاقتك ومواعيد امتحاناتك"
+    ]
+   },
+   {
+    "title": "ركّز بعمق",
+    "bullets": [
+     "مؤقّت تركيز بلا مشتتات: ٢٥/٥ و٥٠/١٠ و٦٠/١٥ و٩٠/٢٠",
+     "أهداف جلسة حية، وتسجيل المشتتات، ودرجة تركيز مفهومة",
+     "وضع التركيز العميق: أنت والمؤقت وهدفك فقط",
+     "امزج ٨ أصوات محيطة (مطر، مقهى، غابة، مدفأة…) مع مؤقّت نوم"
+    ]
+   },
+   {
+    "title": "احفظ كل شيء",
+    "bullets": [
+     "بطاقات تعليمية بخوارزمية SM-2 نفسها المستخدمة في أنكي: أعد/صعب/جيد/سهل مع معاينة الفواصل",
+     "خوارزمية FSRS-6 الاختيارية لجدولة أحدث عالميًا",
+     "استورد رزم Anki بصيغة .apkg وملفات CSV، أو صدّرها وشاركها",
+     "اختبارات تدريبية من أي حزمة — التدريب لا يمس جدول المراجعة أبدًا"
+    ]
+   },
+   {
+    "title": "تابع ما يهمك",
+    "bullets": [
+     "دفتر درجات بمعدلات مرجّحة وتصنيفات وحاسبة «ماذا لو»",
+     "عدّاد تنازلي للامتحانات بدرجة جاهزية صادقة من ٥ عوامل",
+     "إحصاءات وتحليلات: خرائط تركيز، سلاسل، أفضل ساعات، مراجعة أسبوعية",
+     "عادات وحضور وأهداف ونقاط خبرة ومستويات و١٢ إنجازًا"
+    ]
+   },
+   {
+    "title": "ابقَ متحكمًا",
+    "bullets": [
+     "يعمل دون إنترنت أولًا: كل شيء يعمل بلا اتصال",
+     "بلا حسابات ولا تتبّع ولا خوادم — بياناتك في ملف واحد على جهازك",
+     "صدّر نسخة احتياطية كاملة متى شئت، وامسح كل شيء بلمسة",
+     "ودجات للشاشة الرئيسية، وتذكيرات تصمد أمام إعادة التشغيل، و٨ لغات"
+    ]
+   }
+  ],
+  "de": [
+   {
+    "title": "PLAN DEINEN TAG",
+    "bullets": [
+     "Aufgaben mit Teilaufgaben, Prioritäten, Fristen und smarter Wiederholung",
+     "Schnelles Anlegen in natürlicher Sprache: „Mathe-Hausaufgaben jeden Di 17 Uhr“",
+     "Wochenplan mit A/B-Wochen, Räumen, Dozenten und Konflikterkennung",
+     "Intelligente Planung, die deine Vorlesungen, Energie und Klausuren respektiert"
+    ]
+   },
+   {
+    "title": "FOKUSSIERE DICH",
+    "bullets": [
+     "Fokus-Timer mit 25/5, 50/10, 60/15 und 90/20",
+     "Live-Sitzungsziele, Ablenkungsprotokoll und ein nachvollziehbarer Focus Score",
+     "Deep-Focus-Modus — nur du, der Timer und dein Ziel",
+     "Mische 8 Ambiente-Klänge (Regen, Café, Wald, Kaminfeuer…) mit Einschlaf-Timer"
+    ]
+   },
+   {
+    "title": "MERKE DIR ALLES",
+    "bullets": [
+     "Karteikarten mit dem echten Anki-SM-2-Algorithmus — Again / Hard / Good / Easy",
+     "Optionaler FSRS-6-Planer — der neueste Stand der Spaced Repetition",
+     "Anki-.apkg- und CSV-Import, Export und Teilen",
+     "Übungstests aus jedem Stapel — ohne deinen Wiederholungsplan anzutasten"
+    ]
+   },
+   {
+    "title": "VERFOLGE, WAS ZÄHLT",
+    "bullets": [
+     "Notenbuch mit gewichteten Durchschnitten und Was-wäre-wenn-Rechner",
+     "Klausur-Countdowns mit ehrlichem 5-Faktoren-Bereitschaftsscore",
+     "Statistiken: Fokus-Heatmaps, Serien, beste Stunden, Wochenrückblick",
+     "Habits, Anwesenheit, Ziele, XP, Level und 12 Erfolge"
+    ]
+   },
+   {
+    "title": "BEHALT DIE KONTROLLE",
+    "bullets": [
+     "100 % offline: alles funktioniert ohne Verbindung",
+     "Kein Konto, kein Tracking, keine Server — deine Daten in einer Datei auf deinem Gerät",
+     "Vollständiges Backup exportieren, wann du willst; alles mit einem Tipp löschen",
+     "Homescreen-Widgets, Erinnerungen, die Neustarts überstehen, 8 Sprachen"
+    ]
+   }
+  ],
+  "en": [
+   {
+    "title": "PLAN YOUR DAY",
+    "bullets": [
+     "Tasks with subtasks, priorities, due times, and smart recurrence that never leaves you behind",
+     "Natural-language quick add: type “math homework every tue 5pm” and it’s scheduled",
+     "A weekly timetable with A/B rotating weeks, rooms, teachers, and conflict detection",
+     "Smart scheduling that respects your lectures, energy, and exam dates"
+    ]
+   },
+   {
+    "title": "FOCUS DEEPLY",
+    "bullets": [
+     "A distraction-free focus timer with 25/5, 50/10, 60/15, and 90/20 presets",
+     "Live session goals, distraction logging, and an explainable Focus Score",
+     "Deep Focus Mode — just you, the timer, and your goal",
+     "Blend 8 ambient sounds (rain, café, forest, fireplace…) into your perfect mix, with a sleep timer"
+    ]
+   },
+   {
+    "title": "REMEMBER EVERYTHING",
+    "bullets": [
+     "Flashcards with the real Anki-style SM-2 algorithm — Again / Hard / Good / Easy with interval previews",
+     "Optional FSRS-6 scheduler for state-of-the-art scheduling",
+     "Import Anki .apkg decks and CSV, or export and share",
+     "Practice quizzes from any deck — practice never touches your review schedule"
+    ]
+   },
+   {
+    "title": "TRACK WHAT MATTERS",
+    "bullets": [
+     "Grade book with weighted averages, categories, and a what-if calculator",
+     "Exam countdowns with an honest 5-factor readiness score",
+     "Statistics and analytics: focus heatmaps, streaks, best hours, weekly review",
+     "Habits, attendance, goals, XP, levels, and 12 achievements"
+    ]
+   },
+   {
+    "title": "STAY IN CONTROL",
+    "bullets": [
+     "100% offline-first: everything works without a connection",
+     "No account, no tracking, no servers — your data lives in one file on your device",
+     "Export a full backup anytime; delete everything with one tap",
+     "Home-screen widgets, reminders that survive restarts, and 8 languages"
+    ]
+   }
+  ],
+  "es": [
+   {
+    "title": "ORGANIZA TU DÍA",
+    "bullets": [
+     "Tareas con subtareas, prioridades, fechas límite y recurrencia inteligente",
+     "Añadido rápido en lenguaje natural: escribe «deberes de mates cada martes 17h»",
+     "Horario semanal con semanas A/B, aulas, profesores y detección de conflictos",
+     "Planificación inteligente que respeta tus clases, tu energía y tus exámenes"
+    ]
+   },
+   {
+    "title": "CONCÉNTRATE",
+    "bullets": [
+     "Temporizador de concentración con modos 25/5, 50/10, 60/15 y 90/20",
+     "Objetivos de sesión en directo, registro de distracciones y un Focus Score explicable",
+     "Modo Concentración Profunda — tú, el temporizador y tu objetivo",
+     "Mezcla 8 sonidos ambientales (lluvia, café, bosque, chimenea…) con temporizador de sueño"
+    ]
+   },
+   {
+    "title": "MEMORIZA TODO",
+    "bullets": [
+     "Tarjetas con el verdadero algoritmo SM-2 de Anki — Otra / Difícil / Bien / Fácil",
+     "Planificador FSRS-6 opcional: lo último en repetición espaciada",
+     "Importa mazos Anki .apkg y CSV, exporta y comparte",
+     "Tests de práctica desde cualquier mazo — sin tocar tu plan de repaso"
+    ]
+   },
+   {
+    "title": "SIGUE LO QUE IMPORTA",
+    "bullets": [
+     "Libreta de calificaciones con medias ponderadas y calculadora «¿y si…?»",
+     "Cuentas atrás de exámenes con una puntuación honesta de 5 factores",
+     "Estadísticas: mapas de calor de concentración, rachas, mejores horas, revisión semanal",
+     "Hábitos, asistencia, objetivos, XP, niveles y 12 logros"
+    ]
+   },
+   {
+    "title": "MANTÉN EL CONTROL",
+    "bullets": [
+     "100 % sin conexión: todo funciona sin internet",
+     "Sin cuentas, sin rastreo, sin servidores — tus datos en un solo archivo en tu dispositivo",
+     "Exporta una copia completa cuando quieras; bórralo todo con un toque",
+     "Widgets de pantalla de inicio, recordatorios que sobreviven al reinicio y 8 idiomas"
+    ]
+   }
+  ],
+  "fr": [
+   {
+    "title": "ORGANISE TA JOURNÉE",
+    "bullets": [
+     "Des tâches avec sous-tâches, priorités, échéances et récurrence intelligente",
+     "Ajout rapide en langage naturel : « maths exercices chaque mar 17h » et c’est programmé",
+     "Un emploi du temps hebdomadaire avec semaines A/B, salles, profs et détection de conflits",
+     "Une planification intelligente qui respecte tes cours, ton énergie et tes examens"
+    ]
+   },
+   {
+    "title": "CONCENTRE-TOI",
+    "bullets": [
+     "Un minuteur de concentration : 25/5, 50/10, 60/15 et 90/20",
+     "Objectifs de séance en direct, journal des distractions et Focus Score explicable",
+     "Mode Focus Profond — toi, le minuteur, ton objectif",
+     "Mélange 8 sons d’ambiance (pluie, café, forêt, cheminée…) avec minuteur de sommeil"
+    ]
+   },
+   {
+    "title": "RETiens TOUT",
+    "bullets": [
+     "Des cartes avec le vrai algorithme SM-2 d’Anki — Encore / Difficile / Bien / Facile",
+     "Planificateur FSRS-6 en option, l’état de l’art de la répétition espacée",
+     "Import de paquets Anki .apkg et CSV, export et partage",
+     "Quiz d’entraînement depuis n’importe quel paquet — sans toucher au planning de révision"
+    ]
+   },
+   {
+    "title": "SUIS CE QUI COMPTE",
+    "bullets": [
+     "Carnet de notes avec moyennes pondérées et calculateur « et si »",
+     "Comptes à rebours d’examens avec un score de préparation honnête à 5 facteurs",
+     "Statistiques : cartes de chaleur de concentration, séries, meilleures heures, revue hebdo",
+     "Habitudes, présence, objectifs, XP, niveaux et 12 succès"
+    ]
+   },
+   {
+    "title": "GARDE LE CONTRÔLE",
+    "bullets": [
+     "100 % hors ligne : tout fonctionne sans connexion",
+     "Sans compte, sans traçage, sans serveur — tes données dans un seul fichier, chez toi",
+     "Export d’une sauvegarde complète quand tu veux ; tout supprimer en un geste",
+     "Widgets d’écran d’accueil, rappels qui survivent au redémarrage, 8 langues"
+    ]
+   }
+  ],
+  "id": [
+   {
+    "title": "RENCANAKAN HARIMU",
+    "bullets": [
+     "Tugas dengan sub-tugas, prioritas, tenggat, dan pengulangan cerdas yang tak pernah mengecewakan",
+     "Tambah cepat dengan bahasa alami: tulis “tugas matematika tiap selasa 17.00”",
+     "Jadwal mingguan dengan minggu A/B, ruang, dosen, dan deteksi bentrok",
+     "Penjadwalan cerdas yang menghormati kuliah, energimu, dan tanggal ujian"
+    ]
+   },
+   {
+    "title": "FOKUS SECARA MENDALAM",
+    "bullets": [
+     "Timer fokus bebas gangguan: 25/5, 50/10, 60/15, dan 90/20",
+     "Target sesi langsung, pencatat gangguan, dan Skor Fokus yang bisa dijelaskan",
+     "Mode Fokus Mendalam — hanya kamu, timer, dan targetmu",
+     "Campur 8 suara ambient (hujan, kafe, hutan, perapian…) dengan timer tidur"
+    ]
+   },
+   {
+    "title": "INGAT SEMUANYA",
+    "bullets": [
+     "Kartu hafalan dengan algoritma SM-2 asli ala Anki — Lagi / Sulit / Bagus / Mudah",
+     "Penjadwal FSRS-6 opsional — teknologi terbaru repeated spacing",
+     "Impor paket Anki .apkg dan CSV, ekspor dan bagikan",
+     "Kuis latihan dari dek mana pun — tanpa menyentuh jadwal review-mu"
+    ]
+   },
+   {
+    "title": "PANTAU YANG PENTING",
+    "bullets": [
+     "Buku nilai dengan rata-rata berbobot dan kalkulator “bagaimana jika”",
+     "Hitung mundur ujian dengan skor kesiapan jujur berbasis 5 faktor",
+     "Statistik: heatmap fokus, rentetan, jam terbaik, tinjauan mingguan",
+     "Kebiasaan, presensi, target, XP, level, dan 12 pencapaian"
+    ]
+   },
+   {
+    "title": "TETAP BERKENDALI",
+    "bullets": [
+     "100% offline-first: semuanya bekerja tanpa koneksi",
+     "Tanpa akun, tanpa pelacakan, tanpa server — datamu dalam satu file di perangkatmu",
+     "Ekspor cadangan penuh kapan pun; hapus semuanya dengan sekali sentuh",
+     "Widget layar utama, pengingat yang bertahan setelah restart, 8 bahasa"
+    ]
+   }
+  ],
+  "ja": [
+   {
+    "title": "1日を計画",
+    "bullets": [
+     "サブタスク・優先度・期限・賢い繰り返し設定付きのタスク",
+     "自然言語で速攻入力：「数学の課題 毎週火曜17時」と書くだけで登録",
+     "A/B交代週・教室・担当教員・重複検出つきの週間時間割",
+     "講義・集中力・試験日を尊重するスマートスケジューリング"
+    ]
+   },
+   {
+    "title": "深く集中",
+    "bullets": [
+     "邪魔されない集中タイマー：25/5、50/10、60/15、90/20",
+     "リアルタイムのセッション目標、脱線の記録、理由がわかる集中スコア",
+     "ディープフォーカスモード — あなたとタイマーと目標だけ",
+     "8種の環境音（雨・カフェ・森・暖炉…）をミックス、スリープタイマー付き"
+    ]
+   },
+   {
+    "title": "すべてを記憶",
+    "bullets": [
+     "Ankiと同じ本物のSM-2アルゴリズムの単語カード — もう一度/難しい/良い/簡単",
+     "最新の間隔反復アルゴリズムFSRS-6をオプションで搭載",
+     "Ankiの.apkgデッキとCSVをインポート、書き出しと共有も",
+     "どのデッキからでも練習クイズ — 復習スケジュールは一切触りません"
+    ]
+   },
+   {
+    "title": "大切なことを記録",
+    "bullets": [
+     "加重平均と「もしも」シミュレーター付きの成績手帳",
+     "5因子から算出する正直な試験準備スコア付きカウントダウン",
+     "統計：集中ヒートマップ、連続記録、最も集中できる時間、週次レビュー",
+     "習慣・出席・目標・XP・レベル・12の実績"
+    ]
+   },
+   {
+    "title": "主導権はあなたに",
+    "bullets": [
+     "100%オフラインファースト：接続なしで全機能が動作",
+     "アカウント不要、トラッキングなし、サーバーなし — データは端末内の1ファイルだけ",
+     "いつでも完全バックアップを書き出し、ワンタップで全削除",
+     "ホーム画面ウィジェット、再起動にも消えないリマインダー、8言語対応"
+    ]
+   }
+  ],
+  "tr": [
+   {
+    "title": "GÜNÜNÜ PLANLA",
+    "bullets": [
+     "Alt görevler, öncelikler, son tarihler ve seni geride bırakmayan akıllı tekrarlarla görevler",
+     "Doğal dille hızlı ekleme: «her salı 17.00 matematik ödevi» yaz, yeter",
+     "A/B dönüşümlü haftalar, sınıflar, öğretmenler ve çakışma tespitiyle haftalık ders programı",
+     "Derslerine, enerjine ve sınav tarihlerine saygı gösteren akıllı planlama"
+    ]
+   },
+   {
+    "title": "DERİNDEN ODAKLAN",
+    "bullets": [
+     "25/5, 50/10, 60/15 ve 90/20 seçenekleriyle dikkat dağıtmayan odak zamanlayıcısı",
+     "Canlı oturum hedefleri, dikkat dağıtıcı günlüğü ve anlaşılır bir Odak Puanı",
+     "Derin Odak Modu — sadece sen, zamanlayıcı ve hedefin",
+     "8 ortam sesini (yağmur, kafe, orman, şömine…) uyku zamanlayıcısıyla karıştır"
+    ]
+   },
+   {
+    "title": "HER ŞEYİ AKLINDA TUT",
+    "bullets": [
+     "Anki’nin gerçek SM-2 algoritmasıyla kartlar — Tekrar / Zor / İyi / Kolay",
+     "Seçmeli FSRS-6 planlayıcı — aralıklı tekrarın en güncel hâli",
+     "Anki .apkg ve CSV içe aktarma; dışa aktarma ve paylaşma",
+     "Her desteden alıştırma testleri — tekrar planına asla dokunmadan"
+    ]
+   },
+   {
+    "title": "ÖNEMLİ OLANI TAKİP ET",
+    "bullets": [
+     "Ağırlıklı ortalamalar ve «ya şöyle olsaydı» hesaplayıcısıyla not defteri",
+     "5 faktörlü dürüst bir hazırlık puanıyla sınav geri sayımları",
+     "İstatistikler: odak ısı haritaları, seriler, en verimli saatler, haftalık gözden geçirme",
+     "Alışkanlıklar, yoklama, hedefler, XP, seviyeler ve 12 başarım"
+    ]
+   },
+   {
+    "title": "KONTROLÜ ELİNDE TUT",
+    "bullets": [
+     "%100 çevrimdışı önce: her şey internetsiz çalışır",
+     "Hesap yok, takip yok, sunucu yok — verilerin cihazındaki tek bir dosyada",
+     "İstediğin an tam yedek al; tek dokunuşla her şeyi sil",
+     "Ana ekran widget’ları, yeniden başlatmaya dayanan hatırlatmalar, 8 dil"
+    ]
+   }
+  ]
+ },
+ "closing": {
+  "ar": {
+   "intro": "رفيقك الهادئ لكل حياة دراسية — بلا حسابات، بلا تشتيت، وبلا بيانات تغادر جهازك.",
+   "premium": "مجاني للأبد في أساسياته. النسخة المدفوعة تزيل الإعلانات وتفتح كل المظاهر — باشتراك عادل أو بشراء يدوم مدى الحياة.",
+   "closing": "نظّم وقتك. ركّز أفضل. وأنجز أكثر."
+  },
+  "de": {
+   "intro": "Der ruhige, komplette Lernbegleiter für das echte Studentenleben — ohne Konto, ohne Ablenkung und ohne Daten, die dein Gerät verlassen.",
+   "premium": "Dauerhaft kostenlos für das Wesentliche. Premium entfernt Werbung und schaltet alle Themes frei — im Abo oder als Einmalkauf für immer.",
+   "closing": "Organisiere deine Zeit. Fokussiere dich. Erreiche mehr."
+  },
+  "en": {
+   "intro": "Meet the calm, all-in-one study companion built for real student life — no account, no distractions, no data leaving your device.",
+   "premium": "Free forever for the essentials. Smart Study Premium removes ads and unlocks every theme — as a fair subscription or a one-time lifetime purchase.",
+   "closing": "Organize your time. Focus better. Achieve more."
+  },
+  "es": {
+   "intro": "El compañero de estudio tranquilo y completo, diseñado para la vida real de estudiante — sin cuentas, sin distracciones y sin datos que salgan de tu dispositivo.",
+   "premium": "Gratis para siempre en lo esencial. Premium quita los anuncios y desbloquea todos los temas — por suscripción o con un pago único de por vida.",
+   "closing": "Organiza tu tiempo. Concéntrate. Logra más."
+  },
+  "fr": {
+   "intro": "Le compagnon d’étude calme et complet, pensé pour la vraie vie étudiante — sans compte, sans distraction, et sans données qui quittent ton appareil.",
+   "premium": "Gratuit à vie pour l’essentiel. La version Premium retire les pubs et débloque tous les thèmes — en abonnement ou en achat à vie.",
+   "closing": "Organise ton temps. Concentre-toi. Réussis."
+  },
+  "id": {
+   "intro": "Teman belajar yang tenang dan lengkap, dirancang untuk kehidupan mahasiswa sungguhan — tanpa akun, tanpa gangguan, tanpa data yang meninggalkan perangkatmu.",
+   "premium": "Gratis selamanya untuk fitur inti. Premium menghapus iklan dan membuka semua tema — lewat langganan atau sekali bayar seumur hidup.",
+   "closing": "Atur waktumu. Fokus lebih baik. Raih lebih banyak."
+  },
+  "ja": {
+   "intro": "本当の学生生活のために作られた、静かでオールインワンな学習のお供 — アカウント不要、気を散らすものなし、データは端末の外に出ません。",
+   "premium": "基本機能はずっと無料。Premiumで広告が消え、すべてのテーマが解放されます — サブスクか、買い切りの一括払いか。",
+   "closing": "時間を整えて。深く集中して。もっと成果を。"
+  },
+  "tr": {
+   "intro": "Gerçek öğrenci hayatı için tasarlanmış sakin ve eksiksiz çalışma arkadaşın — hesapsız, dikkat dağıtmadan, verilerin cihazından çıkmadan.",
+   "premium": "Temel özellikler sonsuza dek ücretsiz. Premium reklamları kaldırır ve tüm temaları açar — abone olarak ya da ömür boyu tek seferlik ödeyerek.",
+   "closing": "Zamanını düzenle. Daha iyi odaklan. Daha fazlasını başar."
+  }
+ }
+}

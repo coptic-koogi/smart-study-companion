@@ -1,0 +1,392 @@
+{
+ "marketing": {
+  "hero": {
+   "ar": {
+    "eyebrow": "رفيق المذاكرة الذكي",
+    "headline": "حياتك الدراسية كلها في تطبيق هادئ واحد",
+    "sub": "مهام وتركيز وبطاقات ودرجات — منظمة بأناقة، وتعمل دون إنترنت تمامًا."
+   },
+   "en": {
+    "eyebrow": "Smart Study Companion",
+    "headline": "Your whole study life, in one calm app",
+    "sub": "Tasks, focus, flashcards, grades — beautifully organized, fully offline."
+   },
+   "fr": {
+    "eyebrow": "Smart Study Companion",
+    "headline": "Toute ta vie d’étudiant, dans une seule app",
+    "sub": "Tâches, concentration, cartes, notes — organisées avec soin, 100 % hors ligne."
+   },
+   "es": {
+    "eyebrow": "Smart Study Companion",
+    "headline": "Toda tu vida de estudio, en una sola app",
+    "sub": "Tareas, concentración, tarjetas, notas — organizadas con calma y sin conexión."
+   },
+   "de": {
+    "eyebrow": "Smart Study Companion",
+    "headline": "Dein gesamtes Studentenleben in einer App",
+    "sub": "Aufgaben, Fokus, Karten, Noten — elegant organisiert, komplett offline."
+   },
+   "tr": {
+    "eyebrow": "Smart Study Companion",
+    "headline": "Tüm öğrenci hayatın tek bir uygulamada",
+    "sub": "Görevler, odak, kartlar, notlar — şık şekilde düzenli, tamamen çevrimdışı."
+   },
+   "id": {
+    "eyebrow": "Smart Study Companion",
+    "headline": "Seluruh kehidupan belajarmu dalam satu aplikasi",
+    "sub": "Tugas, fokus, kartu, nilai — tertata indah, sepenuhnya offline."
+   },
+   "ja": {
+    "eyebrow": "Smart Study Companion",
+    "headline": "勉強のすべてを、ひとつの静かなアプリに",
+    "sub": "タスク・集中・カード・成績 — 美しく整理され、完全オフラインで。"
+   }
+  },
+  "focus": {
+   "ar": {
+    "eyebrow": "تركيز عميق",
+    "headline": "ركّز بعمق، بلا مشتتات",
+    "sub": "جلسات موقوتة وأصوات محيطة ودرجة تركيز صادقة تعكس أداءك."
+   },
+   "en": {
+    "eyebrow": "Deep Focus",
+    "headline": "Focus deeply, distraction-free",
+    "sub": "Timed sessions, ambient soundscapes, and an honest Focus Score."
+   },
+   "fr": {
+    "eyebrow": "Concentration profonde",
+    "headline": "Concentre-toi, sans distraction",
+    "sub": "Séances chronométrées, sons d’ambiance et un Focus Score honnête."
+   },
+   "es": {
+    "eyebrow": "Concentración profunda",
+    "headline": "Concéntrate a fondo, sin distracciones",
+    "sub": "Sesiones cronometradas, sonidos de ambiente y un Focus Score honesto."
+   },
+   "de": {
+    "eyebrow": "Tiefe Konzentration",
+    "headline": "Fokussiert lernen, ohne Ablenkung",
+    "sub": "Zeitgesteuerte Sitzungen, Ambiente-Klänge und ein ehrlicher Focus Score."
+   },
+   "tr": {
+    "eyebrow": "Derin Odak",
+    "headline": "Dikkat dağıtmadan derinden odaklan",
+    "sub": "Süreli oturumlar, ortam sesleri ve dürüst bir Odak Puanı."
+   },
+   "id": {
+    "eyebrow": "Fokus Mendalam",
+    "headline": "Fokus dalam, tanpa gangguan",
+    "sub": "Sesi terukur, suara ambient, dan Skor Fokus yang jujur."
+   },
+   "ja": {
+    "eyebrow": "ディープフォーカス",
+    "headline": "邪魔されず、深く集中",
+    "sub": "時間付きセッション、環境音、そして正直な集中スコア。"
+   }
+  },
+  "coach": {
+   "ar": {
+    "eyebrow": "المدرب الذكي",
+    "headline": "خطة ذكية لكل يوم",
+    "sub": "مدربك يبني جدول الغد حول محاضراتك وامتحاناتك وطاقتك."
+   },
+   "en": {
+    "eyebrow": "Smart Coach",
+    "headline": "A smart plan for every day",
+    "sub": "Your coach builds tomorrow’s schedule around your lectures and exams."
+   },
+   "fr": {
+    "eyebrow": "Coach intelligent",
+    "headline": "Un plan malin pour chaque journée",
+    "sub": "Ton coach construit le programme de demain autour de tes cours et examens."
+   },
+   "es": {
+    "eyebrow": "Entrenador inteligente",
+    "headline": "Un plan inteligente para cada día",
+    "sub": "Tu entrenador organiza el mañana según tus clases y tus exámenes."
+   },
+   "de": {
+    "eyebrow": "Smarter Coach",
+    "headline": "Ein smarter Plan für jeden Tag",
+    "sub": "Dein Coach plant morgen um deine Vorlesungen und Klausuren herum."
+   },
+   "tr": {
+    "eyebrow": "Akıllı Koç",
+    "headline": "Her gün için akıllı bir plan",
+    "sub": "Koçun yarınki programı derslerinin ve sınavlarının etrafına kurar."
+   },
+   "id": {
+    "eyebrow": "Coach Pintar",
+    "headline": "Rencana cerdas untuk setiap hari",
+    "sub": "Coach-mu menyusun jadwal besok di sekitar kuliah dan ujianmu."
+   },
+   "ja": {
+    "eyebrow": "スマートコーチ",
+    "headline": "毎日に、賢いプランを",
+    "sub": "コーチが講義と試験に合わせて明日のスケジュールを組み立てる。"
+   }
+  },
+  "timetable": {
+   "ar": {
+    "eyebrow": "الجدول الأسبوعي",
+    "headline": "أسبوعك مرسوم بدقة",
+    "sub": "أسبوعا أ/ب والقاعات والمعلمون — مع كشف التعارضات تلقائيًا."
+   },
+   "en": {
+    "eyebrow": "Timetable",
+    "headline": "Your week, perfectly mapped",
+    "sub": "A/B weeks, rooms and teachers — with conflict detection built in."
+   },
+   "fr": {
+    "eyebrow": "Emploi du temps",
+    "headline": "Ta semaine, parfaitement cartographiée",
+    "sub": "Semaines A/B, salles et profs — avec détection de conflits intégrée."
+   },
+   "es": {
+    "eyebrow": "Horario",
+    "headline": "Tu semana, perfectamente organizada",
+    "sub": "Semanas A/B, aulas y profesores — con detección de conflictos."
+   },
+   "de": {
+    "eyebrow": "Stundenplan",
+    "headline": "Deine Woche, perfekt eingeplant",
+    "sub": "A/B-Wochen, Räume und Dozenten — inklusive Konflikterkennung."
+   },
+   "tr": {
+    "eyebrow": "Ders Programı",
+    "headline": "Haftan kusursuz planlanmış",
+    "sub": "A/B haftalar, sınıflar ve öğretmenler — çakışma tespiti dahil."
+   },
+   "id": {
+    "eyebrow": "Jadwal Kuliah",
+    "headline": "Pekanmu, terpetakan sempurna",
+    "sub": "Minggu A/B, ruang dan dosen — lengkap dengan deteksi bentrok."
+   },
+   "ja": {
+    "eyebrow": "時間割",
+    "headline": "あなたの1週間を、完璧に",
+    "sub": "A/B交代週・教室・担当教員 — 重複検出つき。"
+   }
+  },
+  "flashcards": {
+   "ar": {
+    "eyebrow": "تذكّر كل شيء",
+    "headline": "بطاقات ترسخ فعلًا في الذاكرة",
+    "sub": "خوارزمية SM-2 المجرّبة مع FSRS-6 الاختيارية، واستيراد أنكي جاهز."
+   },
+   "en": {
+    "eyebrow": "Remember everything",
+    "headline": "Flashcards that really stick",
+    "sub": "The proven SM-2 algorithm, optional FSRS-6, and Anki import built in."
+   },
+   "fr": {
+    "eyebrow": "Tout retenir",
+    "headline": "Des cartes qui restent vraiment",
+    "sub": "L’algorithme éprouvé SM-2, le FSRS-6 en option, et l’import Anki intégré."
+   },
+   "es": {
+    "eyebrow": "Recuerda todo",
+    "headline": "Tarjetas que de verdad se pegan",
+    "sub": "El probado algoritmo SM-2, FSRS-6 opcional e importación de Anki."
+   },
+   "de": {
+    "eyebrow": "Alles behalten",
+    "headline": "Karten, die wirklich hängen bleiben",
+    "sub": "Der bewährte SM-2-Algorithmus, optionales FSRS-6 und Anki-Import."
+   },
+   "tr": {
+    "eyebrow": "Her şeyi hatırla",
+    "headline": "Gerçekten aklında kalan kartlar",
+    "sub": "Kanıtlanmış SM-2 algoritması, isteğe bağlı FSRS-6 ve Anki içe aktarma."
+   },
+   "id": {
+    "eyebrow": "Ingat semuanya",
+    "headline": "Kartu yang benar-benar menempel",
+    "sub": "Algoritma SM-2 yang teruji, FSRS-6 opsional, dan impor Anki."
+   },
+   "ja": {
+    "eyebrow": "すべてを記憶",
+    "headline": "本当に定着する単語カード",
+    "sub": "実証済みのSM-2アルゴリズム、任意のFSRS-6、Anki取り込み対応。"
+   }
+  },
+  "analytics": {
+   "ar": {
+    "eyebrow": "التحليلات",
+    "headline": "تابع تقدمك بوضوح",
+    "sub": "خرائط تركيز وسلاسل وأفضل ساعات، ومراجعة أسبوعية تفهمك."
+   },
+   "en": {
+    "eyebrow": "Analytics",
+    "headline": "See your progress clearly",
+    "sub": "Focus heatmaps, streaks, best hours, and a weekly review that gets you."
+   },
+   "fr": {
+    "eyebrow": "Statistiques",
+    "headline": "Vois tes progrès en clair",
+    "sub": "Cartes de chaleur, séries, meilleures heures et une revue hebdo qui te connaît."
+   },
+   "es": {
+    "eyebrow": "Estadísticas",
+    "headline": "Mira tu progreso con claridad",
+    "sub": "Mapas de calor, rachas, mejores horas y una revisión semanal que te entiende."
+   },
+   "de": {
+    "eyebrow": "Statistiken",
+    "headline": "Deinen Fortschritt klar sehen",
+    "sub": "Fokus-Heatmaps, Serien, Top-Stunden und ein Wochenrückblick, der dich kennt."
+   },
+   "tr": {
+    "eyebrow": "Analitik",
+    "headline": "İlerlemeni net gör",
+    "sub": "Odak ısı haritaları, seriler, en iyi saatler ve seni anlayan haftalık bakış."
+   },
+   "id": {
+    "eyebrow": "Analitik",
+    "headline": "Lihat kemajuanmu dengan jelas",
+    "sub": "Heatmap fokus, rentetan, jam terbaik, dan tinjauan mingguan yang memahamimu."
+   },
+   "ja": {
+    "eyebrow": "アナリティクス",
+    "headline": "成長を、はっきりと見える化",
+    "sub": "集中ヒートマップ、連続記録、最適時間、あなたを知る週次レビュー。"
+   }
+  },
+  "grades": {
+   "ar": {
+    "eyebrow": "الدرجات والمعدل",
+    "headline": "اعرف موضعك بالضبط",
+    "sub": "معدلات مرجّحة وحاسبة «ماذا لو» ودرجة جاهزية صادقة للامتحانات."
+   },
+   "en": {
+    "eyebrow": "Grades & GPA",
+    "headline": "Know exactly where you stand",
+    "sub": "Weighted averages, a what-if calculator, and honest exam readiness."
+   },
+   "fr": {
+    "eyebrow": "Notes & moyenne",
+    "headline": "Sais exactement où tu en es",
+    "sub": "Moyennes pondérées, calculateur « et si », et une préparation d’examen honnête."
+   },
+   "es": {
+    "eyebrow": "Notas y media",
+    "headline": "Sabe exactamente dónde estás",
+    "sub": "Medias ponderadas, calculadora «¿y si…?» y preparación honesta de exámenes."
+   },
+   "de": {
+    "eyebrow": "Noten & Schnitt",
+    "headline": "Wisse genau, wo du stehst",
+    "sub": "Gewichtete Durchschnitte, Was-wäre-wenn-Rechner und ehrliche Klausurbereitschaft."
+   },
+   "tr": {
+    "eyebrow": "Notlar & Ortalama",
+    "headline": "Tam olarak nerede olduğunu bil",
+    "sub": "Ağırlıklı ortalamalar, «ya şöyle olsaydı» hesaplayıcı ve dürüst sınav hazırlığı."
+   },
+   "id": {
+    "eyebrow": "Nilai & IPK",
+    "headline": "Tahu persis posisimu",
+    "sub": "Rata-rata berbobot, kalkulator «bagaimana jika», dan kesiapan ujian jujur."
+   },
+   "ja": {
+    "eyebrow": "成績とGPA",
+    "headline": "自分の立ち位置を、正確に",
+    "sub": "加重平均、「もしも」シミュレーター、正直な試験準備度。"
+   }
+  },
+  "privacy": {
+   "ar": {
+    "eyebrow": "الخصوصية أولًا",
+    "headline": "بياناتك لا تغادر جهازك أبدًا",
+    "sub": "بلا حسابات. بلا تتبع. بلا حاجة للإنترنت — أبدًا."
+   },
+   "en": {
+    "eyebrow": "Privacy first",
+    "headline": "Your data never leaves your device",
+    "sub": "No account. No tracking. No internet needed — ever."
+   },
+   "fr": {
+    "eyebrow": "La confidentialité d’abord",
+    "headline": "Tes données ne quittent jamais ton appareil",
+    "sub": "Sans compte. Sans traçage. Sans connexion — jamais."
+   },
+   "es": {
+    "eyebrow": "Privacidad primero",
+    "headline": "Tus datos nunca salen de tu dispositivo",
+    "sub": "Sin cuentas. Sin rastreo. Sin necesidad de internet — nunca."
+   },
+   "de": {
+    "eyebrow": "Privatsphäre zuerst",
+    "headline": "Deine Daten verlassen niemals dein Gerät",
+    "sub": "Ohne Konto. Ohne Tracking. Ohne Internet — für immer."
+   },
+   "tr": {
+    "eyebrow": "Önce gizlilik",
+    "headline": "Verilerin cihazından asla çıkmaz",
+    "sub": "Hesap yok. Takip yok. İnternet gerekmez — asla."
+   },
+   "id": {
+    "eyebrow": "Privasi utama",
+    "headline": "Datamu tak pernah keluar dari perangkatmu",
+    "sub": "Tanpa akun. Tanpa pelacakan. Tanpa internet — selamanya."
+   },
+   "ja": {
+    "eyebrow": "プライバシー第一",
+    "headline": "データは端末の外に出ません",
+    "sub": "アカウント不要。トラッキングなし。インターネットも不要。"
+   }
+  }
+ },
+ "chips": {
+  "offline": {
+   "ar": "يعمل دون إنترنت",
+   "en": "Works offline",
+   "fr": "Fonctionne hors ligne",
+   "es": "Funciona sin conexión",
+   "de": "Funktioniert offline",
+   "tr": "Çevrimdışı çalışır",
+   "id": "Berjalan offline",
+   "ja": "オフラインで動作"
+  },
+  "no_account": {
+   "ar": "بلا حسابات",
+   "en": "No account needed",
+   "fr": "Sans compte",
+   "es": "Sin cuentas",
+   "de": "Ohne Konto",
+   "tr": "Hesapsız",
+   "id": "Tanpa akun",
+   "ja": "アカウント不要"
+  },
+  "eight_langs": {
+   "ar": "٨ لغات",
+   "en": "8 languages",
+   "fr": "8 langues",
+   "es": "8 idiomas",
+   "de": "8 Sprachen",
+   "tr": "8 dil",
+   "id": "8 bahasa",
+   "ja": "8言語対応"
+  },
+  "sm2": {
+   "ar": "خوارزمية SM-2 الحقيقية",
+   "en": "Real SM-2 algorithm",
+   "fr": "Vrai algorithme SM-2",
+   "es": "Verdadero algoritmo SM-2",
+   "de": "Echter SM-2-Algorithmus",
+   "tr": "Gerçek SM-2 algoritması",
+   "id": "Algoritma SM-2 asli",
+   "ja": "本物のSM-2アルゴリズム"
+  },
+  "free": {
+   "ar": "مجاني التنزيل",
+   "en": "Free download",
+   "fr": "Téléchargement gratuit",
+   "es": "Descarga gratis",
+   "de": "Kostenloser Download",
+   "tr": "Ücretsiz indir",
+   "id": "Unduh gratis",
+   "ja": "無料でダウンロード"
+  }
+ }
+}
