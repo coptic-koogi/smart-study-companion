@@ -1,5 +1,9 @@
 # dependencies
 /node_modules
+/node_modules.bak/
+# npm's lockfile is skipped: a known npm bug makes `npm ci` reject the
+# generated tree for this dependency set, so CI uses `npm install`.
+/package-lock.json
 .pnp
 .pnp.*
 

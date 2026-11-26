@@ -100,7 +100,7 @@ The workflow lives in `.github/workflows/deploy.yml`:
 
 1. Push to `main`.
 2. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Every push to `main` builds (`npm ci` + static export) and deploys the site
+3. Every push to `main` builds (`npm install` + static export) and deploys the site
    automatically.
 
 > Deploying to a **user-root** site (`<user>.github.io`)? Remove the
