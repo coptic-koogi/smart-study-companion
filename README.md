@@ -13,6 +13,10 @@ Fully offline. No account. No tracking. 8 languages.**
 [![Languages](https://img.shields.io/badge/8%20languages-RTL%20ready-0F766E)](#-languages)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E.svg)](LICENSE)
 
+[![Live site](https://img.shields.io/badge/live%20site-coptic--koogi.github.io-0F766E)](https://coptic-koogi.github.io/smart-study-companion/)
+[![Google Play](https://img.shields.io/badge/Google%20Play-live-3DDC84?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.coptic_koogi.smart_study)
+[![App Store](https://img.shields.io/badge/App%20Store-coming%20soon-lightgrey?logo=apple&logoColor=white)](#)
+
 </div>
 
 <p align="center">
@@ -28,7 +32,10 @@ Fully offline. No account. No tracking. 8 languages.**
 
 This repository is the **official marketing landing page and interactive web demo**
 for **Smart Study Companion** — a real, offline-first study app (Flutter, v2.17)
-preparing for a worldwide launch on Google Play and the App Store.
+that is **live on Google Play** and coming soon to the App Store.
+
+> **Try it:** <https://coptic-koogi.github.io/smart-study-companion/>
+> · **Android:** <https://play.google.com/store/apps/details?id=com.coptic_koogi.smart_study>
 
 The page is not a mock-up: every piece of content comes from the app's own
 localization kernel (269 keys × 8 languages), and the embedded **live demo is a
@@ -49,7 +56,8 @@ your browser.
 - **Real store screenshots** — 8 art-directed concepts × 8 languages, the exact
   assets produced for Google Play and the App Store launch.
 - **Honest marketing** — no fake reviews, no invented numbers: free-vs-premium,
-  offline-first, privacy-by-design, and a transparent "launching soon" state.
+  offline-first, privacy-by-design, and store badges that reflect reality
+  (Google Play live, App Store coming soon).
 - **Premium craft** — teal brand system, Sora / Cairo / Noto Sans JP type,
   Framer Motion scroll choreography, dark mode, fully responsive, accessible
   (semantic HTML, ARIA, keyboard-friendly).
@@ -82,20 +90,22 @@ Open <http://localhost:3000>.
 ### Production build (static export)
 
 ```bash
-NEXT_OUTPUT_EXPORT=1 NEXT_PUBLIC_BASE_PATH= bun run build   # -> ./out
+NEXT_OUTPUT_EXPORT=1 NEXT_PUBLIC_BASE_PATH= npm run build   # -> ./out
 ```
 
 ## 📦 Deploy to GitHub Pages (automatic)
 
-A ready-made workflow lives in `.github/workflows/deploy.yml`:
+This repository is already wired to <https://coptic-koogi.github.io/smart-study-companion/>.
+The workflow lives in `.github/workflows/deploy.yml`:
 
-1. Push this repository to GitHub (branch `main`).
+1. Push to `main`.
 2. Repo **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Every push to `main` now builds and deploys the site to
-   `https://<your-user>.github.io/<repo-name>/` automatically.
+3. Every push to `main` builds (`npm ci` + static export) and deploys the site
+   automatically.
 
 > Deploying to a **user-root** site (`<user>.github.io`)? Remove the
-> `NEXT_PUBLIC_BASE_PATH` value in the workflow so assets resolve from `/`.
+> `NEXT_PUBLIC_BASE_PATH` value in the workflow so assets resolve from `/`,
+> and update `SITE_URL` in `src/lib/store.ts`.
 
 ## 🗂 Project structure
 
@@ -132,7 +142,9 @@ A ready-made workflow lives in `.github/workflows/deploy.yml`:
 - **Stay in control** — 100% offline-first, no account, no servers, full
   export, one-tap delete, home-screen widgets, reminders that survive restarts
 
-Launching worldwide on **Google Play** and the **App Store**.
+Launching worldwide on **Google Play** (live now) and the **App Store** (coming soon).
+
+- Google Play: <https://play.google.com/store/apps/details?id=com.coptic_koogi.smart_study>
 
 ## 🔒 Privacy
 
@@ -154,7 +166,10 @@ trackers. The app's full privacy policy (8 languages, single file):
 <div dir="rtl" markdown="1">
 
 هذا المستودع هو **صفحة الهبوط الرسمية والديمو التفاعلي** لتطبيق «رفيق المذاكرة الذكي»
-(الإصدار 2.17) قبيل إطلاقه العالمي على Google Play وApp Store.
+(الإصدار 2.17)، وهو **متاح الآن على Google Play** وقريبًا على App Store.
+
+> **جرّبه:** <https://coptic-koogi.github.io/smart-study-companion/>
+> · **أندرويد:** <https://play.google.com/store/apps/details?id=com.coptic_koogi.smart_study>
 
 كل المحتوى مأخوذ من **نواة ترجمة التطبيق الحقيقية** (269 مفتاحًا × 8 لغات)،
 والديمو المضمّن **نسخة مصغرة عاملة من التطبيق نفسه**: أنجز المهام، شغّل مؤقت
@@ -165,17 +180,18 @@ trackers. The app's full privacy policy (8 languages, single file):
 ### التشغيل محليًا
 
 ```bash
-bun install
-bun run dev
+npm install
+npm run dev
 ```
 
 ثم افتح <http://localhost:3000>.
 
 ### النشر على GitHub Pages
 
-مُهيّأ مسبقًا في `.github/workflows/deploy.yml` — ادفع المستودع إلى GitHub،
-ثم فعّل **Settings → Pages → Source: GitHub Actions**، وسيُبنى الموقع ويُنشر
-تلقائيًا مع كل دفعة إلى الفرع `main`.
+الموقع منشور تلقائيًا على
+<https://coptic-koogi.github.io/smart-study-companion/> عبر
+`.github/workflows/deploy.yml` — كل دفعة إلى الفرع `main` تُبنى وتُنشر من جديد
+(المصدر: **Settings → Pages → GitHub Actions**).
 
 </div>
 

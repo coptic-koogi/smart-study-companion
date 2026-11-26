@@ -21,6 +21,7 @@ import {
 import { useI18n } from "@/lib/i18n";
 import { CHIP_IDS, chipLabel, conceptCopy } from "@/lib/kernel";
 import { asset } from "@/lib/asset";
+import { PLAY_STORE_URL } from "@/lib/store";
 
 const CHIP_ICONS = {
   offline: WifiOff,
@@ -90,7 +91,9 @@ export default function Hero() {
               {t.hero.tryDemo}
             </a>
             <a
-              href="#download"
+              href={PLAY_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex h-12 w-full items-center justify-center gap-2 rounded-full border border-border bg-card px-6 text-[15px] font-bold text-foreground shadow-sm transition-all hover:border-primary/40 hover:text-primary active:scale-95 sm:w-auto"
             >
               <Download className="h-5 w-5" aria-hidden />

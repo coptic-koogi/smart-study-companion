@@ -4,11 +4,12 @@ import { motion } from "framer-motion";
 import { Apple, Github, Play } from "lucide-react";
 import { FEATURES } from "@/lib/kernel";
 import { useI18n } from "@/lib/i18n";
+import { APP_STORE_URL, GITHUB_REPO_URL, IS_ON_APP_STORE, PLAY_STORE_URL } from "@/lib/store";
 
 /**
  * Closing call-to-action: a deep teal gradient panel with glow orbs,
- * the punchy closing tagline, store badges (launching soon) and the
- * GitHub follow link.
+ * the punchy closing tagline, the live Google Play badge, the App Store
+ * badge (coming soon) and the GitHub link.
  */
 export default function Cta() {
   const { locale, t } = useI18n();
@@ -51,26 +52,56 @@ export default function Cta() {
 
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3.5">
               <a
-                href="#"
-                onClick={(e) => e.preventDefault()}
+                href={PLAY_STORE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex min-h-14 items-center gap-3 rounded-xl border border-white/15 bg-stone-950 px-5 py-3 text-white transition-colors hover:bg-stone-900"
               >
                 <Play className="size-6 shrink-0 fill-current" aria-hidden />
-                <span className="text-sm font-bold sm:text-base">{t.cta.google}</span>
+                <span className="flex flex-col text-start leading-tight">
+                  <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-teal-200/90">
+                    Google Play
+                  </span>
+                  <span className="text-sm font-bold sm:text-base">{t.cta.google}</span>
+                </span>
               </a>
-              <a
-                href="#"
-                onClick={(e) => e.preventDefault()}
-                className="flex min-h-14 items-center gap-3 rounded-xl border border-white/15 bg-stone-950 px-5 py-3 text-white transition-colors hover:bg-stone-900"
-              >
-                <Apple className="size-6 shrink-0" aria-hidden />
-                <span className="text-sm font-bold sm:text-base">{t.cta.apple}</span>
-              </a>
+
+              {IS_ON_APP_STORE ? (
+                <a
+                  href={APP_STORE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex min-h-14 items-center gap-3 rounded-xl border border-white/15 bg-stone-950 px-5 py-3 text-white transition-colors hover:bg-stone-900"
+                >
+                  <Apple className="size-6 shrink-0" aria-hidden />
+                  <span className="flex flex-col text-start leading-tight">
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-teal-200/90">
+                      App Store
+                    </span>
+                    <span className="text-sm font-bold sm:text-base">{t.cta.apple}</span>
+                  </span>
+                </a>
+              ) : (
+                <div
+                  aria-disabled
+                  className="flex min-h-14 items-center gap-3 rounded-xl border border-white/15 bg-stone-950/70 px-5 py-3 text-white/85"
+                >
+                  <Apple className="size-6 shrink-0" aria-hidden />
+                  <span className="flex flex-col text-start leading-tight">
+                    <span className="text-[10px] font-semibold uppercase tracking-[0.14em] text-teal-200/90">
+                      App Store
+                    </span>
+                    <span className="text-sm font-bold sm:text-base">{t.cta.apple}</span>
+                    <span className="text-[11px] font-medium text-teal-200/80">{t.cta.appleSoon}</span>
+                  </span>
+                </div>
+              )}
             </div>
 
             <a
-              href="#"
-              onClick={(e) => e.preventDefault()}
+              href={GITHUB_REPO_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-medium text-white backdrop-blur transition-colors hover:bg-white/15"
             >
               <Github className="size-4 shrink-0" aria-hidden />

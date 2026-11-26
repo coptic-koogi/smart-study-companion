@@ -1,15 +1,16 @@
 #!/usr/bin/env bash
-# Publish the Smart Study Companion landing page to your GitHub account.
+# Publish the Smart Study Companion landing page to GitHub Pages.
 #
 # Usage:
-#   ./publish.sh https://github.com/<your-user>/<your-repo>.git
+#   ./publish.sh                       # uses the canonical repository below
+#   ./publish.sh <git-remote-url>      # or point at another repository
 #
-# Before running: create an EMPTY repository on GitHub (no README, no license),
-# e.g. named "smart-study-companion". Then run this script and follow the
-# printed instructions to enable GitHub Pages (one click).
+# The repository must already exist on GitHub (empty, no README). The build
+# and deployment are handled by .github/workflows/deploy.yml after the push.
 set -euo pipefail
 
-REMOTE_URL="${1:?Usage: ./publish.sh https://github.com/<user>/<repo>.git}"
+DEFAULT_URL="https://github.com/coptic-koogi/smart-study-companion.git"
+REMOTE_URL="${1:-$DEFAULT_URL}"
 
 if git remote get-url origin >/dev/null 2>&1; then
   git remote set-url origin "$REMOTE_URL"
@@ -28,6 +29,6 @@ Enable the live site (one time only):
   2. Settings -> Pages -> Build and deployment
   3. Source: "GitHub Actions"
   4. Wait ~1 minute — your site will be live at:
-     https://<your-user>.github.io/<repo-name>/
+     https://coptic-koogi.github.io/smart-study-companion/
 
 DONE

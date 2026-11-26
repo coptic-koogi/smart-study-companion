@@ -10,6 +10,7 @@ import { useI18n, LOCALES } from "@/lib/i18n";
 import { LISTING_META } from "@/lib/kernel";
 import { cn } from "@/lib/utils";
 import { asset } from "@/lib/asset";
+import { GITHUB_REPO_URL } from "@/lib/store";
 
 export default function Footer() {
   const { locale, setLocale, t } = useI18n();
@@ -79,7 +80,7 @@ export default function Footer() {
                 {resourceLinks.map((l) => (
                   <li key={l.label}>
                     <a
-                      href={l.github ? "https://github.com" : l.href}
+                      href={l.github ? GITHUB_REPO_URL : l.href}
                       {...(l.external || l.github ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                       className="inline-flex items-center gap-1.5 py-1.5 text-sm text-teal-100/75 transition-colors hover:text-white"
                     >

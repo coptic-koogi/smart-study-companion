@@ -21,19 +21,20 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Bun
-        uses: oven-sh/setup-bun@v2
+      - name: Setup Node
+        uses: actions/setup-node@v4
         with:
-          bun-version: latest
+          node-version: 22
+          cache: npm
 
       - name: Install dependencies
-        run: bun install
+        run: npm ci --no-audit --no-fund
 
       - name: Build static export
         env:
           NEXT_OUTPUT_EXPORT: "1"
           NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
-        run: bun run build
+        run: npm run build
 
       - name: Disable Jekyll processing
         run: touch out/.nojekyll

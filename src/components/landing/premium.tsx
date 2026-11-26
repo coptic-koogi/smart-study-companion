@@ -1,16 +1,17 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { CalendarClock, Check, CheckCircle2 } from "lucide-react";
+import { Check, CheckCircle2, Download } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SectionHeading } from "./section-heading";
 import { FEATURES } from "@/lib/kernel";
 import { useI18n } from "@/lib/i18n";
+import { PLAY_STORE_URL } from "@/lib/store";
 
 /**
  * Honest pricing: free essentials card vs. the gradient premium card
- * with the floating "most popular" badge. Nothing is purchasable yet,
- * so both CTAs are honest, non-focusable "coming soon" buttons.
+ * with the floating "most popular" badge. Both CTAs send the visitor to
+ * the live Google Play listing, where premium can be unlocked in-app.
  */
 export default function PremiumSection() {
   const { locale, t, fmtNum } = useI18n();
@@ -53,12 +54,14 @@ export default function PremiumSection() {
             </ul>
 
             <Button
+              asChild
               variant="outline"
-              aria-disabled
-              className="mt-8 h-11 w-full cursor-default rounded-xl border-primary/30 font-semibold text-primary"
+              className="mt-8 h-11 w-full rounded-xl border-primary/30 font-semibold text-primary"
             >
-              <CalendarClock className="size-4" aria-hidden />
-              {t.premium.cta}
+              <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
+                <Download className="size-4" aria-hidden />
+                {t.cta.google}
+              </a>
             </Button>
           </motion.article>
 
@@ -98,11 +101,13 @@ export default function PremiumSection() {
             <p className="mt-auto pt-5 text-xs text-teal-100/80">{t.premium.priceNote}</p>
 
             <Button
-              aria-disabled
-              className="mt-5 h-11 w-full cursor-default rounded-xl bg-white font-semibold text-teal-950 hover:bg-teal-50"
+              asChild
+              className="mt-5 h-11 w-full rounded-xl bg-white font-semibold text-teal-950 hover:bg-teal-50"
             >
-              <CalendarClock className="size-4" aria-hidden />
-              {t.premium.cta}
+              <a href={PLAY_STORE_URL} target="_blank" rel="noopener noreferrer">
+                <Download className="size-4" aria-hidden />
+                {t.cta.google}
+              </a>
             </Button>
           </motion.article>
         </div>

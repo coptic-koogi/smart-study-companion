@@ -123,6 +123,7 @@ export type UIStr = {
     google: string;
     apple: string;
     soon: string;
+    appleSoon: string;
     watchGithub: string;
     stores: string;
   };
@@ -265,7 +266,7 @@ const en: UIStr = {
     ],
     popular: "Most popular",
     priceNote: "Cancel anytime. Lifetime means lifetime.",
-    cta: "Coming soon",
+    cta: "Get it on Google Play",
     per: "one-time or subscription",
   },
   privacy: {
@@ -299,16 +300,17 @@ const en: UIStr = {
     },
     {
       q: "Which platforms are supported?",
-      a: "Android and iOS, phones and tablets, launching worldwide on Google Play and the App Store in 8 languages.",
+      a: "Android is available now on Google Play; iOS is coming soon to the App Store — phones and tablets, in 8 languages.",
     },
   ],
   cta: {
-    sub: "Smart Study Companion launches soon on Google Play and the App Store — worldwide, in 8 languages, fully offline.",
+    sub: "Smart Study Companion is available now on Google Play — and coming soon to the App Store. Worldwide, in 8 languages, fully offline.",
     google: "Get it on Google Play",
     apple: "Download on the App Store",
-    soon: "Launching soon",
-    watchGithub: "Follow the launch on GitHub",
-    stores: "on Google Play & the App Store",
+    soon: "Available now on Google Play",
+    appleSoon: "Coming soon",
+    watchGithub: "Follow the project on GitHub",
+    stores: "on Google Play now — App Store soon",
   },
   footer: {
     product: "Product",
@@ -449,7 +451,7 @@ const ar: UIStr = {
     ],
     popular: "الأكثر اختيارًا",
     priceNote: "ألغِ متى شئت. مدى الحياة تعني مدى الحياة.",
-    cta: "قريبًا",
+    cta: "احصل عليه من Google Play",
     per: "دفعة واحدة أو اشتراك",
   },
   privacy: {
@@ -483,16 +485,17 @@ const ar: UIStr = {
     },
     {
       q: "ما المنصات المدعومة؟",
-      a: "أندرويد و«iOS»، للهواتف والأجهزة اللوحية، بإطلاق عالمي على «Google Play» و«App Store» بثماني لغات.",
+      a: "أندرويد متاح الآن على «Google Play»، و«iOS» قريبًا على «App Store» — للهواتف والأجهزة اللوحية، بثماني لغات.",
     },
   ],
   cta: {
-    sub: "يُطلق رفيق المذاكرة الذكي قريبًا على «Google Play» و«App Store» — عالميًا، بثماني لغات، وبعمل كامل دون إنترنت.",
-    google: "احصل عليه على Google Play",
+    sub: "تطبيق «رفيق المذاكرة الذكي» متاح الآن على «Google Play»، وقريبًا على «App Store» — عالميًا، بثماني لغات، وبعمل كامل دون إنترنت.",
+    google: "احصل عليه من Google Play",
     apple: "حمّله من App Store",
-    soon: "الإطلاق قريبًا",
-    watchGithub: "تابع الإطلاق على GitHub",
-    stores: "على Google Play وApp Store",
+    soon: "متاح الآن على Google Play",
+    appleSoon: "قريبًا",
+    watchGithub: "تابع المشروع على GitHub",
+    stores: "على Google Play الآن — وApp Store قريبًا",
   },
   footer: {
     product: "المنتج",
@@ -633,7 +636,7 @@ const fr: UIStr = {
     ],
     popular: "Le plus choisi",
     priceNote: "Annule quand tu veux. À vie, c’est à vie.",
-    cta: "Bientôt disponible",
+    cta: "Disponible sur Google Play",
     per: "paiement unique ou abonnement",
   },
   privacy: {
@@ -667,16 +670,17 @@ const fr: UIStr = {
     },
     {
       q: "Quelles plateformes sont prises en charge ?",
-      a: "Android et iOS, téléphones et tablettes, avec un lancement mondial sur Google Play et l’App Store en 8 langues.",
+      a: "Android est disponible dès maintenant sur Google Play ; iOS arrive bientôt sur l’App Store — téléphones et tablettes, en 8 langues.",
     },
   ],
   cta: {
-    sub: "Smart Study Companion arrive bientôt sur Google Play et l’App Store — dans le monde entier, en 8 langues, entièrement hors ligne.",
+    sub: "Smart Study Companion est disponible dès maintenant sur Google Play — et bientôt sur l’App Store. Dans le monde entier, en 8 langues, entièrement hors ligne.",
     google: "Disponible sur Google Play",
     apple: "Télécharger sur l’App Store",
-    soon: "Lancement bientôt",
-    watchGithub: "Suis le lancement sur GitHub",
-    stores: "sur Google Play & l’App Store",
+    soon: "Disponible sur Google Play",
+    appleSoon: "Bientôt disponible",
+    watchGithub: "Suis le projet sur GitHub",
+    stores: "sur Google Play dès maintenant — bientôt sur l’App Store",
   },
   footer: {
     product: "Produit",
@@ -817,7 +821,7 @@ const es: UIStr = {
     ],
     popular: "La más elegida",
     priceNote: "Cancela cuando quieras. De por vida es de por vida.",
-    cta: "Muy pronto",
+    cta: "Disponible en Google Play",
     per: "pago único o suscripción",
   },
   privacy: {
@@ -851,16 +855,17 @@ const es: UIStr = {
     },
     {
       q: "¿Qué plataformas admite?",
-      a: "Android e iOS, teléfonos y tabletas, con lanzamiento mundial en Google Play y App Store en 8 idiomas.",
+      a: "Android ya está disponible en Google Play; iOS llegará pronto al App Store — teléfonos y tabletas, en 8 idiomas.",
     },
   ],
   cta: {
-    sub: "Smart Study Companion llega pronto a Google Play y App Store — en todo el mundo, en 8 idiomas, totalmente sin conexión.",
+    sub: "Smart Study Companion ya está disponible en Google Play — y llegará pronto al App Store. En todo el mundo, en 8 idiomas, totalmente sin conexión.",
     google: "Disponible en Google Play",
     apple: "Descárgala en el App Store",
-    soon: "Lanzamiento próximo",
-    watchGithub: "Sigue el lanzamiento en GitHub",
-    stores: "en Google Play y App Store",
+    soon: "Ya disponible en Google Play",
+    appleSoon: "Próximamente",
+    watchGithub: "Sigue el proyecto en GitHub",
+    stores: "en Google Play ya — pronto en el App Store",
   },
   footer: {
     product: "Producto",
@@ -1001,7 +1006,7 @@ const de: UIStr = {
     ],
     popular: "Am beliebtesten",
     priceNote: "Jederzeit kündbar. Für immer heißt für immer.",
-    cta: "Bald verfügbar",
+    cta: "Jetzt bei Google Play",
     per: "Einmalzahlung oder Abo",
   },
   privacy: {
@@ -1035,16 +1040,17 @@ const de: UIStr = {
     },
     {
       q: "Welche Plattformen werden unterstützt?",
-      a: "Android und iOS, Smartphones und Tablets, mit weltweitem Start auf Google Play und im App Store in 8 Sprachen.",
+      a: "Android ist jetzt bei Google Play verfügbar; iOS folgt in Kürze im App Store — für Smartphones und Tablets, in 8 Sprachen.",
     },
   ],
   cta: {
-    sub: "Smart Study Companion erscheint bald auf Google Play und im App Store — weltweit, in 8 Sprachen, vollständig offline.",
+    sub: "Smart Study Companion ist jetzt bei Google Play verfügbar — und erscheint in Kürze im App Store. Weltweit, in 8 Sprachen, vollständig offline.",
     google: "Jetzt bei Google Play",
     apple: "Im App Store laden",
-    soon: "Start in Kürze",
-    watchGithub: "Verfolge den Start auf GitHub",
-    stores: "auf Google Play & im App Store",
+    soon: "Jetzt bei Google Play",
+    appleSoon: "In Kürze",
+    watchGithub: "Folge dem Projekt auf GitHub",
+    stores: "jetzt bei Google Play — bald im App Store",
   },
   footer: {
     product: "Produkt",
@@ -1185,7 +1191,7 @@ const tr: UIStr = {
     ],
     popular: "En çok seçilen",
     priceNote: "İstediğin zaman iptal et. Ömür boyu demek ömür boyu demek.",
-    cta: "Yakında",
+    cta: "Google Play’den al",
     per: "tek ödeme veya abonelik",
   },
   privacy: {
@@ -1219,16 +1225,17 @@ const tr: UIStr = {
     },
     {
       q: "Hangi platformlar destekleniyor?",
-      a: "Android ve iOS, telefon ve tabletlerde; 8 dille Google Play ve App Store’da dünya genelinde çıkış yapacak.",
+      a: "Android şimdi Google Play’de; iOS yakında App Store’da — telefonlar ve tabletler için, 8 dilde.",
     },
   ],
   cta: {
-    sub: "Smart Study Companion yakında Google Play ve App Store’da — dünya genelinde, 8 dilde, tamamen çevrimdışı.",
+    sub: "Smart Study Companion şimdi Google Play’de — ve yakında App Store’da. Dünya genelinde, 8 dilde, tamamen çevrimdışı.",
     google: "Google Play’de",
-    apple: "App Store’da indir",
-    soon: "Çıkış yakında",
-    watchGithub: "Çıkışı GitHub’da takip et",
-    stores: "Google Play & App Store’da",
+    apple: "App Store’dan indir",
+    soon: "Şimdi Google Play’de",
+    appleSoon: "Yakında",
+    watchGithub: "Projeyi GitHub’da takip et",
+    stores: "şimdi Google Play’de — yakında App Store’da",
   },
   footer: {
     product: "Ürün",
@@ -1369,7 +1376,7 @@ const id: UIStr = {
     ],
     popular: "Paling dipilih",
     priceNote: "Batalkan kapan saja. Seumur hidup berarti seumur hidup.",
-    cta: "Segera hadir",
+    cta: "Dapatkan di Google Play",
     per: "sekali bayar atau langganan",
   },
   privacy: {
@@ -1403,16 +1410,17 @@ const id: UIStr = {
     },
     {
       q: "Platform apa saja yang didukung?",
-      a: "Android dan iOS, ponsel dan tablet, dengan peluncuran di seluruh dunia di Google Play dan App Store dalam 8 bahasa.",
+      a: "Android kini tersedia di Google Play; iOS segera hadir di App Store — ponsel dan tablet, dalam 8 bahasa.",
     },
   ],
   cta: {
-    sub: "Smart Study Companion segera hadir di Google Play dan App Store — di seluruh dunia, dalam 8 bahasa, sepenuhnya offline.",
+    sub: "Smart Study Companion kini tersedia di Google Play — dan segera hadir di App Store. Di seluruh dunia, dalam 8 bahasa, sepenuhnya offline.",
     google: "Dapatkan di Google Play",
     apple: "Unduh di App Store",
-    soon: "Peluncuran segera",
-    watchGithub: "Ikuti peluncuran di GitHub",
-    stores: "di Google Play & App Store",
+    soon: "Kini tersedia di Google Play",
+    appleSoon: "Segera hadir",
+    watchGithub: "Ikuti proyek di GitHub",
+    stores: "kini di Google Play — segera di App Store",
   },
   footer: {
     product: "Produk",
@@ -1553,7 +1561,7 @@ const ja: UIStr = {
     ],
     popular: "一番選ばれています",
     priceNote: "いつでも解約できます。買い切りは一生もの。",
-    cta: "近日公開",
+    cta: "Google Playで入手",
     per: "買い切りまたはサブスク",
   },
   privacy: {
@@ -1587,16 +1595,17 @@ const ja: UIStr = {
     },
     {
       q: "どのプラットフォームに対応していますか？",
-      a: "AndroidとiOS、スマートフォンとタブレットに対応。Google PlayとApp Storeで8言語による世界同時リリースを予定しています。",
+      a: "Android版はGoogle Playで配信中。iOS版はまもなくApp Storeに登場します — スマートフォンとタブレットに対応、8言語。",
     },
   ],
   cta: {
-    sub: "Smart Study CompanionはまもなくGoogle PlayとApp Storeに — 世界中で、8言語で、完全オフラインで。",
+    sub: "Smart Study CompanionはGoogle Playで配信中 — App Storeにもまもなく登場。世界中で、8言語で、完全オフライン。",
     google: "Google Playで手に入れる",
     apple: "App Storeからダウンロード",
-    soon: "リリース間近",
-    watchGithub: "GitHubでリリースをフォロー",
-    stores: "Google Play & App Storeで",
+    soon: "Google Playで配信中",
+    appleSoon: "近日公開",
+    watchGithub: "GitHubでプロジェクトをフォロー",
+    stores: "Google Playで配信中 — App Storeにも近日登場",
   },
   footer: {
     product: "製品",
